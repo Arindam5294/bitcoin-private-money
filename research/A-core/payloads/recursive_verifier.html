@@ -1,0 +1,43 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>PBM toy recursive verifier</title></head>
+<body><pre id="o">running...</pre>
+<script>
+// Toy self-referential verifier (regtest experiment, role A). Reads other inscriptions and raw
+// blocks ONLY through the ord server that serves this page (recursion endpoints).
+// Toy rule (NOT ZK): record = "PBM"|ver|type|len16|statement32|proof32, valid iff proof == SHA256("toy"||statement)
+const out = [];
+const log = (s) => { out.push(s); document.getElementById('o').textContent = out.join('\n'); };
+const hex = (b) => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join('');
+async function check(id) {
+  const r = await fetch('/content/' + id);
+  if (!r.ok) return 'fetch failed ' + r.status;
+  const b = new Uint8Array(await r.arrayBuffer());
+  if (b.length !== 71 || b[0] !== 0x50 || b[1] !== 0x42 || b[2] !== 0x4d) return 'not a PBM toy record';
+  const st = b.slice(7, 39), pf = b.slice(39, 71);
+  const msg = new Uint8Array(3 + 32); msg.set([0x74, 0x6f, 0x79]); msg.set(st, 3);
+  const h = new Uint8Array(await crypto.subtle.digest('SHA-256', msg));
+  return hex(h) === hex(pf) ? 'ACCEPT' : 'REJECT invalid-proof';
+}
+(async () => {
+  try {
+    log('blockheight (/r/blockheight): ' + await (await fetch('/r/blockheight')).text());
+    log('D1 a7f13347..i0 -> ' + await check('a7f133478877e6e2709184e2b9589e338f15fbe7e7cbbfa89e89d85447a4d44bi0'));
+    log('D2 c5f3f4a0..i0 -> ' + await check('c5f3f4a0358f89c5d71c9726758db8f11dc2ce2d390099c13dab937891786f40i0'));
+    const blk = await (await fetch('/r/block/257')).json();
+    log('raw block 257 via /r/block: ' + (blk.length / 2) + ' bytes; occurrences of PBM v0 type1 header: ' + (blk.match(/50424d0001/g) || []).length);
+    const tx = await (await fetch('/r/tx/42e3929d37781b7dbe293be6485241de4d6a7491037a79763c529a89d085ce4c')).json();
+    log('raw tx of generic (non-ord) envelope via /r/tx: ' + (tx.length / 2) + ' bytes, contains PBM1 magic: ' + tx.includes('50424d31'));
+    const u = await fetch('/r/utxo/42e3929d37781b7dbe293be6485241de4d6a7491037a79763c529a89d085ce4c:0');
+    log('/r/utxo status: ' + u.status + ' ' + (await u.text()).slice(0, 120));
+  } catch (e) { log('error: ' + e); }
+  try {
+    await fetch('http://127.0.0.1:18501/');
+    log('direct bitcoind RPC fetch: NOT blocked');
+  } catch (e) { log('direct bitcoind RPC fetch (other origin): blocked -> ' + e.name); }
+  try {
+    const r = await fetch('/r/sendrawtransaction', {method: 'POST', body: '00'});
+    log('POST /r/sendrawtransaction status: ' + r.status);
+  } catch (e) { log('POST error ' + e); }
+  log('done');
+})();
+</script></body></html>

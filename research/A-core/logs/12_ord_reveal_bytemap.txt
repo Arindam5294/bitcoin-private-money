@@ -1,0 +1,42 @@
+COMMIT txid  = d2e96425f4fe26476d9dabf5cf2d5ef87327a12c6cebb37d01af24d5d84f576d
+COMMIT wtxid = 4d4003eaec2f19fdc5b46fd98b6490337cbe5bc24cb546d2d8c8e49277c2178f
+COMMIT size/weight/vsize = 205 616 154
+REVEAL txid  = da8cb61a98e482b17ab0fa043a625f43b4be787de75d6ac85c62bc4616b041c4  (= double-SHA256 of serialization WITHOUT marker/flag/witness)
+REVEAL wtxid = 4ceab312df5fbd0e05093b9b816fe5c5e7fef1a07b5674da562e3d300314720c  (= double-SHA256 of full serialization)
+REVEAL size/weight/vsize = 888 1170 293  base(non-witness)= 94 witness-bytes(incl. marker/flag)= 794
+
+REVEAL byte map (offsets in the full serialization):
+  [0,4)    version = 2
+  [4,6)    marker/flag 00 01 (segwit, excluded from txid)
+  [7,48) vin[0] prevout=d2e96425f4fe26476d9dabf5cf2d5ef87327a12c6cebb37d01af24d5d84f576d:0 scriptSig_len=0 sequence=0xfffffffd
+  [49,92) vout[0] value=10000 spk=5120f8e8bc5f17959804bdc397506845d352d5f206363c05a9b14dbc3296bdfd8589
+  [92,884) witness of vin[0]: 3 items
+      item[0] [93,158) len=64
+      item[1] [158,850) len=689
+      item[2] [850,884) len=33
+  [884,888) locktime = 0
+
+Script-path spend of vin[0]:
+  control block (33 B): leaf_version=0xc0 parity=1 internal_key=232e0440785a24ddb4a6a78bedbadb54c521be0e91c78b545b100c94701c71f3 path_len=0
+  tapleaf_hash = 78fcfa91060f4026889cfa404c249c3093d77427a2d4b0c5a0bf0aa17d7f8b86
+  merkle_root  = 78fcfa91060f4026889cfa404c249c3093d77427a2d4b0c5a0bf0aa17d7f8b86 (single leaf: merkle_root == tapleaf_hash)
+  tweaked output key Q = 12d25f2fc79361d5ed3ac0f79a3abcf9ada877818ca3329514058ddf53d3435e parity 1
+  commit vout[0] spk = 512012d25f2fc79361d5ed3ac0f79a3abcf9ada877818ca3329514058ddf53d3435e  -> match: True
+  initial witness stack (excluding script/control): ['a7c8144ff588752cc98d...(64B)']
+
+  tapscript (689 bytes) disassembly:
+    @    0 PUSH   32B (direct) 232e0440785a24dd...
+    @   33 OP_CHECKSIG
+    @   34 OP_0/OP_FALSE
+    @   35 OP_IF
+    @   36 PUSH    3B (direct) "ord" 6f7264
+    @   40 PUSH    1B (direct) 01
+    @   42 PUSH   24B (direct) "application/octet-stream" 6170706c69636174...
+    @   67 OP_0/OP_FALSE
+    @   68 PUSH  520B (OP_PUSHDATA2) 50424d2d44454d4f...
+    @  591 PUSH   95B (OP_PUSHDATA1) 8ed6126224fdbeac...
+    @  688 OP_ENDIF
+
+  sighash(BIP342, hash_type=0x00) = 0ab3c6547bf73e851803ce55bcf254899a4da32b3cc226bd7a165bdc4cb1887f
+  schnorr_verify(sig, pk_in_script) = True
+  pk_in_script == internal_key: True

@@ -1,0 +1,4 @@
+<!doctype html><html><body><pre id="o"></pre><script>
+localStorage.setItem('pbm_test_secret', 'TEST-ONLY-not-a-real-key-' + Date.now());
+document.getElementById('o').textContent = 'writer stored: ' + localStorage.getItem('pbm_test_secret') + ' at origin ' + location.origin;
+</script></body></html>

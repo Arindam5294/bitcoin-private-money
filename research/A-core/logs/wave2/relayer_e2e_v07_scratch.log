@@ -1,0 +1,13 @@
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+warning: workspace (manifest) generated 12 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.24s
+     Running tests/regtest_e2e.rs (target/debug/build/pbit-relayer/99fbb4a430ba3034/out/regtest_e2e-99fbb4a430ba3034)
+
+running 1 test
+relayer init: address "pbrt1qqe7q7czs6cwct2ycrvps5k8nh6qw3kjqhvr3csuhmnzjz8zemd5sqmpj069rz566auszj0ljpdrz3dxgklsvzpn92ta8eggqlmtns4e0v7qps4v" birth 756 (words not logged)
+MINT block 756; under-floor carrier a64e6f02975271ebfbdd6d0143c7765a23b60dcb873f433728be2d684ea5b6a6 ignored; relayed reveal "6376f41df612eae42267f6dc2fe405bf52f6288c2f022a0aca1cf583f63d06c3" applied (vsize 272, fee 544 sat); digest e4a00b8fb45f4e4e694fcf01b965e3cc209ca35b689fb5f5e2c008713e7434f1
+pbit restored from the relayer words: Balance: 1 spendable
+test mint_then_relayed_transfer_with_fee_floor ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 4.36s
+

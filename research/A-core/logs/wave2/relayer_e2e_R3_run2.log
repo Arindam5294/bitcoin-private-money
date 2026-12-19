@@ -1,0 +1,14 @@
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+warning: workspace (manifest) generated 12 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.07s
+     Running tests/regtest_e2e.rs (target/debug/build/pbit-relayer/24d463b2c675897f/out/regtest_e2e-24d463b2c675897f)
+
+running 1 test
+test shallow_anchor_reorg_pending_and_recover ... after the reorg the relayer re-sent: ["5a679da1c79eaf1729ab1f4219b35e9fd1705cda50203c9d89f63bae38bd9e31","0d66d7f78b5aace710996e90f3b18aa8b98088af5d256bce6f8a62fe84d2d852"]
+reorg of block 857: H (5a679da1c79eaf1729ab1f4219b35e9fd1705cda50203c9d89f63bae38bd9e31) applied, M (0d66d7f78b5aace710996e90f3b18aa8b98088af5d256bce6f8a62fe84d2d852) void alone
+Bitcoin Core starting
+commit f656f44bcf87ffb7a0472e578e67e2f0280b0084ff96f6612d576eba13321d4b:1 cancelled by d97ca56fd0880582300dbb18be0dd720ad9ebe3efc830d54deaf907dc8cc5978 without publishing M2
+ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 1 filtered out; finished in 8.86s
+

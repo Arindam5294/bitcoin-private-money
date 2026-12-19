@@ -1,0 +1,56 @@
+{
+  "txid": "0eb7b9fe5437bda37b9b162bfcac949c49406b032211987423c59c3a2c663f61",
+  "hash": "a433a2e03809edce75bc1d3944ecc7b91c9328656d8aca63b11aebf8e22b9d89",
+  "version": 2,
+  "size": 313,
+  "vsize": 262,
+  "weight": 1048,
+  "locktime": 0,
+  "vin": [
+    {
+      "txid": "57f4365730e206a05a9274c9096ce66adc9bf477064ac34f1b5dc3e79dc6e699",
+      "vout": 56,
+      "scriptSig": {
+        "asm": "",
+        "hex": ""
+      },
+      "txinwitness": [
+        "d1b2c846412a9cc1e1e35bbc4ad37945c24b04e01514c722defc9372a1fde182c3c207f8518a4ebc63a3fdca31ea63136bb9bc8da9cf4f7dd437c9deba491fdc"
+      ],
+      "sequence": 4294967293
+    }
+  ],
+  "vout": [
+    {
+      "value": 0.00000000,
+      "n": 0,
+      "scriptPubKey": {
+        "asm": "OP_RETURN 7f47a1ef2254f28ce3ad8a5e78f945b2a250c95409bd9796dd506b0aa5cf5b71a089ef3e15a2b62f9d59060e1dc0b84d976a6ea5c3f789a46b5122d427a15e45c61dddb138e3fc27f88587013b1480a1",
+        "desc": "raw(6a4c507f47a1ef2254f28ce3ad8a5e78f945b2a250c95409bd9796dd506b0aa5cf5b71a089ef3e15a2b62f9d59060e1dc0b84d976a6ea5c3f789a46b5122d427a15e45c61dddb138e3fc27f88587013b1480a1)#pmt56zvv",
+        "hex": "6a4c507f47a1ef2254f28ce3ad8a5e78f945b2a250c95409bd9796dd506b0aa5cf5b71a089ef3e15a2b62f9d59060e1dc0b84d976a6ea5c3f789a46b5122d427a15e45c61dddb138e3fc27f88587013b1480a1",
+        "type": "nulldata"
+      }
+    },
+    {
+      "value": 0.00000000,
+      "n": 1,
+      "scriptPubKey": {
+        "asm": "OP_RETURN b3b17cec01e1fb03591879c22e264d8e33a821ab12f951b546294a16f1f85dbf3136dd106a419e5f8f0c6a128edbfe22",
+        "desc": "raw(6a30b3b17cec01e1fb03591879c22e264d8e33a821ab12f951b546294a16f1f85dbf3136dd106a419e5f8f0c6a128edbfe22)#0dghgez5",
+        "hex": "6a30b3b17cec01e1fb03591879c22e264d8e33a821ab12f951b546294a16f1f85dbf3136dd106a419e5f8f0c6a128edbfe22",
+        "type": "nulldata"
+      }
+    },
+    {
+      "value": 0.00999476,
+      "n": 2,
+      "scriptPubKey": {
+        "asm": "1 94c089de6415f3a246abe769508438e4807ac0e480824da0307f8af54a825bc1",
+        "desc": "rawtr(94c089de6415f3a246abe769508438e4807ac0e480824da0307f8af54a825bc1)#78chqxpp",
+        "hex": "512094c089de6415f3a246abe769508438e4807ac0e480824da0307f8af54a825bc1",
+        "address": "bcrt1pjnqgnhnyzhe6y34tua54pppcujq84s8yszpymgps07902j5zt0qsja0ks9",
+        "type": "witness_v1_taproot"
+      }
+    }
+  ]
+}

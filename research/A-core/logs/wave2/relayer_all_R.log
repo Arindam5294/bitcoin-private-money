@@ -1,0 +1,48 @@
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+warning: workspace (manifest) generated 12 warnings
+   Compiling pbit-relayer v0.0.1 (<scratchpad>/A-core-ws-v07/crates/pbit-relayer)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.22s
+     Running unittests src/lib.rs (target/debug/build/pbit-relayer/ec34431de9fe600f/out/pbit_relayer-ec34431de9fe600f)
+
+running 9 tests
+test tests::envelope_plan_disjoint_nullifiers_max_weight_and_anchor_depth ... records in one standard envelope: 595
+ok
+test tests::fee_note_checks ... ok
+test tests::fee_note_is_checked_before_ledger_and_proof ... ok
+test tests::feerate_floor_and_record_file_formats ... ok
+test tests::ledger_rejection_and_unknown_vk ... ok
+test tests::mnemonic_derivation_matches_spec_and_wallet ... ok
+test tests::pending_nullifiers_block_republication ... ok
+test tests::tampered_proof_is_rejected_individually ... ok
+test tests::valid_record_with_fee_to_relayer_is_accepted ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 14.27s
+
+     Running unittests src/main.rs (target/debug/build/pbit-relayer/04dab70c13040d9b/out/pbit_relayer-04dab70c13040d9b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/regtest_e2e.rs (target/debug/build/pbit-relayer/24d463b2c675897f/out/regtest_e2e-24d463b2c675897f)
+
+running 2 tests
+test mint_then_relayed_transfer_with_fee_floor ... relayer init: address "pbrt1qpvxrg0rq0ffxcdpa5nt3x4emt0fag8xtyhqqhsqm983whwg22vx2qntzl0n6kn5pkwc7tukxdpz9naufv2tw85kk5v7wk627hln706m3v2k4uhl" birth 817 (words not logged)
+MINT block 817; under-floor carrier cd03843f9acf8834611a211c7bb45f9f016c508ba3cd6cd19fd6ced0e37a3b75 ignored; relayed reveal "2c8c992795de94d5c5841c90c08b23a43fa1e120d023117c61cdcc415804405a" applied (vsize 272, fee 544 sat); digest ee71302907b82302d04ee6d5a8b7cdc4f288153348a839f5c8ae64f288bb7815
+pbit restored from the relayer words: Balance: 1 spendable
+ok
+test shallow_anchor_reorg_pending_and_recover ... after the reorg the relayer re-sent: ["23abffaeab238af513b53c4ff0d3047f9c1ac45753c126fdb17ba7bcdf170284"]
+
+thread 'shallow_anchor_reorg_pending_and_recover' (30691790) panicked at crates/pbit-relayer/tests/regtest_e2e.rs:388:9:
+reveal 58de75f73671e3d867c94877fc61fbd0c75b6865c48a73e11b667a7ecac451cb in the mempool again
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    shallow_anchor_reorg_pending_and_recover
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 13.81s
+
+error: test failed, to rerun pass `-p pbit-relayer --test regtest_e2e`

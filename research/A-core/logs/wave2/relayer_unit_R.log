@@ -1,0 +1,18 @@
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+warning: workspace (manifest) generated 12 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.19s
+     Running unittests src/lib.rs (target/debug/build/pbit-relayer/ec34431de9fe600f/out/pbit_relayer-ec34431de9fe600f)
+
+running 9 tests
+test tests::feerate_floor_and_record_file_formats ... ok
+test tests::mnemonic_derivation_matches_spec_and_wallet ... ok
+test tests::pending_nullifiers_block_republication ... ok
+test tests::fee_note_is_checked_before_ledger_and_proof ... ok
+test tests::valid_record_with_fee_to_relayer_is_accepted ... ok
+test tests::ledger_rejection_and_unknown_vk ... ok
+test tests::envelope_plan_disjoint_nullifiers_max_weight_and_anchor_depth ... ok
+test tests::tampered_proof_is_rejected_individually ... ok
+test tests::fee_note_checks ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.54s
+

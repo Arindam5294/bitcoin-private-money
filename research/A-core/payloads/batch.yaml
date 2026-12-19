@@ -1,0 +1,7 @@
+mode: separate-outputs
+postage: 546
+inscriptions:
+- file: research/A-core/payloads/batch_1.bin
+- file: research/A-core/payloads/batch_2.bin
+- file: research/A-core/payloads/batch_3.bin
+- file: research/A-core/payloads/batch_4.bin

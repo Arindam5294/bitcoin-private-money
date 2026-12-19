@@ -1,0 +1,27 @@
+{
+  "vsize_adjusted": 293,
+  "vsize": 293,
+  "vsize_bip141": 293,
+  "weight": 1170,
+  "time": 1797426063,
+  "height": 211,
+  "descendantcount": 1,
+  "descendantsize": 293,
+  "ancestorcount": 2,
+  "ancestorsize": 447,
+  "wtxid": "4ceab312df5fbd0e05093b9b816fe5c5e7fef1a07b5674da562e3d300314720c",
+  "chunkweight": 1786,
+  "fees": {
+    "base": 0.00000586,
+    "modified": 0.00000586,
+    "ancestor": 0.00000894,
+    "descendant": 0.00000586,
+    "chunk": 0.00000894
+  },
+  "depends": [
+    "d2e96425f4fe26476d9dabf5cf2d5ef87327a12c6cebb37d01af24d5d84f576d"
+  ],
+  "spentby": [
+  ],
+  "unbroadcast": true
+}

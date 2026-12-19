@@ -1,0 +1,148 @@
+{
+ "block_height": 257,
+ "block_hash": "7f66981b120d4fdb6c5acdc32ac235f12089e4bd7d22bd6bc9ae8c9c302c9c73",
+ "mempool_testaccept": {
+  "D1_ord_valid": true,
+  "D2_ord_random_proof": true,
+  "D3_generic_random_proof": true,
+  "D4_ord_unknown_even_tag": true,
+  "D5_ord_replay_of_D1": true,
+  "D6_opreturn_random_proof": true
+ },
+ "cases": {
+  "D1_ord_valid": {
+   "txid": "a7f133478877e6e2709184e2b9589e338f15fbe7e7cbbfa89e89d85447a4d44b",
+   "wtxid": "a9a876754fe3df7816ad4776c618e7ba667af626afbf15ab93caf4577b2550df",
+   "block_index": 1,
+   "ord": {
+    "id": "a7f133478877e6e2709184e2b9589e338f15fbe7e7cbbfa89e89d85447a4d44bi0",
+    "number": 54,
+    "charms": [],
+    "content_type": "application/vnd.pbm.toy",
+    "content_length": 71
+   }
+  },
+  "D2_ord_random_proof": {
+   "txid": "c5f3f4a0358f89c5d71c9726758db8f11dc2ce2d390099c13dab937891786f40",
+   "wtxid": "0f50fd4682aa28032dab18188b55affe53693268338f9b3d71bb9237e6173e24",
+   "block_index": 2,
+   "ord": {
+    "id": "c5f3f4a0358f89c5d71c9726758db8f11dc2ce2d390099c13dab937891786f40i0",
+    "number": 55,
+    "charms": [],
+    "content_type": "application/vnd.pbm.toy",
+    "content_length": 71
+   }
+  },
+  "D3_generic_random_proof": {
+   "txid": "42e3929d37781b7dbe293be6485241de4d6a7491037a79763c529a89d085ce4c",
+   "wtxid": "80c95e0f958a65c2036332aafcd887a4a4456f8b38f52ce3ec8ab04a519e85bc",
+   "block_index": 3,
+   "ord": "no inscription"
+  },
+  "D4_ord_unknown_even_tag": {
+   "txid": "65a12de32f66e34d4f2dc0621d928dc2bc4ac989407049b460742c16dec8a3a5",
+   "wtxid": "9dc65b8669c9012e5144d4623c559ce88a7de8b70c593ca6567a5174701e0f8a",
+   "block_index": 4,
+   "ord": {
+    "id": "65a12de32f66e34d4f2dc0621d928dc2bc4ac989407049b460742c16dec8a3a5i0",
+    "number": 56,
+    "charms": [
+     "unbound",
+     "vindicated"
+    ],
+    "content_type": "application/vnd.pbm.toy",
+    "content_length": 71
+   }
+  },
+  "D5_ord_replay_of_D1": {
+   "txid": "b01d5d81da2655814c62ffbd080100fbd59934411f62ffda68a51a7bf9aa96c9",
+   "wtxid": "6c56bc5127f1fdd60bfbf8d8e534fd3d2471291d7275354535905eadc6261cb2",
+   "block_index": 5,
+   "ord": {
+    "id": "b01d5d81da2655814c62ffbd080100fbd59934411f62ffda68a51a7bf9aa96c9i0",
+    "number": 57,
+    "charms": [],
+    "content_type": "application/vnd.pbm.toy",
+    "content_length": 71
+   }
+  },
+  "D6_opreturn_random_proof": {
+   "txid": "dd5f19179bda7b2d53453b80bc75c7cd048aa7bc8aa11bdd36bb8256f0c506cf",
+   "wtxid": "f5c0cd17776316ad6405c5c1960e3aca826348742ac6eaff143bc7b169bacdfa",
+   "block_index": 6,
+   "ord": "no inscription"
+  }
+ },
+ "rawreader": [
+  {
+   "height": 257,
+   "tx_index": 1,
+   "txid": "a7f133478877e6e2709184e2b9589e338f15fbe7e7cbbfa89e89d85447a4d44b",
+   "input": 0,
+   "kind": "ord",
+   "inscription_id": "a7f133478877e6e2709184e2b9589e338f15fbe7e7cbbfa89e89d85447a4d44bi0",
+   "content_type": "application/vnd.pbm.toy",
+   "even_unknown_tags": [],
+   "body_len": 71,
+   "toy": "ACCEPT"
+  },
+  {
+   "height": 257,
+   "tx_index": 2,
+   "txid": "c5f3f4a0358f89c5d71c9726758db8f11dc2ce2d390099c13dab937891786f40",
+   "input": 0,
+   "kind": "ord",
+   "inscription_id": "c5f3f4a0358f89c5d71c9726758db8f11dc2ce2d390099c13dab937891786f40i0",
+   "content_type": "application/vnd.pbm.toy",
+   "even_unknown_tags": [],
+   "body_len": 71,
+   "toy": "REJECT invalid-proof"
+  },
+  {
+   "height": 257,
+   "tx_index": 3,
+   "txid": "42e3929d37781b7dbe293be6485241de4d6a7491037a79763c529a89d085ce4c",
+   "input": 0,
+   "kind": "generic-PBM1",
+   "inscription_id": null,
+   "body_len": 71,
+   "toy": "REJECT invalid-proof"
+  },
+  {
+   "height": 257,
+   "tx_index": 4,
+   "txid": "65a12de32f66e34d4f2dc0621d928dc2bc4ac989407049b460742c16dec8a3a5",
+   "input": 0,
+   "kind": "ord",
+   "inscription_id": "65a12de32f66e34d4f2dc0621d928dc2bc4ac989407049b460742c16dec8a3a5i0",
+   "content_type": "application/vnd.pbm.toy",
+   "even_unknown_tags": [
+    "04"
+   ],
+   "body_len": 71,
+   "toy": "REJECT invalid-proof"
+  },
+  {
+   "height": 257,
+   "tx_index": 5,
+   "txid": "b01d5d81da2655814c62ffbd080100fbd59934411f62ffda68a51a7bf9aa96c9",
+   "input": 0,
+   "kind": "ord",
+   "inscription_id": "b01d5d81da2655814c62ffbd080100fbd59934411f62ffda68a51a7bf9aa96c9i0",
+   "content_type": "application/vnd.pbm.toy",
+   "even_unknown_tags": [],
+   "body_len": 71,
+   "toy": "REJECT duplicate-nullifier"
+  },
+  {
+   "height": 257,
+   "tx_index": 6,
+   "txid": "dd5f19179bda7b2d53453b80bc75c7cd048aa7bc8aa11bdd36bb8256f0c506cf",
+   "output": 0,
+   "kind": "op_return",
+   "body_len": 71,
+   "toy": "REJECT invalid-proof"
+  }
+ ]
+}

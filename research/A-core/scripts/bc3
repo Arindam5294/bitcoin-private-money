@@ -1,0 +1,2 @@
+#!/bin/sh
+exec bitcoin-cli -datadir=research/A-core/regtest3 "$@"

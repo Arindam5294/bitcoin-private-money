@@ -1,0 +1,51 @@
+   Compiling pbit-relayer v0.0.1 (crates/pbit-relayer)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.13s
+     Running unittests src/lib.rs (target/debug/build/pbit-relayer/8f78469b18936ecc/out/pbit_relayer-8f78469b18936ecc)
+
+running 9 tests
+test tests::envelope_plan_disjoint_nullifiers_max_weight_and_anchor_depth ... ok
+test tests::fee_note_checks ... ok
+test tests::fee_note_is_checked_before_ledger_and_proof ... ok
+test tests::feerate_floor_and_record_file_formats ... ok
+test tests::ledger_rejection_and_unknown_vk ... ok
+test tests::mnemonic_derivation_matches_spec_and_wallet ... ok
+test tests::pending_nullifiers_block_republication ... ok
+test tests::tampered_proof_is_rejected_individually ... ok
+test tests::valid_record_with_fee_to_relayer_is_accepted ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 140.01s
+
+     Running unittests src/main.rs (target/debug/build/pbit-relayer/1994dc47f40946c7/out/pbit_relayer-1994dc47f40946c7)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/regtest_e2e.rs (target/debug/build/pbit-relayer/bbdc520630806a91/out/regtest_e2e-bbdc520630806a91)
+
+running 2 tests
+test mint_then_relayed_transfer_with_fee_floor ... FAILED
+test shallow_anchor_reorg_pending_and_recover ... Bitcoin Core starting
+ok
+
+failures:
+
+---- mint_then_relayed_transfer_with_fee_floor stdout ----
+relayer init: address "pbrt1qp5vznj3g0fgscqya0f2z5l33f56l5tt63ftzzedyeaq5evx8jpksqsfs2c9necekv3l0nufc69zw765kkw3qtkf9sp6dvkvpc5ekv5dpq3jegwd" birth 906 (words not logged)
+MINT block 906; under-floor carrier a426e4aaec4aec6a30511aced51e81e543a1ddfb11b1844ee74fe772ac6b2e1f ignored; relayed reveal "dd3bee0d1985984d57d31aa42c17ea6776e471ea6f643bbcab3b4e8c0f89e81e" applied (vsize 272, fee 544 sat); digest 2a832e41a59c1202fcb25be6518b9b2530f5d22e672add6c5c8e7f7d893d4288
+
+thread 'mint_then_relayed_transfer_with_fee_floor' (30766315) panicked at crates/pbit-relayer/tests/regtest_e2e.rs:256:5:
+Synced to block 914.
+Balance: 0 spendable
+         1 arriving (needs 6 confirmations)
+Privacy level: very weak (2 private records in the last 144 blocks).
+
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    mint_then_relayed_transfer_with_fee_floor
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 146.22s
+
+error: test failed, to rerun pass `-p pbit-relayer --test regtest_e2e`

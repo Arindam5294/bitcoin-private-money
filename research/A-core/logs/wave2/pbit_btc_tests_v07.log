@@ -1,0 +1,32 @@
+   Compiling pbit-btc v0.0.1 (crates/pbit-btc)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.29s
+     Running unittests src/lib.rs (target/debug/build/pbit-btc/11171143eeae2516/out/pbit_btc-11171143eeae2516)
+
+running 7 tests
+test block::tests::amounts ... ok
+test envelope::tests::chunk_boundaries_round_trip ... ok
+test envelope::tests::independent_python_vectors ... ok
+test envelope::tests::op_success_table_matches_bip342 ... ok
+test envelope::tests::single_byte_values_use_pushbytes_1 ... ok
+test envelope::tests::witness_selection_rules ... ok
+test publish::tests::publish_refuses_feerate_below_carrier_floor ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/regtest.rs (target/debug/build/pbit-btc/d76472089aaedca8/out/regtest-d76472089aaedca8)
+
+running 6 tests
+test fetch_block_coinbase_and_fee_consistency ... ok
+test non_push_opcode_envelope_is_ignored_but_mined ... ok
+test publish_payload_sizes_and_read_back ... payload 1 B: commit 432bfd738150217ef999e95647a8a025163511dfd02bd37a98ecce0f300e3268 reveal e6eeb36002883412f1238f43e6c46a08d99b55b4ff726b1e014127effd630231 vsize 104 fee 330 sat, submitted as package, block 748 positions commit 1 reveal 2
+payload 520 B: commit 51f46d4121acae30ead5b06cdaee881281db19b63394a80fe2b0c8737c45291d reveal 65b92914b0a0007966a0275e7799ba37d7a4aa3ac63c5760e123c866ca3cca17 vsize 234 fee 468 sat, submitted as package, block 749 positions commit 1 reveal 2
+payload 521 B: commit b8024d84b742e26aeaf218d883ff428e7a6f30ac3e4d44a0f6ce508d942dba52 reveal 4d28da2b5dd6aac5d31171849e2146a71727fa4b6eb47c7b7275cac644b3e128 vsize 235 fee 470 sat, submitted as package, block 750 positions commit 1 reveal 2
+payload 50000 B: commit e4f462e84f25d1d92b835d77712a1f479a35be57d74e0d888812e95a53ff7d57 reveal f344f4dd1aaf6c2b6fed22a26735446edbe56dd2c98c4c8c6103336561c94041 vsize 12676 fee 25352 sat, submitted as package, block 751 positions commit 1 reveal 2
+ok
+test publish_sequential_mode_and_plan_signature ... ok
+test recover_commit_without_reveal ... cancelled commit 5e9cd8303e93b1e19ca027f17406661fffa1d8167853e07eacfac1c3b5d41d8c:0 with key-path tx 38425995e0f8b8b63ca73a953c09ced7912a3dd9f99c2a6407cfcf256b57fc72, vsize 111
+ok
+test several_envelopes_order_across_inputs ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.37s
+

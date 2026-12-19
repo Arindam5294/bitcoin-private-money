@@ -1,0 +1,5 @@
+{"node1": "accepted", "node2": true, "seconds": 12.4, "test": "ord inscription commit+reveal 1024 B", "node2_config": "datacarrier83"}
+{"node1": "accepted", "node2": true, "seconds": 6.2, "node2_testmempoolaccept": null, "test": "OP_RETURN 80 B payload (spk 83 B)", "node2_config": "datacarrier83"}
+{"node1": "accepted", "node2": [false], "seconds": 40, "node2_testmempoolaccept": [{"txid": "e5d8109915eed86effd8d34d04194b5278ae4b75b2c02838fde9c5664c44834d", "wtxid": "b774caf660fdcf586d30bbd5de4f8241781c2e8957916a1d921b42e11f6983c2", "allowed": false, "reject-reason": "datacarrier", "reject-details": "datacarrier"}], "test": "OP_RETURN 1024 B payload (spk 1028 B)", "node2_config": "datacarrier83"}
+{"node1": "success", "node2": true, "seconds": 4.2, "test": "1p1c package: 0-fee commit + fee-paying reveal", "node2_config": "datacarrier83"}
+{"node1_height": 271, "node2_height": 271, "node2_mempool_size": 0, "test": "after mining", "node2_config": "datacarrier83"}

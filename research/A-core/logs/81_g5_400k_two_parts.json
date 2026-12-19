@@ -1,0 +1,29 @@
+{
+ "commit": "65c9bb887016c9edbe606ca8f6ad0fa8dd6fc825658b768eb2d4f402e0a0e626",
+ "commit_vsize": 197,
+ "reveals": [
+  {
+   "txid": "ec0e7ca2efe2405ae3690b791a9dd08877267a1f28b103510b02d5f2dc3f0f75",
+   "vsize": 51634,
+   "weight": 206534,
+   "allowed": true,
+   "note": "accepted with unconfirmed commit"
+  },
+  {
+   "txid": "e5c0b99d037c56bd2550189baef6f68b72b578651d49952beca70c3250e6377f",
+   "vsize": 51634,
+   "weight": 206534,
+   "allowed": false,
+   "note": "rejected while commit+other reveal unconfirmed: too-large-cluster; mined 1 block and resubmitted"
+  }
+ ],
+ "total_vsize": 103465,
+ "fees_sat_at": {
+  "1": 103465,
+  "5": 517325,
+  "10": 1034650,
+  "25": 2586625,
+  "50": 5173250,
+  "100": 10346500
+ }
+}

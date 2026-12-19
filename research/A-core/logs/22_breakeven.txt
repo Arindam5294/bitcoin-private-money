@@ -1,0 +1,21 @@
+break-even payload size (first n where ord total vB < single-OP_RETURN tx vB): 227 B
+break-even payload size (first n where generic total vB < single-OP_RETURN tx vB): 218 B
+break-even payload size (first n where chain_generic total vB < single-OP_RETURN tx vB): 13 B
+model check ord 128: model 324 measured 324
+model check generic 128: model 317 measured 317
+model check opreturn1 128: model 251 measured 251
+model check ord 256: model 357 measured 357
+model check generic 256: model 350 measured 350
+model check opreturn1 256: model 382 measured 382
+model check ord 512: model 421 measured 421
+model check generic 512: model 414 measured 414
+model check opreturn1 512: model 638 measured 638
+model check ord 1024: model 549 measured 549
+model check generic 1024: model 543 measured 543
+model check opreturn1 1024: model 1150 measured 1150
+model check ord 4096: model 1322 measured 1322
+model check generic 4096: model 1315 measured 1315
+model check opreturn1 4096: model 4222 measured 4222
+model check ord 16384: model 4412 measured 4412
+model check generic 16384: model 4405 measured 4405
+model check opreturn1 16384: model 16510 measured 16510

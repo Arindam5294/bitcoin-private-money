@@ -1,0 +1,16 @@
+# Recursive HTML verifier inscription cf72185981e743f24503750b9872d6a3d73251c6fdc89659be708997617ae946i0
+# opened in a local browser at http://127.0.0.1:18521/content/<id> (ord 0.29.2 server, regtest), 2026-12-16
+# page text:
+blockheight (/r/blockheight): 672
+D1 a7f13347..i0 -> ACCEPT
+D2 c5f3f4a0..i0 -> REJECT invalid-proof
+raw block 257 via /r/block: 2156 bytes; occurrences of PBM v0 type1 header: 6
+raw tx of generic (non-ord) envelope via /r/tx: 311 bytes, contains PBM1 magic: true
+/r/utxo status: 200 {"inscriptions":[],"runes":null,"sat_ranges":null,"value":546}
+direct bitcoind RPC fetch (other origin): blocked -> TypeError
+POST /r/sendrawtransaction status: 404
+done
+# browser console:
+[error] Connecting to 'http://127.0.0.1:18501/' violates the following Content Security Policy directive: "default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob:". ... The action has been blocked.
+[error] Connecting to 'http://127.0.0.1:18501/' violates ... "default-src *:*/content/ *:*/blockheight *:*/blockhash *:*/blockhash/ *:*/blocktime *:*/r/ 'unsafe-eval' 'unsafe-inline' data: blob:" ... blocked.
+[error] Failed to load resource: the server responded with a status of 404 (Not Found)

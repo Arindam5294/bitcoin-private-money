@@ -1,0 +1,2 @@
+#!/bin/sh
+exec ord --chain regtest --bitcoin-rpc-url http://127.0.0.1:18501 --cookie-file research/A-core/regtest/regtest/.cookie --data-dir research/A-core/ord-data "$@"

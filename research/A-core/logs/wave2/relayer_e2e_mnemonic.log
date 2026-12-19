@@ -1,0 +1,13 @@
+   Compiling pbit-relayer v0.0.1 (crates/pbit-relayer)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.72s
+     Running tests/regtest_e2e.rs (target/debug/build/pbit-relayer/8db586da023d9171/out/regtest_e2e-8db586da023d9171)
+
+running 1 test
+relayer init: address "pbrt1qp052jka2ujdc8csrhd6awzd738t53yhj29h3ghpm30gs30vkydkgqme2zv3qev4yqv8excf8p9dcyyua6kuwmnk8r9s70nchvkruqnp0q93nwp6" birth 741 (words not logged)
+MINT block 741; under-floor carrier 805711f958ea38267a9870bb910dff3abf30c3ddceed87aa2d9d9eb8bd483728 ignored; relayed reveal "cd91b276ab1650a8d30f45e8cbb39a880027bff580741a07f2409c4f4fc02b4e" applied (vsize 300, fee 600 sat); digest 32c43924cf9980268a7ddffcbe903bf51a92e70a3ae6e740cadfa74f56448e42
+test mint_then_relayed_transfer_with_fee_floor has been running for over 60 seconds
+pbit restored from the relayer words: Balance: 1 spendable
+test mint_then_relayed_transfer_with_fee_floor ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 60.51s
+

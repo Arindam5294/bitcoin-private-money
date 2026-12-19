@@ -1,0 +1,2 @@
+#!/bin/sh
+exec research/A-core/scripts/ord1 wallet --server-url http://127.0.0.1:18521 "$@"

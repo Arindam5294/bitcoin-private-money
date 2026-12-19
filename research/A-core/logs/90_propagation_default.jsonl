@@ -1,0 +1,5 @@
+{"node1": "accepted", "node2": true, "seconds": 3.1, "test": "ord inscription commit+reveal 1024 B", "node2_config": "default"}
+{"node1": "accepted", "node2": true, "seconds": 4.1, "node2_testmempoolaccept": null, "test": "OP_RETURN 80 B payload (spk 83 B)", "node2_config": "default"}
+{"node1": "accepted", "node2": true, "seconds": 5.2, "node2_testmempoolaccept": null, "test": "OP_RETURN 1024 B payload (spk 1028 B)", "node2_config": "default"}
+{"node1": "success", "node2": true, "seconds": 5.1, "test": "1p1c package: 0-fee commit + fee-paying reveal", "node2_config": "default"}
+{"node1_height": 268, "node2_height": 268, "node2_mempool_size": 0, "test": "after mining", "node2_config": "default"}

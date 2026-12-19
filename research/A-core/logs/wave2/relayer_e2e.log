@@ -1,0 +1,16 @@
+   Compiling pbit-core v0.0.1 (crates/pbit-core)
+   Compiling pbit-circuit v0.0.1 (crates/pbit-circuit)
+   Compiling pbit-btc v0.0.1 (crates/pbit-btc)
+   Compiling pbit-ledger v0.0.1 (crates/pbit-ledger)
+   Compiling pbit-relayer v0.0.1 (crates/pbit-relayer)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.35s
+     Running tests/regtest_e2e.rs (target/debug/build/pbit-relayer/34279e384910e5f1/out/regtest_e2e-34279e384910e5f1)
+
+running 1 test
+test mint_then_relayed_transfer_with_fee_floor has been running for over 60 seconds
+relayer init: {"address":"pbrt1qqey2gd6xu4l9rn4wt52lnm2650lhhz4dy0uhtfaeep3q6ap7pws5qmr25krzmrvl848qf0jr3an29e73vrsh0y7recsgavmfpvza654hqdk5p2f","min_fee":1,"tip":728}
+MINT block 728; under-floor carrier bbc07fc5a7f36e3bf1c8352337580fc5bb868d0eb74c0d402e0131f650ca0dc8 ignored; relayed reveal "e47946c18e9b6ec9f4ad6799693650c977fd82fa24bbb1dc1e1a5f1fb6c61e44" applied (vsize 300, fee 600 sat); digest 0cc000c708a05189c01fb37e6d720c8e3615c9c747f1f31dd8c0c77d4d07140b
+test mint_then_relayed_transfer_with_fee_floor ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 171.21s
+

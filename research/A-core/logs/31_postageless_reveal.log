@@ -1,0 +1,4 @@
+op_return_0B_push non-witness size 61 vsize 362 allowed False tx-size-small
+op_return_4B non-witness size 66 vsize 367 allowed True None
+  ord: 4e78cbf67beaee7f0302b416f7af9600a8263549518dba6b19709e8fe64339bbi0 charms ['lost'] satpoint 0000000000000000000000000000000000000000000000000000000000000000:4294967295:1982812727596 value None
+same payload with 1 P2TR postage output: vsize 395

@@ -1,0 +1,1 @@
+BN254 should now be treated as insecure, including against classical, non-quantum attackers

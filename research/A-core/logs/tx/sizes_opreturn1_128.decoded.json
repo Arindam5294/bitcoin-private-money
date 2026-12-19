@@ -1,0 +1,46 @@
+{
+  "txid": "10f080940fbdc9c68572098959eaa06d9903a5e3150c783c80e28e2818e3fe72",
+  "hash": "543427e32cc33048a8990864d28eedc3868ec5a3d424a865ac021b40a67d83ab",
+  "version": 2,
+  "size": 302,
+  "vsize": 251,
+  "weight": 1004,
+  "locktime": 0,
+  "vin": [
+    {
+      "txid": "57f4365730e206a05a9274c9096ce66adc9bf477064ac34f1b5dc3e79dc6e699",
+      "vout": 57,
+      "scriptSig": {
+        "asm": "",
+        "hex": ""
+      },
+      "txinwitness": [
+        "8c240cf8e559f7d2cc515baa49188b9c3a28f454252b8e917692acdc164ce231a0f903221a8d3d5b9f63e97db01ba6d37b4c4d53b27508a1da31c646bb474a4e"
+      ],
+      "sequence": 4294967293
+    }
+  ],
+  "vout": [
+    {
+      "value": 0.00000000,
+      "n": 0,
+      "scriptPubKey": {
+        "asm": "OP_RETURN 7f47a1ef2254f28ce3ad8a5e78f945b2a250c95409bd9796dd506b0aa5cf5b71a089ef3e15a2b62f9d59060e1dc0b84d976a6ea5c3f789a46b5122d427a15e45c61dddb138e3fc27f88587013b1480a1b3b17cec01e1fb03591879c22e264d8e33a821ab12f951b546294a16f1f85dbf3136dd106a419e5f8f0c6a128edbfe22",
+        "desc": "raw(6a4c807f47a1ef2254f28ce3ad8a5e78f945b2a250c95409bd9796dd506b0aa5cf5b71a089ef3e15a2b62f9d59060e1dc0b84d976a6ea5c3f789a46b5122d427a15e45c61dddb138e3fc27f88587013b1480a1b3b17cec01e1fb03591879c22e264d8e33a821ab12f951b546294a16f1f85dbf3136dd106a419e5f8f0c6a128edbfe22)#tl4yjvdt",
+        "hex": "6a4c807f47a1ef2254f28ce3ad8a5e78f945b2a250c95409bd9796dd506b0aa5cf5b71a089ef3e15a2b62f9d59060e1dc0b84d976a6ea5c3f789a46b5122d427a15e45c61dddb138e3fc27f88587013b1480a1b3b17cec01e1fb03591879c22e264d8e33a821ab12f951b546294a16f1f85dbf3136dd106a419e5f8f0c6a128edbfe22",
+        "type": "nulldata"
+      }
+    },
+    {
+      "value": 0.00999498,
+      "n": 1,
+      "scriptPubKey": {
+        "asm": "1 94c089de6415f3a246abe769508438e4807ac0e480824da0307f8af54a825bc1",
+        "desc": "rawtr(94c089de6415f3a246abe769508438e4807ac0e480824da0307f8af54a825bc1)#78chqxpp",
+        "hex": "512094c089de6415f3a246abe769508438e4807ac0e480824da0307f8af54a825bc1",
+        "address": "bcrt1pjnqgnhnyzhe6y34tua54pppcujq84s8yszpymgps07902j5zt0qsja0ks9",
+        "type": "witness_v1_taproot"
+      }
+    }
+  ]
+}

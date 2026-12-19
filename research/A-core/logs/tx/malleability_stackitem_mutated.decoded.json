@@ -1,0 +1,40 @@
+{
+  "txid": "de1004a2fafcaa6b0460e44a9540f24200ce7a9f42562dad608357db059761a5",
+  "hash": "e99edcac5365d8bd111d6574340f020f5f73c183311a14538841ef7dcda8444a",
+  "version": 2,
+  "size": 395,
+  "vsize": 170,
+  "weight": 677,
+  "locktime": 0,
+  "vin": [
+    {
+      "txid": "1eb31f8e40fa2988ceeda11a58ca4b26d122a1615d4566e13cf5c27d7c9e0942",
+      "vout": 0,
+      "scriptSig": {
+        "asm": "",
+        "hex": ""
+      },
+      "txinwitness": [
+        "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "239159475fd7e750ef89cdf811531c515bf59b396dffb1049d5454ac59ee304d93cc4da1d1aee4e2987476e6548405f13d3ec61f03ac177818720d0cbb54ee2a",
+        "2091f15245528250c925f807f5cb186b463c4b846cee335a716c927a3b5e23a0caad6d51",
+        "c191f15245528250c925f807f5cb186b463c4b846cee335a716c927a3b5e23a0ca"
+      ],
+      "sequence": 4294967293
+    }
+  ],
+  "vout": [
+    {
+      "value": 0.00019000,
+      "n": 0,
+      "scriptPubKey": {
+        "asm": "1 94c089de6415f3a246abe769508438e4807ac0e480824da0307f8af54a825bc1",
+        "desc": "rawtr(94c089de6415f3a246abe769508438e4807ac0e480824da0307f8af54a825bc1)#78chqxpp",
+        "hex": "512094c089de6415f3a246abe769508438e4807ac0e480824da0307f8af54a825bc1",
+        "address": "bcrt1pjnqgnhnyzhe6y34tua54pppcujq84s8yszpymgps07902j5zt0qsja0ks9",
+        "type": "witness_v1_taproot"
+      }
+    }
+  ]
+}

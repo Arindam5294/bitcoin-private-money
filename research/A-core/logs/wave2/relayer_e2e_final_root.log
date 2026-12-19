@@ -1,0 +1,17 @@
+   Compiling pbit-relayer v0.0.1 (crates/pbit-relayer)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.69s
+     Running tests/regtest_e2e.rs (target/debug/build/pbit-relayer/bbdc520630806a91/out/regtest_e2e-bbdc520630806a91)
+
+running 2 tests
+test mint_then_relayed_transfer_with_fee_floor ... relayer init: address "pbrt1qr74nv6cv9psdxs9s8ky8539h353sp0teqm6pe4d0ude2l5zueerxqsj62qywu22lyxyz5hx2gj2g0lczgavy7d9yjthafpjeyj2g479zy9jhsyf" birth 928 (words not logged)
+MINT block 928; under-floor carrier 98e579f64dce62c428c311c864dd534a5c751e39f27d281a9ffe70f744055325 ignored; relayed reveal "a98e64871cfe2588cf9cb8d1342003fdb3b177ca228f8b8808a4a1d02ab4d298" applied (vsize 272, fee 544 sat); digest 6756f813af35ea9627eb296b59eb857af38be6c67d13a6cf2a806b716b520fa6
+pbit restored from the relayer words: Balance: 1 spendable
+ok
+test shallow_anchor_reorg_pending_and_recover ... after the reorg the relayer re-sent: ["f91bc6d4f0f545daa56fe00f3d6ad8aae643fb5b8012d313931ee68bc5450544","9c3fcd27ed0d3b2e87b48ba5f10f2e2ea6409525192ce741005c56409f041a6e"]
+reorg of block 950: H (f91bc6d4f0f545daa56fe00f3d6ad8aae643fb5b8012d313931ee68bc5450544) applied, M (9c3fcd27ed0d3b2e87b48ba5f10f2e2ea6409525192ce741005c56409f041a6e) void alone
+Bitcoin Core starting
+commit 40214b915cce2bcb4914234ff57653a93ecc868155aed88c3f1987792dfd891a:0 cancelled by fbae417f1bfeb6cae15642f900301fdfb5d0a004dbc208cb52c6150cd81cd55c without publishing M2
+ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 123.10s
+

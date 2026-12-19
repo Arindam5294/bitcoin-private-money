@@ -1,0 +1,18 @@
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+warning: workspace (manifest) generated 17 warnings
+   Compiling pbit-wallet v0.0.1 (<scratchpad>/A-core-review-C-wallet/pbit-wallet)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.54s
+     Running unittests src/main.rs (target/debug/build/pbit-wallet/8187c7b74c3b14ef/out/pbit-8187c7b74c3b14ef)
+
+running 3 tests
+Wallet restored in <scratchpad>/A-core-review-C-wallet/homes/orig-40096. Run `pbit sync` to find your funds (scanning from block 5).
+Wallet restored in <scratchpad>/A-core-review-C-wallet/homes/restored-40096. Run `pbit sync` to find your funds (scanning from block 5).
+Wallet restored in <scratchpad>/A-core-review-C-wallet/homes/far-40096. Run `pbit sync` to find your funds (scanning from block 4294967295).
+test scenario_tests::a_core_attacks::a2_restore_reuses_commit_key_and_accepts_any_birth ... ok
+real.json: wallet accepted the manifest; Ledger::try_new -> None
+forged.json: wallet accepted the manifest; Ledger::try_new -> None
+test scenario_tests::a_core_attacks::a3_forged_manifest_is_accepted ... ok
+test scenario_tests::a_core_attacks::a1_forged_output2_ciphertext_to_victim_is_not_credited ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 2.25s
+

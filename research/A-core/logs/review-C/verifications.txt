@@ -1,0 +1,15 @@
+# Review A -> C: independent checks, 2026-12-16 UTC
+(b) proof sizes: grep in research/C-gloam/src/gloam@fe67a83 (HEAD fe67a8312259035af1760e6577632041bac4761f, 2026-12-16 11:19:51 +0100)
+    packages/pq-prover/DESIGN.md:385-389  shield 59,488 B; transfer 152,192 B; unshield 150,144 B (forge test_measure_gas)
+    DESIGN.md:377-378  "Proofs are about 59 to 61 KB (shield) and 150 to 153 KB (transfer, unshield)"
+    chain cross-check: migration tx 0x2675d3a1... (block 26620617) calldata 61,444 B (tx_2675d3a1.json), consistent with a 59.5 KB shield proof + ABI/args
+(c) ticket header: packages/sdk/src/receiveTag.ts:20  0xff 0x02 | eph P-256 (65) | ML-KEM ct (1088) | iv (12) | AES-GCM ciphertext
+    -> 1,167 B before the AES-GCM output; WebCrypto AES-GCM appends a 16 B tag -> 1,183 B + plaintext per ticket
+    on EVM the memo is posted as text: commerce.ts:304 postMemo(..., stringToHex(sealedTicket)) with sealedTicket = "gloam2t." + base64url(...) -> ~4/3 expansion
+    scan bench rerun: scan_bench_rerun.txt (3 runs x 3000, Apple M4, node v24.15.0/OpenSSL 3.5.5): medians P-256 32.5, ML-KEM-768 decaps 15.57, AES-GCM 1.61, X25519 16.73 us -> 49.7 us/memo PQ, 18.3 us classic
+(d) chain: pqvault_logs_p1.json (eth.blockscout.com API v2, read-only, 19 events, no next page):
+    Shielded x3: blk 26620616 USDC 4.494271 from router 0xbb7f..; blk 26620617 0.00406955 ETH from router; blk 26620624 0.0152 ETH from 0x76b7..D4D8
+    Unshielded x2: blk 26634510 0.0152 ETH -> 0x76b7..; blk 26634517 0.00406955 ETH -> 0x76b7..; no transfer events
+    ShieldVerifierSet 0x7255F411.. blk 26589845; OwnershipTransferred -> 0xae5e..bD47 blk 26589857
+EF page: HTTP 200, contains "BN254 should now be treated as insecure, including against classical, non-quantum attackers" (ef_bn254_check.txt)
+(a) spot checks: relay/server.ts:63 quote present; ARCHITECTURE.md:218-219 note scheme Poseidon(secret, amount, asset)/Poseidon(secret, commitment); IncrementalMerkleTreePoseidon.sol:106-111 every root stays valid permanently

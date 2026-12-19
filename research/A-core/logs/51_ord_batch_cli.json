@@ -1,0 +1,32 @@
+{
+  "commit": "4fe3318bd48e5309439ca8527147126a84043d898702e21864da703f7313959f",
+  "commit_psbt": null,
+  "inscriptions": [
+    {
+      "destination": "bcrt1pwgexy38h5rmngw2vn2tlx0u2scceqw65dwwmcy0p92h3sv9njhsqtkx5cv",
+      "id": "2e006015817a7d9a499cb3a1a6e4b0c2f56f8a0991842772a851b4506bd09df1i0",
+      "location": "2e006015817a7d9a499cb3a1a6e4b0c2f56f8a0991842772a851b4506bd09df1:0:0"
+    },
+    {
+      "destination": "bcrt1pnay2phmhaetf0fztusy0g0kn20t805cg4kv97qyzc3u4lzdp7haqsvhz3e",
+      "id": "2e006015817a7d9a499cb3a1a6e4b0c2f56f8a0991842772a851b4506bd09df1i1",
+      "location": "2e006015817a7d9a499cb3a1a6e4b0c2f56f8a0991842772a851b4506bd09df1:1:0"
+    },
+    {
+      "destination": "bcrt1ppfmj356x9aq8d9gan37374mzvdegfgfa7654mfxmwu4kfwveg2qq5j24rk",
+      "id": "2e006015817a7d9a499cb3a1a6e4b0c2f56f8a0991842772a851b4506bd09df1i2",
+      "location": "2e006015817a7d9a499cb3a1a6e4b0c2f56f8a0991842772a851b4506bd09df1:2:0"
+    },
+    {
+      "destination": "bcrt1p3wmxqf54xhuf8ruvcvxkx22qy06m2cwr28g4pj3q649w67kxpfeqkhxt4c",
+      "id": "2e006015817a7d9a499cb3a1a6e4b0c2f56f8a0991842772a851b4506bd09df1i3",
+      "location": "2e006015817a7d9a499cb3a1a6e4b0c2f56f8a0991842772a851b4506bd09df1:3:0"
+    }
+  ],
+  "parents": [],
+  "reveal": "2e006015817a7d9a499cb3a1a6e4b0c2f56f8a0991842772a851b4506bd09df1",
+  "reveal_broadcast": true,
+  "reveal_psbt": null,
+  "rune": null,
+  "total_fees": 1422
+}

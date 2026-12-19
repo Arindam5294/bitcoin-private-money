@@ -1,0 +1,1 @@
+error: unsupported file extension `.wasm`, supported extensions: apng asc avif bin binpb cbor css flac gif glb gltf html jpg js json jxl md mp3 mp4 opus otf pdf png py stl svg torrent ttf txt wav webm webp woff woff2 yaml

@@ -1,0 +1,46 @@
+   |
+   |
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+help: consider removing the workspace dependency `ark-ec`
+   |
+   |
+help: consider removing the workspace dependency `ark-groth16`
+   |
+   |
+help: consider removing the workspace dependency `ark-r1cs-std`
+   |
+   |
+help: consider removing the workspace dependency `ark-relations`
+   |
+   |
+help: consider removing the workspace dependency `ark-snark`
+   |
+   |
+help: consider removing the workspace dependency `clap`
+   |
+   |
+help: consider removing the workspace dependency `pbit-btc`
+   |
+   |
+help: consider removing the workspace dependency `pbit-circuit`
+   |
+   |
+help: consider removing the workspace dependency `pbit-ledger`
+   Compiling pbit-btc v0.0.1 (<scratchpad>/ws/crates/pbit-btc)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.25s
+     Running tests/regtest.rs (target/debug/build/pbit-btc/250af706204af4fd/out/regtest-250af706204af4fd)
+
+running 6 tests
+test fetch_block_coinbase_and_fee_consistency ... ok
+test non_push_opcode_envelope_is_ignored_but_mined ... ok
+test publish_payload_sizes_and_read_back ... payload 1 B: commit 844dbf0230208ac3c51a3fa8b2bd2334a27af469a889130c87e007f56bfa50d9 reveal 93368b224966ef2e2a7480938d3792c44f02c9ce0a294b2531cad4deef06b453 vsize 132 fee 264 sat, submitted as package, block 687 positions commit 1 reveal 2
+payload 520 B: commit d1793b158ed1d7eba207cf48f5272020de1c38faa87b1bb9db401e55b3f08a64 reveal a6aaca843c1f829af35e4e71f9fa89f176994c522078310a28008e55d1727c13 vsize 262 fee 524 sat, submitted as package, block 688 positions commit 1 reveal 2
+payload 521 B: commit 6b91c9f5aa297275bd59926073ff84461b706ffe2e00e0c8c21e284d573657b2 reveal ed7f3072fb032eb488625fafcdc2d0661a7620db078ce7643f4a377d32508032 vsize 263 fee 526 sat, submitted as package, block 689 positions commit 1 reveal 2
+payload 50000 B: commit 9f41ca2723576258ac8ef61b6646de5e47e829749f778388eef00663bfd70e0d reveal d6306bf7a80c869a544dc298e98fd465898430f1f80711055222a44593bc6d0d vsize 12704 fee 25408 sat, submitted as package, block 690 positions commit 1 reveal 2
+ok
+test publish_sequential_mode_and_plan_signature ... ok
+test recover_commit_without_reveal ... ok
+test several_envelopes_order_in_one_tx ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.53s
+

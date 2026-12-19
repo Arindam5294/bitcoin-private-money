@@ -1,0 +1,30 @@
+AGREE    "valid leaf, 30 B"
+AGREE    "valid leaf, 600 B (two chunks)"
+AGREE    "valid leaf, zero chunks -> empty payload"
+AGREE    "envelope without the <key> OP_CHECKSIG prefix -> none"
+AGREE    "two envelopes in one leaf -> none (one envelope per input)"
+AGREE    "trailing opcode after OP_ENDIF -> none"
+AGREE    "non-push opcode OP_NOP inside envelope -> none"
+AGREE    "OP_SUCCESS80 byte (0x50) inside envelope -> none"
+AGREE    "empty push OP_0 as a chunk -> none"
+AGREE    "OP_1 instead of a 1-byte push -> none"
+AGREE    "non-minimal OP_PUSHDATA1 for 30 bytes -> none"
+AGREE    "non-minimal OP_PUSHDATA2 for 200 bytes -> none"
+AGREE    "version 0x01 -> none"
+AGREE    "version as OP_0 instead of push 0x00 -> none"
+AGREE    "tag 'ord' -> none"
+AGREE    "missing OP_ENDIF -> none"
+AGREE    "truncated push -> none"
+AGREE    "key pushed with OP_PUSHDATA1 -> none"
+AGREE    "OP_CHECKSIGVERIFY instead of OP_CHECKSIG -> none"
+AGREE    encoder n=1
+AGREE    encoder n=75
+AGREE    encoder n=76
+AGREE    encoder n=255
+AGREE    encoder n=256
+AGREE    encoder n=520
+AGREE    encoder n=521
+AGREE    encoder n=1040
+AGREE    encoder n=1041
+AGREE    encoder n=50000
+divergences: 0

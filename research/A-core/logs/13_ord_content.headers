@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+content-type: application/octet-stream
+content-security-policy: default-src 'self' 'unsafe-eval' 'unsafe-inline' data: blob:
+content-security-policy: default-src *:*/content/ *:*/blockheight *:*/blockhash *:*/blockhash/ *:*/blocktime *:*/r/ 'unsafe-eval' 'unsafe-inline' data: blob:
+cache-control: public, max-age=1209600, immutable
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+access-control-allow-origin: *
+vary: accept-encoding
+content-length: 615
+date: Wed, 16 Dec 2026 13:01:42 GMT
+

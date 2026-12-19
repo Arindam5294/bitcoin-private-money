@@ -1,0 +1,24 @@
+   = note: `cargo::unused_workspace_dependencies` is set to `warn` by default
+warning: workspace (manifest) generated 12 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.21s
+     Running tests/regtest_e2e.rs (target/debug/build/pbit-relayer/24d463b2c675897f/out/regtest_e2e-24d463b2c675897f)
+
+running 2 tests
+test mint_then_relayed_transfer_with_fee_floor ... relayer init: address "pbrt1qqzp77p0vzjwr78fak983sz05qxhm8klg5qe340aq0jcvpuynrrqxqm64sly2uqtks60l9c0m0wxnxa0d2k23rvnats3xqp0nhfmxjct2s3gzplj" birth 761 (words not logged)
+MINT block 761; under-floor carrier 33843cee44618b29b9f500bd6851c2a324ad9f1f705702320fe0d7ab63b7f732 ignored; relayed reveal "e36ca3e5982c14fa47998450b2c35663e35ebd526b3c779ab8a4ad9f553bf992" applied (vsize 272, fee 544 sat); digest bfe4ab42f951a13b1022e0f6418015226c7a738f6aa1581c45a375feb0f9c111
+pbit restored from the relayer words: Balance: 1 spendable
+ok
+test shallow_anchor_reorg_pending_and_recover ... 
+thread 'shallow_anchor_reorg_pending_and_recover' (30653347) panicked at crates/pbit-relayer/tests/regtest_e2e.rs:85:44:
+valid witness: input 0: Merkle path does not reach the anchor
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+FAILED
+
+failures:
+
+failures:
+    shallow_anchor_reorg_pending_and_recover
+
+test result: FAILED. 1 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 11.83s
+
+error: test failed, to rerun pass `-p pbit-relayer --test regtest_e2e`

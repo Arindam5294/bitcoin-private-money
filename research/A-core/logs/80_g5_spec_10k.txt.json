@@ -1,0 +1,17 @@
+{
+  "commit": "fd54f9c9bb61fb18e6b1e99ecdbba7e8c6fd6bf33a33b1ff3bec3cec88012d8c",
+  "commit_psbt": null,
+  "inscriptions": [
+    {
+      "destination": "bcrt1plg30urx6fd2s2wetmyqtmyd00ccxyagnjmdtu6eatx2gnwp8gqesy54p0s",
+      "id": "c8924a95af076451c68207188544b860fb4590483d93eaffc7e13ce55bb4cd32i0",
+      "location": "c8924a95af076451c68207188544b860fb4590483d93eaffc7e13ce55bb4cd32:0:0"
+    }
+  ],
+  "parents": [],
+  "reveal": "c8924a95af076451c68207188544b860fb4590483d93eaffc7e13ce55bb4cd32",
+  "reveal_broadcast": true,
+  "reveal_psbt": null,
+  "rune": null,
+  "total_fees": 2867
+}

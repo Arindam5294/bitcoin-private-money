@@ -1,0 +1,24 @@
+# pruned node (node3: -prune=1 -fastprune -blockfilterindex=1), synced from node1; tip 671
+block 214 hash 3d2b6b01552def62c2560ddb97dda76dad06d2d11f2c336d34743c9307663eb2 (contains the 36 size-test txs)
+before prune: getblock 214:
+101048 bytes 37 txs
+blk files before: 14
+pruneblockchain 380 -> 265
+blk files after: 2
+pruneheight 266 pruned True
+after prune: getblock 214 ->
+error code: -1
+error message:
+Block not available (pruned data)
+
+BIP158 getblockfilter 214 ->
+filter bytes 38
+gettxout (UTXO set) of reveal 0b179a59...:0 ->
+5.46e-06 witness_v1_taproot
+getrawtransaction same reveal on pruned node ->
+error code: -5
+error message:
+No such mempool transaction. Use -txindex or provide a block hash to enable blockchain transaction queries. Use gettransaction for wallet transactions.
+
+localservicesnames: ['WITNESS', 'NETWORK_LIMITED', 'P2P_V2']
+node1 localservicesnames: ['NETWORK', 'WITNESS', 'NETWORK_LIMITED', 'P2P_V2']

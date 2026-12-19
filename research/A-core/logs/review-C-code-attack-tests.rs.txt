@@ -1,0 +1,413 @@
+//! Three isolated wallets on a simulated chain, with REAL Groth16 proofs (pbit-circuit, insecure
+//! single-party setup) and the real record codec / ext_hash (pbit-core record.rs).
+//!
+//! `SimChain` replaces bitcoind + pbit-ledger: it applies the checks of spec §8.2 that matter to the
+//! wallet (canonical re-encoding, anchor window, expiry, fresh distinct nullifiers, MINT signature,
+//! ext_hash recomputed from M, Groth16 verify) and keeps tree, nullifiers and roots per block.
+//! It does NOT test transport, the carrier-transaction rules (V-1, batching) or reorgs: those belong
+//! to pbit-btc / pbit-ledger and to the regtest integration.
+use crate::backend::{to_circuit_witness, Anchor, Chain, ChainRecord, Prover, TransferWitness};
+use crate::{keys, plan, scan, transfer};
+use bitcoin::secp256k1::{schnorr, Message, Secp256k1, SecretKey, XOnlyPublicKey};
+use pbit_core::field::fr_to_le;
+use pbit_core::merkle::{MerklePath, Tree};
+use pbit_core::note::{asset_from_manifest_id, Address};
+use pbit_core::record::{Kind, Record};
+use pbit_core::{Fr, MAGIC_REGTEST};
+use std::collections::HashSet;
+use std::sync::OnceLock;
+
+fn circuit_keys() -> &'static pbit_circuit::Keys {
+    static K: OnceLock<pbit_circuit::Keys> = OnceLock::new();
+    K.get_or_init(|| pbit_circuit::setup_insecure_single_party([7u8; 32]))
+}
+
+struct SimProver;
+impl Prover for SimProver {
+    fn vk_id(&self) -> [u8; 32] { pbit_circuit::vk_id(&circuit_keys().vk) }
+    fn prove(&self, public: &[Fr; 10], w: &TransferWitness) -> anyhow::Result<[u8; 192]> {
+        pbit_circuit::prove(&circuit_keys().pk, public, &to_circuit_witness(w))
+    }
+}
+
+struct SimChain {
+    tree: Tree,
+    nfs: HashSet<[u8; 32]>,
+    blocks: Vec<(Fr, [u8; 32])>,
+    records: Vec<ChainRecord>,
+    issuer: XOnlyPublicKey,
+    asset: Fr,
+    minted: u64,
+    /// manifest.activation_height: records below it are ignored (V0); roots below it are empty.
+    activation: u32,
+}
+
+impl SimChain {
+    fn new(issuer: &SecretKey, asset: Fr) -> Self { Self::with_activation(issuer, asset, 1) }
+    fn with_activation(issuer: &SecretKey, asset: Fr, activation: u32) -> Self {
+        let secp = Secp256k1::new();
+        let tree = Tree::new();
+        let genesis = (tree.root(), [0u8; 32]);
+        SimChain { tree, nfs: HashSet::new(), blocks: vec![genesis], records: vec![], issuer: issuer.x_only_public_key(&secp).0, asset, minted: 0, activation }
+    }
+    fn tip_height(&self) -> u32 { self.blocks.len() as u32 - 1 }
+
+    /// Mine one block with `recs`, in order. Returns the verdict per record.
+    fn mine(&mut self, recs: Vec<Record>) -> Vec<Result<(), String>> {
+        let h = self.blocks.len() as u32;
+        let mut out = vec![];
+        for (i, r) in recs.into_iter().enumerate() {
+            let verdict = self.check(&r, h);
+            if verdict.is_ok() {
+                self.nfs.insert(fr_to_le(&r.nf[0]));
+                self.nfs.insert(fr_to_le(&r.nf[1]));
+                let pos = [self.tree.append(r.cm[0]), self.tree.append(r.cm[1]), self.tree.append(r.cm[2])];
+                self.minted += r.v_pub_in;
+                self.records.push(ChainRecord { height: h, txid: format!("sim-{h}-{i}"), record: r, cm_positions: pos });
+            }
+            out.push(verdict);
+        }
+        let mut hash = [0u8; 32];
+        hash[..4].copy_from_slice(&h.to_le_bytes());
+        hash[4] = 0xb1;
+        self.blocks.push((self.tree.root(), hash));
+        out
+    }
+    fn mine_empty(&mut self, n: u32) { for _ in 0..n { self.mine(vec![]); } }
+
+    fn check(&self, r: &Record, h: u32) -> Result<(), String> {
+        if h < self.activation { return Err("not active".into()); }
+        let decoded = Record::decode(&r.encode()).map_err(|e| format!("decode: {e}"))?;
+        if &decoded != r { return Err("non-canonical encoding".into()); }
+        if !(r.anchor_height < h && h - r.anchor_height <= 2016) { return Err("anchor outside window".into()); }
+        if r.anchor_height + 1 < self.activation { return Err("anchor before activation - 1".into()); }
+        if h > r.expiry_height { return Err("expired".into()); }
+        let (n0, n1) = (fr_to_le(&r.nf[0]), fr_to_le(&r.nf[1]));
+        if n0 == n1 || self.nfs.contains(&n0) || self.nfs.contains(&n1) { return Err("nullifier already spent".into()); }
+        if r.kind == Kind::Mint {
+            let sig = schnorr::Signature::from_slice(&r.issuer_sig.ok_or("no issuer signature")?).map_err(|_| "bad signature")?;
+            Secp256k1::verification_only()
+                .verify_schnorr(&sig, &Message::from_digest(r.mint_sighash()), &self.issuer)
+                .map_err(|_| "issuer signature invalid")?;
+        }
+        let (root, bh) = self.blocks[r.anchor_height as usize];
+        let ext = r.ext_hash(&MAGIC_REGTEST, &SimProver.vk_id(), &bh);
+        let asset_pub = if r.kind == Kind::Transfer { Fr::from(0u64) } else { self.asset };
+        let public = r.public_inputs(root, asset_pub, ext);
+        if !pbit_circuit::verify(&circuit_keys().vk, &public, &r.proof) { return Err("proof invalid".into()); }
+        Ok(())
+    }
+}
+
+impl Chain for SimChain {
+    fn sync(&mut self) -> anyhow::Result<u32> { Ok(self.tip_height()) }
+    fn tip(&self) -> Option<(u32, [u8; 32])> { Some((self.tip_height(), self.blocks.last().unwrap().1)) }
+    fn anchor(&self, height: u32) -> Option<Anchor> {
+        self.blocks.get(height as usize).map(|(root, h)| Anchor { height, root: *root, block_hash: *h })
+    }
+    fn path_at(&self, pos: u64, anchor_height: u32) -> Option<MerklePath> {
+        let n = self.records.iter().take_while(|r| r.height <= anchor_height).map(|r| r.cm_positions[2] + 1).max().unwrap_or(0);
+        let mut t = self.tree.clone();
+        t.truncate(n);
+        (t.root() == self.blocks[anchor_height as usize].0).then(|| t.path(pos)).flatten()
+    }
+    fn records_since(&self, height: u32) -> Vec<ChainRecord> { self.records.iter().filter(|r| r.height >= height).cloned().collect() }
+    fn save(&self) -> anyhow::Result<()> { Ok(()) }
+}
+
+struct W { seed: [u8; 64], view: scan::ViewKeys, spend: transfer::SpendKeys, birth: u32 }
+
+fn asset() -> Fr { asset_from_manifest_id(&[0x11; 36]) }
+fn wallet(tag: u8, birth: u32) -> W {
+    let seed = [tag; 64];
+    let (view, spend) = keys::wallet_keys(&seed, asset());
+    W { seed, view, spend, birth }
+}
+fn addr(w: &W) -> Address { Address { a_pk: w.spend.a_pk, pk_enc: w.spend.pk_enc } }
+fn params_for(c: &SimChain) -> transfer::Params {
+    transfer::Params { asset: asset(), activation_height: c.activation, vk_index: 0, expiry_blocks: 144 }
+}
+
+fn balance(w: &W, c: &SimChain) -> u64 {
+    let cache = scan::rescan(&w.view, c, w.birth);
+    let anchor = plan::anchor_height(c.tip_height(), plan::ANCHOR_CONFIRMATIONS).unwrap();
+    scan::spendable(&cache, anchor, &[]).iter().map(|n| n.v).sum()
+}
+
+fn build(c: &SimChain, from: &W, req: transfer::Request) -> anyhow::Result<Record> {
+    let cache = scan::rescan(&from.view, c, from.birth);
+    let anchor = plan::choose_anchor(c.tip_height(), c.activation).unwrap_or(0);
+    let notes = scan::spendable(&cache, anchor, &[]);
+    Ok(transfer::build(c, &SimProver, &from.spend, &params_for(c), &notes, req)?.record)
+}
+
+/// Publish one record and wait for 3 confirmations.
+fn confirm(c: &mut SimChain, r: Record) {
+    let v = c.mine(vec![r]);
+    assert_eq!(v, vec![Ok(())]);
+    c.mine_empty(2);
+}
+
+#[test]
+fn alice_bob_carla_63_25_12_and_restore() {
+    let issuer = SecretKey::from_slice(&[3u8; 32]).unwrap();
+    let mut c = SimChain::new(&issuer, asset());
+    c.mine_empty(3);
+    let (alice, bob, carla) = (wallet(1, 0), wallet(2, 0), wallet(3, 0));
+
+    let mint = build(&c, &alice, transfer::Request::Mint { to: addr(&alice), amount: 100, issuer_key: &issuer }).unwrap();
+    confirm(&mut c, mint);
+    assert_eq!(balance(&alice, &c), 100);
+
+    let a_to_b = build(&c, &alice, transfer::Request::Transfer { to: addr(&bob), amount: 37, relayer: None }).unwrap();
+    // Bob opens only output 0, Carla nothing, Alice outputs 1 (63) and 2 (zero-value)
+    assert_eq!(scan::own_outputs(&bob.view, &a_to_b).iter().map(|f| (f.output, f.note.v)).collect::<Vec<_>>(), vec![(0, 37)]);
+    assert!(scan::own_outputs(&carla.view, &a_to_b).is_empty());
+    assert_eq!(scan::own_outputs(&alice.view, &a_to_b).iter().map(|f| (f.output, f.note.v)).collect::<Vec<_>>(), vec![(1, 63), (2, 0)]);
+    confirm(&mut c, a_to_b);
+    assert_eq!((balance(&alice, &c), balance(&bob, &c)), (63, 37));
+
+    let b_to_c = build(&c, &bob, transfer::Request::Transfer { to: addr(&carla), amount: 12, relayer: None }).unwrap();
+    confirm(&mut c, b_to_c);
+    assert_eq!((balance(&alice, &c), balance(&bob, &c), balance(&carla, &c)), (63, 25, 12));
+    assert_eq!(c.minted, 100);
+
+    // history in plain terms
+    let kinds = |w: &W| scan::rescan(&w.view, &c, w.birth).events.iter().map(|e| (e.kind.clone(), e.amount)).collect::<Vec<_>>();
+    assert_eq!(kinds(&alice), vec![("received (mint)".to_string(), 100), ("sent".to_string(), 37)]);
+    assert_eq!(kinds(&bob), vec![("received".to_string(), 37), ("sent".to_string(), 12)]);
+    assert_eq!(kinds(&carla), vec![("received".to_string(), 12)]);
+
+    // restore: a wallet rebuilt from Bob's seed alone (no cache) finds the same notes and spent status
+    let before = scan::rescan(&bob.view, &c, 0);
+    let restored = wallet(2, 0);
+    assert_eq!(restored.seed, bob.seed);
+    assert_eq!(scan::rescan(&restored.view, &c, 0), before);
+    assert_eq!(balance(&restored, &c), 25);
+    // a birth height after the payment loses it: the birth height is part of the backup
+    assert_eq!(balance(&wallet(2, c.tip_height()), &c), 0);
+}
+
+#[test]
+fn relayer_fee_two_inputs_and_rejections() {
+    let issuer = SecretKey::from_slice(&[4u8; 32]).unwrap();
+    let mut c = SimChain::new(&issuer, asset());
+    c.mine_empty(3);
+    let (alice, bob, carla, relayer) = (wallet(11, 0), wallet(12, 0), wallet(13, 0), wallet(14, 0));
+    let mint = build(&c, &alice, transfer::Request::Mint { to: addr(&alice), amount: 50, issuer_key: &issuer }).unwrap();
+    confirm(&mut c, mint);
+
+    // relayer fee: output 2 pays the relayer privately
+    let paid = build(&c, &alice, transfer::Request::Transfer { to: addr(&bob), amount: 10, relayer: Some((addr(&relayer), 2)) }).unwrap();
+    assert_eq!(scan::own_outputs(&relayer.view, &paid).iter().map(|f| (f.output, f.note.v)).collect::<Vec<_>>(), vec![(2, 2)]);
+    confirm(&mut c, paid);
+    assert_eq!((balance(&alice, &c), balance(&bob, &c), balance(&relayer, &c)), (38, 10, 2));
+
+    // altered records are rejected by the chain: ciphertext (bound by ext_hash) and commitment (public input)
+    let good = build(&c, &alice, transfer::Request::Transfer { to: addr(&carla), amount: 5, relayer: None }).unwrap();
+    let mut bad_ct = good.clone();
+    bad_ct.ct[0][10] ^= 1;
+    let mut bad_cm = good.clone();
+    bad_cm.cm[0] = bad_cm.cm[1];
+    let mut late = good.clone();
+    late.expiry_height = c.tip_height();
+    assert_eq!(c.mine(vec![bad_ct, bad_cm, late]), vec![Err("proof invalid".into()), Err("proof invalid".into()), Err("expired".into())]);
+
+    // double spend: two records from the same note, only the first counts
+    let other = build(&c, &alice, transfer::Request::Transfer { to: addr(&bob), amount: 7, relayer: None }).unwrap();
+    assert_eq!(c.mine(vec![good, other]), vec![Ok(()), Err("nullifier already spent".into())]);
+    c.mine_empty(2);
+    assert_eq!((balance(&alice, &c), balance(&carla, &c), balance(&bob, &c)), (33, 5, 10));
+
+    // two real inputs: Bob returns 9, then Alice (33 + 9) pays 40, more than any single note
+    let back = build(&c, &bob, transfer::Request::Transfer { to: addr(&alice), amount: 9, relayer: None }).unwrap();
+    confirm(&mut c, back);
+    let two = build(&c, &alice, transfer::Request::Transfer { to: addr(&carla), amount: 40, relayer: None }).unwrap();
+    confirm(&mut c, two);
+    assert_eq!((balance(&alice, &c), balance(&carla, &c), balance(&bob, &c)), (2, 45, 1));
+
+    // not enough in two notes / not enough at all: clear errors, nothing built
+    let e = build(&c, &alice, transfer::Request::Transfer { to: addr(&bob), amount: 3, relayer: None }).err().unwrap();
+    assert!(e.to_string().starts_with("Not enough funds"), "{e}");
+}
+
+/// Spec 0.6 §8.5.1: the first MINT anchors on activation − 1 (empty root), with fewer than 3 confirmations.
+#[test]
+fn first_mint_anchors_on_the_block_before_activation() {
+    let issuer = SecretKey::from_slice(&[5u8; 32]).unwrap();
+    let mut c = SimChain::with_activation(&issuer, asset(), 4);
+    c.mine_empty(2); // tip 2: block 3 (= activation - 1) does not exist yet
+    let alice = wallet(21, 0);
+    let e = build(&c, &alice, transfer::Request::Mint { to: addr(&alice), amount: 10, issuer_key: &issuer }).err().unwrap();
+    assert!(e.to_string().contains("not active yet"), "{e}");
+    c.mine_empty(1); // tip 3 = activation - 1
+    let mint = build(&c, &alice, transfer::Request::Mint { to: addr(&alice), amount: 10, issuer_key: &issuer }).unwrap();
+    assert_eq!(mint.anchor_height, 3, "anchor = activation - 1");
+    assert_eq!(c.mine(vec![mint]), vec![Ok(())], "included in the activation block");
+    c.mine_empty(2);
+    assert_eq!(balance(&alice, &c), 10);
+}
+
+struct NoProver;
+impl Prover for NoProver {
+    fn vk_id(&self) -> [u8; 32] { [0; 32] }
+    fn prove(&self, _: &[Fr; 10], _: &TransferWitness) -> anyhow::Result<[u8; 192]> { panic!("no proof may be built") }
+}
+
+/// Spec 0.6 §8.5.3: zero public amounts are refused before any note selection or proof.
+#[test]
+fn zero_public_amounts_are_refused_before_proving() {
+    let issuer = SecretKey::from_slice(&[6u8; 32]).unwrap();
+    let mut c = SimChain::new(&issuer, asset());
+    c.mine_empty(3);
+    let w = wallet(31, 0);
+    let p = params_for(&c);
+    let cases = [
+        (transfer::Request::Mint { to: addr(&w), amount: 0, issuer_key: &issuer }, "mint of 0"),
+        (transfer::Request::Burn { amount: 0, dest: b"bcrt1q".to_vec(), relayer: None }, "burn of 0"),
+        (transfer::Request::Transfer { to: addr(&w), amount: 0, relayer: None }, "at least 1"),
+    ];
+    for (req, msg) in cases {
+        let e = transfer::build(&c, &NoProver, &w.spend, &p, &[], req).err().unwrap();
+        assert!(e.to_string().contains(msg), "{e}");
+    }
+}
+
+// ===================================================================================================
+// A-core review of C's wallet (SCRATCH COPY ONLY, not in the repository): attack tests.
+// ===================================================================================================
+mod a_core_attacks {
+    use super::*;
+    use crate::backend::{InputWitness, OutputWitness};
+    use pbit_core::encryption::{encrypt_outputs, NotePlaintext};
+    use pbit_core::field::{fr_from_le_canonical, fr_from_u64};
+    use pbit_core::merkle::DEPTH;
+    use pbit_core::note::{commit_key, rcm_from_rseed, rho_out, Note};
+    use std::path::PathBuf;
+
+    fn fr(h: &str) -> Fr { fr_from_le_canonical(&hex::decode(h).unwrap().try_into().unwrap()).unwrap() }
+
+    /// A1. A malicious sender commits output 2 as a zero-value note to itself, but encrypts ct_2 to the
+    /// victim (Carla) with v = 999. The proof covers the forged ciphertext (ext_hash over M), so the chain
+    /// accepts the record. The victim's AEAD opens; only the commitment check protects her.
+    #[test]
+    fn a1_forged_output2_ciphertext_to_victim_is_not_credited() {
+        let issuer = SecretKey::from_slice(&[5u8; 32]).unwrap();
+        let mut c = SimChain::new(&issuer, asset());
+        c.mine_empty(3);
+        let (alice, bob, carla) = (wallet(21, 0), wallet(22, 0), wallet(23, 0));
+        let mint = build(&c, &alice, transfer::Request::Mint { to: addr(&alice), amount: 100, issuer_key: &issuer }).unwrap();
+        confirm(&mut c, mint);
+        let cache = scan::rescan(&alice.view, &c, 0);
+        let anchor_h = plan::anchor_height(c.tip_height(), plan::ANCHOR_CONFIRMATIONS).unwrap();
+        let n = scan::spendable(&cache, anchor_h, &[])[0].clone();
+        let a = asset();
+        let in0 = Note { owner: alice.spend.a_pk, v: n.v, asset: a, rho: fr(&n.rho), rcm: fr(&n.rcm) };
+        let in1 = Note { owner: alice.spend.a_pk, v: 0, asset: a, rho: fr_from_u64(777), rcm: fr_from_u64(778) };
+        let nf = [in0.nullifier(&alice.spend.nk), in1.nullifier(&alice.spend.nk)];
+        let owners = [addr(&bob), addr(&alice), addr(&alice)];
+        let values = [10u64, 90, 0];
+        let rseeds = [[1u8; 32], [2u8; 32], [3u8; 32]];
+        let cm: [Fr; 3] = std::array::from_fn(|j| Note { owner: owners[j].a_pk, v: values[j], asset: a, rho: rho_out(&nf[0], &nf[1], j as u8), rcm: rcm_from_rseed(&rseeds[j]) }.cm());
+        // forged: output 2 plaintext says 999 and is encrypted to Carla
+        let pts = [NotePlaintext { v: 10, rseed: rseeds[0], asset: a }, NotePlaintext { v: 90, rseed: rseeds[1], asset: a }, NotePlaintext { v: 999, rseed: rseeds[2], asset: a }];
+        let esk = SecretKey::from_slice(&[0x55; 32]).unwrap();
+        let (epk, ct) = encrypt_outputs(&esk, &[owners[0].pk_enc, owners[1].pk_enc, carla.spend.pk_enc], &pts);
+        let mut rec = Record {
+            record_version: 0, kind: Kind::Transfer, vk_index: 0, anchor_height: anchor_h, expiry_height: c.tip_height() + 144,
+            nf, cm, epk, ct, proof: [0; 192], v_pub_in: 0, v_pub_out: 0, issuer_sig: None, dest: vec![], memo: vec![],
+        };
+        let (root, bh) = c.blocks[anchor_h as usize];
+        let public = rec.public_inputs(root, Fr::from(0u64), rec.ext_hash(&MAGIC_REGTEST, &SimProver.vk_id(), &bh));
+        let w = TransferWitness {
+            ask: alice.spend.ask, nsk: alice.spend.nsk, asset: a,
+            inputs: [
+                InputWitness { v: n.v, rho: in0.rho, rcm: in0.rcm, path: c.path_at(n.position, anchor_h).unwrap() },
+                InputWitness { v: 0, rho: in1.rho, rcm: in1.rcm, path: MerklePath { siblings: [Fr::from(0u64); DEPTH], bits: [false; DEPTH] } },
+            ],
+            outputs: std::array::from_fn(|j| OutputWitness { owner: owners[j].a_pk, v: values[j], rcm: rcm_from_rseed(&rseeds[j]) }),
+        };
+        rec.proof = SimProver.prove(&public, &w).unwrap();
+        assert_eq!(c.mine(vec![rec.clone()]), vec![Ok(())], "the forged record is valid for the chain");
+        c.mine_empty(2);
+        // Carla's AEAD opens ct_2 with v = 999 ...
+        let shared = pbit_core::encryption::shared_secret(&carla.view.ivk_enc, &rec.epk).unwrap();
+        assert_eq!(pbit_core::encryption::try_decrypt(&shared, &rec.epk, &rec.ct[2], 2).unwrap().v, 999);
+        // ... but the wallet does not credit it (commitment check, spec §6.4)
+        assert!(scan::own_outputs(&carla.view, &rec).is_empty());
+        assert_eq!((balance(&alice, &c), balance(&bob, &c), balance(&carla, &c)), (90, 10, 0));
+        // and Alice's own zero-value output 2 is not readable by Alice any more (sent to Carla's key): no effect on her balance
+        assert_eq!(scan::own_outputs(&alice.view, &rec).iter().map(|f| f.output).collect::<Vec<_>>(), vec![1]);
+    }
+
+    fn scratch_home(tag: &str) -> PathBuf {
+        let d = PathBuf::from(format!("<scratchpad>/A-core-review-C-wallet/homes/{tag}-{}", std::process::id()));
+        let _ = std::fs::remove_dir_all(&d);
+        d
+    }
+    const WORDS: &str = "abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon abandon about";
+
+    /// A2. Restore (any birth height) resets `next_commit_index` to 0. With spec 0.3 §7.2 the commit's
+    /// internal key is `commit_key_i` and appears in the reveal's control block, so the first self-publish
+    /// after a restore re-uses the internal key of the first self-publish before it: the two payments are
+    /// publicly linkable. Also: a birth height beyond the tip is accepted without any warning.
+    #[test]
+    fn a2_restore_reuses_commit_key_and_accepts_any_birth() {
+        let original = crate::Ctx { home: crate::store::Home::new(scratch_home("orig")) };
+        crate::cmd_restore(&original, WORDS, 5, None).unwrap();
+        let mut w = original.home.load_wallet().unwrap();
+        w.next_commit_index = 3; // the user self-published three payments (indices 0, 1, 2)
+        original.home.save_wallet(&w).unwrap();
+
+        let restored = crate::Ctx { home: crate::store::Home::new(scratch_home("restored")) };
+        crate::cmd_restore(&restored, WORDS, 5, None).unwrap();
+        let rw = restored.home.load_wallet().unwrap();
+        assert_eq!(rw.next_commit_index, 0, "restore forgets which commit keys were used");
+
+        let seed = keys::seed64(&keys::parse_mnemonic(WORDS).unwrap());
+        let secp = bitcoin::secp256k1::Secp256k1::new();
+        let k_before = commit_key(&seed, 0);
+        let k_after = commit_key(&seed, rw.next_commit_index);
+        let cb = |k: &SecretKey, payload: &[u8]| {
+            let (x, _) = k.x_only_public_key(&secp);
+            pbit_btc::CommitInfo::for_payload(&secp, &x, payload).unwrap().control_block.serialize()
+        };
+        let (old_cb, new_cb) = (cb(&k_before, b"payment before restore"), cb(&k_after, b"payment after restore"));
+        assert_eq!(old_cb[1..33], new_cb[1..33], "same internal key in both reveals' control blocks");
+
+        let far = crate::Ctx { home: crate::store::Home::new(scratch_home("far")) };
+        assert!(crate::cmd_restore(&far, WORDS, u32::MAX, None).is_ok(), "birth height beyond any tip accepted silently");
+    }
+
+    /// A3. The deployment's manifest file is not pinned by SHA256 (spec §9: clients are configured with the
+    /// manifest id AND its SHA256). A manifest with another issuer key and supply cap is accepted by the
+    /// wallet and by the ledger it builds: only the Poseidon and VK pins are checked.
+    #[test]
+    fn a3_forged_manifest_is_accepted() {
+        use pbit_core::manifest::{AssetInfo, Manifest, VkEntry};
+        let vk = circuit_keys().vk.clone();
+        let mk = |issuer: [u8; 32], cap: u64| Manifest {
+            activation_height: 1, anchor_window: 2016,
+            asset: AssetInfo { decimals: 0, issuer_xonly: hex::encode(issuer), name: "PBIT-TEST".into(), supply_cap: cap },
+            min_carrier_feerate: 1, network: "regtest".into(), poseidon_params_sha256: hex::encode(pbit_ledger::poseidon_params_sha256()),
+            protocol: "PBIT".into(), spec_sha256: "00".repeat(32), version: 0,
+            vks: vec![VkEntry { index: 0, system: "groth16".into(), vk_sha256: hex::encode(pbit_circuit::vk_id(&vk)), vk_inscription: "x".into(), pk_sha256: hex::encode(pbit_circuit::pk_sha256(&circuit_keys().pk)) }],
+        };
+        let secp = bitcoin::secp256k1::Secp256k1::new();
+        let real_issuer = SecretKey::from_slice(&[0x42; 32]).unwrap().x_only_public_key(&secp).0.serialize();
+        let attacker = SecretKey::from_slice(&[0x66; 32]).unwrap().x_only_public_key(&secp).0.serialize();
+        let dir = scratch_home("manifest");
+        std::fs::create_dir_all(&dir).unwrap();
+        for (name, m) in [("real.json", mk(real_issuer, 21_000_000)), ("forged.json", mk(attacker, 1u64 << 62))] {
+            // pretty-printed, not canonical: accepted as well
+            std::fs::write(dir.join(name), serde_json::to_string_pretty(&m).unwrap()).unwrap();
+            let dep = format!(r#"{{"network":"regtest","manifest_path":"{name}","manifest_id":"{}","vk_path":"vk","pk_path":"pk","rpc_url":"http://127.0.0.1:1","cookie_file":"c","core_wallet":"w"}}"#, "07".repeat(36));
+            std::fs::write(dir.join(format!("dep-{name}")), dep).unwrap();
+            let d = crate::config::Deployment::load(&dir.join(format!("dep-{name}"))).unwrap();
+            let loaded = d.manifest().expect("accepted without a SHA256 pin");
+            let r = pbit_ledger::Ledger::try_new(loaded, d.manifest_id_bytes().unwrap(), vec![vk.clone()]);
+            println!("{name}: wallet accepted the manifest; Ledger::try_new -> {:?}", r.as_ref().err());
+            assert!(r.is_ok(), "{name}");
+        }
+    }
+}

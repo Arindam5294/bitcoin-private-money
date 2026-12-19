@@ -1,0 +1,33 @@
+857f95451eb47826d273d19cb7eb9d723f0f5f6e159c34a74f7379e74eec88ca  research/C-gloam/logs/repl_scan_bench.mjs
+{
+ "node": "v24.15.0",
+ "openssl": "3.5.5",
+ "n": 3000,
+ "p256_ecdh_us_per_op": 32.408125,
+ "x25519_us_per_op": 16.750264,
+ "mlkem768_decaps_us_per_op": 15.763416666666666,
+ "mlkem768_ct_bytes": 1088,
+ "aesgcm200_us_per_op": 1.615847
+}
+{
+ "node": "v24.15.0",
+ "openssl": "3.5.5",
+ "n": 3000,
+ "p256_ecdh_us_per_op": 32.500458333333334,
+ "x25519_us_per_op": 16.599833333333333,
+ "mlkem768_decaps_us_per_op": 15.482805333333333,
+ "mlkem768_ct_bytes": 1088,
+ "aesgcm200_us_per_op": 1.6079029999999999
+}
+{
+ "node": "v24.15.0",
+ "openssl": "3.5.5",
+ "n": 3000,
+ "p256_ecdh_us_per_op": 32.51094466666667,
+ "x25519_us_per_op": 16.730277666666666,
+ "mlkem768_decaps_us_per_op": 15.574625,
+ "mlkem768_ct_bytes": 1088,
+ "aesgcm200_us_per_op": 1.5839306666666668
+}
+Apple M4
+Wed Dec 16 13:32:32 UTC 2026

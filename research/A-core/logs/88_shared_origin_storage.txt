@@ -1,0 +1,7 @@
+# Shared origin test (ord 0.29.2 server on 127.0.0.1:18521, regtest), 2026-12-16
+# writer inscription 53b6eefd06e99abd93be313919734381ba9777d1b6cfc5cd9d1acd64d9926751i0 (payloads/origin_writer.html)
+writer stored: TEST-ONLY-not-a-real-key-1797427275463 at origin http://127.0.0.1:18521
+# reader inscription 52ebda827d25472b0f67e2c7e08946615204143bf010cca2aa0bc22bea7f7364i0 (payloads/origin_reader.html), different inscriber/commit
+reader (different inscription) sees: TEST-ONLY-not-a-real-key-1797427275463 at origin http://127.0.0.1:18521
+# => every /content/<id> page shares one browser origin: localStorage/IndexedDB written by one inscription is readable by any other.
+# test value removed afterwards (localStorage.removeItem).

@@ -1,0 +1,26 @@
+    Blocking waiting for file lock on build directory
+   Compiling pbit-relayer v0.0.1 (crates/pbit-relayer)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.20s
+     Running unittests src/lib.rs (target/debug/build/pbit-relayer/fe559d78ea6912ac/out/pbit_relayer-fe559d78ea6912ac)
+
+running 6 tests
+test tests::feerate_floor_and_record_file_formats ... ok
+test tests::batch_selection_disjoint_nullifiers_max_and_weight has been running for over 60 seconds
+test tests::fee_note_checks has been running for over 60 seconds
+test tests::ledger_rejection_and_unknown_vk has been running for over 60 seconds
+test tests::tampered_proof_is_rejected_individually has been running for over 60 seconds
+test tests::valid_record_with_fee_to_relayer_is_accepted has been running for over 60 seconds
+test tests::batch_selection_disjoint_nullifiers_max_and_weight ... ok
+test tests::valid_record_with_fee_to_relayer_is_accepted ... ok
+test tests::ledger_rejection_and_unknown_vk ... ok
+test tests::tampered_proof_is_rejected_individually ... ok
+test tests::fee_note_checks ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 129.81s
+
+     Running unittests src/main.rs (target/debug/build/pbit-relayer/d8a65c12dc8ca8e0/out/pbit_relayer-d8a65c12dc8ca8e0)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

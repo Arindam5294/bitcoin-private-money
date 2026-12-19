@@ -1,0 +1,18 @@
+   Compiling pbit-relayer v0.0.1 (crates/pbit-relayer)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.16s
+     Running unittests src/lib.rs (target/debug/build/pbit-relayer/54887898f0c7f92f/out/pbit_relayer-54887898f0c7f92f)
+
+running 7 tests
+test tests::feerate_floor_and_record_file_formats ... ok
+test tests::mnemonic_derivation_matches_spec_and_wallet ... ok
+test tests::batch_selection_disjoint_nullifiers_max_and_weight ... ok
+test tests::ledger_rejection_and_unknown_vk ... ok
+test tests::fee_note_checks has been running for over 60 seconds
+test tests::tampered_proof_is_rejected_individually has been running for over 60 seconds
+test tests::valid_record_with_fee_to_relayer_is_accepted has been running for over 60 seconds
+test tests::valid_record_with_fee_to_relayer_is_accepted ... ok
+test tests::fee_note_checks ... ok
+test tests::tampered_proof_is_rejected_individually ... ok
+
+test result: ok. 7 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 148.87s
+
