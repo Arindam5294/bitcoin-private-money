@@ -1,0 +1,17 @@
+980413 0x20062000   Foundry USA
+980412 0x20008000   AntPool
+980411 0x20020000   Braiins Solo
+980410 0x2000e000   SpiderPool
+980409 0x20016000   AntPool
+980408 0x20800000   ViaBTC
+980407 0x3e000000   Foundry USA
+980406 0x3fffe000   Foundry USA
+980405 0x24c56000   Luxor
+980404 0x3fff0000   SpiderPool
+980403 0x20000000   OCEAN
+980402 0x20004000   AntPool
+980401 0x3fffe000   Luxor
+980400 0x38050000   F2Pool
+980399 0x20010000   AntPool
+blocks 15 bit5 0 bit4 0
+sample heights 980204..980413: blocks=210 versionbits-top=210 bit5(CTV client)=0 bit4(BIP110)=0

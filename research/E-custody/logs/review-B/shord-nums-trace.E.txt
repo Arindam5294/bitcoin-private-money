@@ -1,0 +1,54 @@
+P2TR(NUMS, no script) spk = 5120192c2a30cbd7d0352f94d4c31a43f767f1ef43d7ff6438839880ec075d81a9f6
+hop0 896803ff66162b19:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 647652c78ba433ef vin0, block 969350, outputs=2, nums_keyonly_outputs=1
+hop1 647652c78ba433ef:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 08957465de47f4de vin0, block 969358, outputs=2, nums_keyonly_outputs=1
+hop2 08957465de47f4de:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 13fdb17bcc0ecfaa vin0, block 969359, outputs=2, nums_keyonly_outputs=1
+hop3 13fdb17bcc0ecfaa:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by fb2b13f0fba15839 vin0, block 969360, outputs=2, nums_keyonly_outputs=1
+hop4 fb2b13f0fba15839:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by fd9b6a5126cfb9b4 vin0, block 969365, outputs=2, nums_keyonly_outputs=1
+hop5 fd9b6a5126cfb9b4:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by eafd3df4a4eeecf1 vin0, block 969368, outputs=2, nums_keyonly_outputs=1
+hop6 eafd3df4a4eeecf1:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 11c4f09ca4184cd9 vin0, block 969375, outputs=2, nums_keyonly_outputs=1
+hop7 11c4f09ca4184cd9:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by eb5540826f52c447 vin0, block 969376, outputs=3, nums_keyonly_outputs=2
+hop8 eb5540826f52c447:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 7b9a5ad4765a9407 vin0, block 969396, outputs=2, nums_keyonly_outputs=1
+hop9 7b9a5ad4765a9407:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 311065028d7096b4 vin0, block 969461, outputs=201, nums_keyonly_outputs=200
+hop10 311065028d7096b4:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by e211a3c3fc490b69 vin0, block 969471, outputs=201, nums_keyonly_outputs=200
+hop11 e211a3c3fc490b69:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 69c354c6f8ca9633 vin0, block 969472, outputs=201, nums_keyonly_outputs=200
+hop12 69c354c6f8ca9633:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by a7753d6104339940 vin0, block 969474, outputs=201, nums_keyonly_outputs=200
+hop13 a7753d6104339940:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 942dcd63c83d1908 vin0, block 969476, outputs=201, nums_keyonly_outputs=200
+hop14 942dcd63c83d1908:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 99e5d4b4771fe5e6 vin0, block 969477, outputs=201, nums_keyonly_outputs=200
+hop15 99e5d4b4771fe5e6:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 4717f7949eaecf82 vin0, block 969478, outputs=201, nums_keyonly_outputs=200
+hop16 4717f7949eaecf82:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 6d684c7fd3fa74a1 vin0, block 969479, outputs=201, nums_keyonly_outputs=200
+hop17 6d684c7fd3fa74a1:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by f9f0a8174d18b537 vin0, block 969480, outputs=201, nums_keyonly_outputs=200
+hop18 f9f0a8174d18b537:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 6d27dbc99478a545 vin0, block 969482, outputs=201, nums_keyonly_outputs=200
+hop19 6d27dbc99478a545:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by f478ed4669ed3083 vin0, block 969483, outputs=201, nums_keyonly_outputs=200
+hop20 f478ed4669ed3083:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 174053d88fc4d9e7 vin0, block 969484, outputs=201, nums_keyonly_outputs=200
+hop21 174053d88fc4d9e7:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by e4f6045f7f1daf6f vin0, block 969486, outputs=201, nums_keyonly_outputs=200
+hop22 e4f6045f7f1daf6f:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 6298006fb9483d42 vin0, block 969487, outputs=201, nums_keyonly_outputs=200
+hop23 6298006fb9483d42:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 51008749b8a8b498 vin0, block 969488, outputs=201, nums_keyonly_outputs=200
+hop24 51008749b8a8b498:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by 098de19340174126 vin0, block 969489, outputs=201, nums_keyonly_outputs=200
+hop25 098de19340174126:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=True
+   spent by e8f99351a4bb6245 vin0, block 969490, outputs=118, nums_keyonly_outputs=117
+hop26 e8f99351a4bb6245:0 spk=5120b54943c8d0426901… nums_keyonly=False spent=False

@@ -1,0 +1,19 @@
+[package]
+name = "tacit-shield-check-e"
+version = "0.1.0"
+edition = "2021"
+
+# Agent B reproduction tool: verifies a mainnet Tacit T_BTC_SHIELD (0x6C) Halo2-KZG proof from the raw
+# transaction alone, using the project's own crates at tacit@8c3647f (read-only path deps).
+[workspace]
+
+[dependencies]
+btc-pool-halo2 = { path = "research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/btc-pool-halo2" }
+btc-pool-zk-core = { path = "research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/btc-pool-zk-core" }
+serde_json = "1"
+hex = "0.4"
+num-bigint = "0.4"
+bn = { package = "substrate-bn-succinct-rs", version = "0.6.0", default-features = false }
+
+[profile.release]
+opt-level = 3

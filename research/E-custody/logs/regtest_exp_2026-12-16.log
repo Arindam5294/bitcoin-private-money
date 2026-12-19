@@ -1,0 +1,33 @@
+# chain=regtest start_height=0 core=/Satoshi:32.1.0/
+# utc=2026-12-16T13:10:33Z
+
+## E1 OP_CAT (0x7e) tapleaf
+[E1] testmempoolaccept allowed=False reason=mempool-script-verify-flag-failed (OP_SUCCESSx reserved for soft-fork upgrades)
+[E1] generateblock (consensus only) hash=6dcaf26a2b377ccaecf9f07935c326b9869ea3ce5e03301bf628dd6c8a9d0c87 txs_in_block=2 spend_included=True
+[E1] => a witness with NO signature and NO data spends an output whose only leaf is OP_CAT: consensus treats it as anyone-can-spend; only policy (non-mandatory flag) blocks relay.
+
+## E2 HTLC tr(NUMS,{and_v(v:pk(B),sha256(H)), and_v(v:pk(A),older(10))})
+[E2] htlc address=bcrt1pjn6r59wm8a5p6d4ftuws3ptjchw7duh95gmv0dlvxcryc3hl0axsj4gtj4
+[E2 claim(preimage,Bob)] txid=c7cbece2b8b74ad730f072ac2b1a208c96a753ce90c93977f1020e69a66d4797 vsize=143 weight=569 witness_items=4 witness_item_sizes=[32, 64, 73, 65]
+[E2] preimage visible in witness: True (sha256 = 6dd9123f606ad54f2287f134daafaec4ade6de95c26bb4fbfc0241935ca272d2)
+[E2 refund-too-early(Alice,seq=10,0 blocks)] testmempoolaccept REJECT: non-BIP68-final
+[E2 refund(Alice,CSV10)] txid=77a5be553a6a7dd1d64585935330e40c8c85e2952fbb7daa4948780921eb99c8 vsize=125 weight=499 witness_items=3 witness_item_sizes=[64, 36, 65]
+
+## E2b key-path P2TR spend (cooperative / adaptor-signature case looks like this)
+[E2b keypath(Alice)] txid=590827204e3d4e8ad6d6e3681bae66aea6fe08ab1a9eeb1190815a8b499b74ae vsize=110 weight=437 witness_items=2 witness_item_sizes=[71, 33]
+
+## E3 tr(NUMS,{multi_a(11,F0..F14), and_v(v:multi_a(2,E0,E1,E2),older(4032))})
+[E3 federation 11-of-15 peg-out input] txid=baf0ba81bbe7706b66d203c0d915dbaafe27f1d6f2f855774ac41f475f7d21b8 vsize=408 weight=1631 witness_items=17 witness_item_sizes=[64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 0, 0, 0, 0, 512, 65]
+[E3 emergency 2-of-3 too early] testmempoolaccept REJECT: non-BIP68-final
+[E3 emergency 2-of-3 after 4032 blocks] txid=bbd38c4dddf6abfef03f270f5d09d4d7306bcdfb6b2756b626af3f53b539f37e vsize=160 weight=637 witness_items=5 witness_item_sizes=[0, 64, 64, 108, 65]
+
+## E4 Arkade-shaped VTXO tr(NUMS,{and_v(v:pk(Owner),older(144)), and_v(v:pk(Owner),pk(Server))})
+[E4 owner-alone exit leaf before CSV] testmempoolaccept REJECT: non-BIP68-final
+[E4 owner-alone exit leaf after CSV144] txid=c19dc2addc9c25f7118f049c316722e424d26e93e2ad40feaafabf50274aafc0 vsize=126 weight=501 witness_items=3 witness_item_sizes=[64, 38, 65]
+
+# end_height=4310
+[E2b keypath P2TR 1-in-2-out] txid= 88f791541a17380419c64ef422dcd8a0d1db934d6d9f5d2f9816237b890ad8a5 vsize= 154 weight= 616 witness_item_sizes= [64] outputs= 2
+# NOTE (agent E, 2026-12-16): the line "[E2b keypath(Alice)] ... witness_item_sizes=[71, 33]" is a P2WPKH spend
+# (getnewaddress default type is bech32/P2WPKH in v32.1), NOT a P2TR key-path spend. The correct P2TR key-path
+# measurement is the line "[E2b keypath P2TR 1-in-2-out]" (witness = one 64-byte Schnorr signature).
+# All other destination outputs in E2/E3/E4 are P2WPKH (31 bytes); vsize values are for 1-input/1-output txs.

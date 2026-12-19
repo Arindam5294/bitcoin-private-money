@@ -1,0 +1,83 @@
+/// # Arguments
+///
+/// * `deposit_data` - Mutable reference to the deposit data for the transaction.
+/// * `paramset` - Protocol parameter set.
+///
+/// # Returns
+///
+/// A [`TxHandler`] for the move-to-vault transaction, or a [`BridgeError`] if construction fails.
+pub fn create_move_to_vault_txhandler(
+    deposit_data: &mut DepositData,
+    paramset: &'static ProtocolParamset,
+) -> Result<TxHandler<Unsigned>, BridgeError> {
+    let nofn_xonly_pk = deposit_data.get_nofn_xonly_pk()?;
+    let deposit_outpoint = deposit_data.get_deposit_outpoint();
+    let nofn_script = Arc::new(CheckSig::new(nofn_xonly_pk));
+    let security_council_script = Arc::new(Multisig::from_security_council(
+        deposit_data.security_council.clone(),
+    ));
+
+    let deposit_scripts = deposit_data.get_deposit_scripts(paramset)?;
+
+    Ok(TxHandlerBuilder::new(TransactionType::MoveToVault)
+        .with_version(NON_STANDARD_V3)
+        .add_input(
+            NormalSignatureKind::NotStored,
+            SpendableTxIn::from_scripts(
+                deposit_outpoint,
+                paramset.bridge_amount,
+                deposit_scripts,
+                None,
+                paramset.network,
+            ),
+            SpendPath::ScriptSpend(0),
+            DEFAULT_SEQUENCE,
+        )
+        .add_output(UnspentTxOut::from_scripts(
+            paramset.bridge_amount,
+            vec![nofn_script, security_council_script],
+            None,
+            paramset.network,
+        ))
+        // always use 0 sat anchor for move_tx, this will keep the amount in move to vault tx exactly the bridge amount
+        .add_output(UnspentTxOut::from_partial(anchor_output(Amount::from_sat(
+            0,
+        ))))
+        .finalize())
+}
+
+/// Creates a [`TxHandler`] for the `emergency_stop_tx`.
+///
+/// This transaction moves funds to the address controlled by the security council from the move-to-vault txout.
+/// Used to stop the deposit in case of a security issue. The moved funds will eventually be redeposited using the replacement deposit tx.
+///
+/// By design, the aggregator can send this tx at any time, including after an operator paid a withdrawal and before it got its
+/// reimbursement. This tx spends the deposit utxo, so the reimburse tx of the deposit becomes invalid. In this case, the security
+/// council is assumed to handle the operator's reimbursement.
+///
+/// # Arguments
+///
+/// * `deposit_data` - Mutable reference to the deposit data for the transaction.
+/// * `move_to_vault_txhandler` - Reference to the move-to-vault transaction handler.
+/// * `paramset` - Protocol parameter set.
+///
+/// # Returns
+///
+/// A [`TxHandler`] for the emergency stop transaction, or a [`BridgeError`] if construction fails.
+pub fn create_emergency_stop_txhandler(
+    deposit_data: &mut DepositData,
+    move_to_vault_txhandler: &TxHandler,
+    paramset: &'static ProtocolParamset,
+) -> Result<TxHandler<Unsigned>, BridgeError> {
+    // Hand calculated, total tx size is 11 + 126 * NUM_EMERGENCY_STOPS
+    const EACH_EMERGENCY_STOP_VBYTES: Amount = Amount::from_sat(126);
+    let security_council = deposit_data.security_council.clone();
+
+    let builder = TxHandlerBuilder::new(TransactionType::EmergencyStop)
+        .add_input(
+            NormalSignatureKind::NotStored,
+            move_to_vault_txhandler.get_spendable_output(UtxoVout::DepositInMove)?,
+            SpendPath::ScriptSpend(0),
+            DEFAULT_SEQUENCE,
+        )
+        .add_output(UnspentTxOut::from_scripts(

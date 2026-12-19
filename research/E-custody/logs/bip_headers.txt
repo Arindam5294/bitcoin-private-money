@@ -1,0 +1,112 @@
+=== bip-0077.md
+  BIP: 77
+  Layer: Applications
+  Title: Async Payjoin
+  Authors: Dan Gould <d@ngould.dev>
+  Status: Draft
+  Type: Specification
+  Assigned: 2023-08-08
+  Version: 0.2.0
+  Requires: 21, 78, 173, 174
+=== bip-0078.mediawiki
+  BIP: 78
+  Layer: Applications
+  Title: A Simple Payjoin Proposal
+  Authors: Nicolas Dorier <nicolas.dorier@gmail.com>
+  Status: Deployed
+  Type: Specification
+  Assigned: 2019-05-01
+=== bip-0119.mediawiki
+  BIP: 119
+  Layer: Consensus (soft fork)
+  Title: CHECKTEMPLATEVERIFY
+  Authors: Jeremy Rubin <j@rubin.io>
+  Status: Draft
+  Type: Specification
+  Assigned: 2020-01-06
+=== bip-0345.mediawiki
+  BIP: 345
+  Layer: Consensus (soft fork)
+  Title: OP_VAULT
+  Authors: James O'Beirne <vaults@au92.org>
+  Status: Closed
+  Type: Specification
+  Assigned: 2023-02-03
+  Proposed-Replacement: 443
+=== bip-0347.mediawiki
+  BIP: 347
+  Layer: Consensus (soft fork)
+  Title: OP_CAT in Tapscript
+  Authors: Ethan Heilman <ethan.r.heilman@gmail.com>
+  Status: Complete
+  Type: Specification
+  Assigned: 2023-12-11
+  Version: 1.0.0
+  Requires: 340, 341, 342
+=== bip-0348.md
+  BIP: 348
+  Layer: Consensus (soft fork)
+  Title: CHECKSIGFROMSTACK
+  Authors: Brandon Black <freedom@reardencode.com>
+  Status: Draft
+  Type: Specification
+  Assigned: 2024-11-26
+=== bip-0349.md
+  BIP: 349
+  Layer: Consensus (soft fork)
+  Title: OP_INTERNALKEY
+  Authors: Brandon Black <freedom@reardencode.com>
+  Status: Draft
+  Type: Specification
+  Assigned: 2024-11-14
+=== bip-0352.mediawiki
+  BIP: 352
+  Layer: Applications
+  Title: Silent Payments
+  Authors: josibake <josibake@protonmail.com>
+  Status: Complete
+  Type: Specification
+  Assigned: 2023-03-09
+  Version: 1.1.3
+  Requires: 340, 341, 350
+=== bip-0353.mediawiki
+  BIP: 353
+  Layer: Applications
+  Title: DNS Payment Instructions
+  Authors: Matt Corallo <bip353@bluematt.me>
+  Status: Complete
+  Type: Specification
+  Assigned: 2024-02-10
+=== bip-0379.md
+  BIP: 379
+  Layer: Applications
+  Title: Miniscript
+  Authors: Pieter Wuille <pieter@wuille.net>
+  Status: Deployed
+  Type: Specification
+  Assigned: 2023-10-10
+  Requires: 380
+=== bip-0442.md
+  BIP: 442
+  Layer: Consensus (soft fork)
+  Title: OP_PAIRCOMMIT
+  Authors: moonsettler <moonsettler@protonmail.com>
+  Status: Draft
+  Type: Specification
+  Assigned: 2024-12-09
+=== bip-0443.mediawiki
+  BIP: 443
+  Layer: Consensus (soft fork)
+  Title: OP_CHECKCONTRACTVERIFY
+  Authors: Salvatore Ingala <salvatoshi@protonmail.com>
+  Status: Draft
+  Type: Specification
+  Assigned: 2025-05-08
+=== bip-0446.md
+  BIP: 446
+  Layer: Consensus (soft fork)
+  Title: OP_TEMPLATEHASH
+  Authors: Gregory Sanders <gsanders87@gmail.com>
+  Status: Draft
+  Type: Specification
+  Assigned: 2026-02-06

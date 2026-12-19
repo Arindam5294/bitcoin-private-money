@@ -1,0 +1,40 @@
+bip-0107.mediawiki | Title: Dynamic limit on the block size | Status: Closed | Assigned: 2015-09-11
+bip-0109.mediawiki | Title: Two million byte size limit with sigop and sighash limits | Status: Closed | Assigned: 2016-01-28
+bip-0110.mediawiki | Title: Reduced Data Temporary Softfork | Status: Closed | Assigned: 2025-12-03
+bip-0112.mediawiki | Title: CHECKSEQUENCEVERIFY | Status: Deployed | Assigned: 2015-08-10
+bip-0113.mediawiki | Title: Median time-past as endpoint for lock-time calculations | Status: Deployed | Assigned: 2015-08-10
+bip-0114.mediawiki | Title: Merkelized Abstract Syntax Tree | Status: Closed | Assigned: 2016-04-02
+bip-0115.mediawiki | Title: Generic anti-replay protection using Script | Status: Closed | Assigned: 2016-09-23
+bip-0116.mediawiki | Title: MERKLEBRANCHVERIFY | Status: Draft | Assigned: 2017-08-25
+bip-0117.mediawiki | Title: Tail Call Execution Semantics | Status: Draft | Assigned: 2017-08-25
+bip-0118.mediawiki | Title: SIGHASH_ANYPREVOUT for Taproot Scripts | Status: Draft | Assigned: 2017-02-28
+bip-0119.mediawiki | Title: CHECKTEMPLATEVERIFY | Status: Draft | Assigned: 2020-01-06
+bip-0131.mediawiki | Title: "Coalescing Transaction" Specification (wildcard inputs) | Status: Closed | Assigned: 2015-11-30
+bip-0134.mediawiki | Title: Flexible Transactions | Status: Closed | Assigned: 2016-07-27
+bip-0140.mediawiki | Title: Normalized TXID | Status: Closed | Assigned: 2015-10-14
+bip-0141.mediawiki | Title: Segregated Witness (Consensus layer) | Status: Deployed | Assigned: 2015-12-21
+bip-0143.mediawiki | Title: Transaction Signature Verification for Version 0 Witness Program | Status: Deployed | Assigned: 2016-01-03
+bip-0146.mediawiki | Title: Dealing with signature encoding malleability | Status: Closed | Assigned: 2016-08-16
+bip-0147.mediawiki | Title: Dealing with dummy stack element malleability | Status: Deployed | Assigned: 2016-09-02
+bip-0148.mediawiki | Title: Mandatory activation of segwit deployment | Status: Deployed | Assigned: 2017-03-12
+bip-0149.mediawiki | Title: Segregated Witness (second deployment) | Status: Closed | Assigned: 2017-04-14
+bip-0300.mediawiki | Title: Hashrate Escrows (Consensus layer) | Status: Draft | Assigned: 2017-08-14
+bip-0301.mediawiki | Title: Blind Merged Mining (Consensus layer) | Status: Draft | Assigned: 2019-07-23
+bip-0341.mediawiki | Title: Taproot: SegWit version 1 spending rules | Status: Deployed | Assigned: 2020-01-19
+bip-0342.mediawiki | Title: Validation of Taproot Scripts | Status: Deployed | Assigned: 2020-01-19
+bip-0343.mediawiki | Title: Mandatory activation of taproot deployment | Status: Closed | Assigned: 2021-04-25
+bip-0345.mediawiki | Title: OP_VAULT | Status: Closed | Assigned: 2023-02-03
+bip-0346.md | Title: OP_TXHASH | Status: Draft | Assigned: 2024-04-24
+bip-0347.mediawiki | Title: OP_CAT in Tapscript | Status: Complete | Assigned: 2023-12-11
+bip-0348.md | Title: CHECKSIGFROMSTACK | Status: Draft | Assigned: 2024-11-26
+bip-0349.md | Title: OP_INTERNALKEY | Status: Draft | Assigned: 2024-11-14
+bip-0360.mediawiki | Title: Pay-to-Merkle-Root (P2MR) | Status: Draft | Assigned: 2024-12-18
+bip-0361.mediawiki | Title: Post Quantum Migration and Legacy Signature Sunset | Status: Draft | Assigned: 2026-02-11
+bip-0440.mediawiki | Title: Varops Budget For Script Runtime Constraint | Status: Draft | Assigned: 2026-03-25
+bip-0441.mediawiki | Title: Restoration of disabled script (Tapleaf 0xC2) | Status: Draft | Assigned: 2026-03-25
+bip-0442.md | Title: OP_PAIRCOMMIT | Status: Draft | Assigned: 2024-12-09
+bip-0443.mediawiki | Title: OP_CHECKCONTRACTVERIFY | Status: Draft | Assigned: 2025-05-08
+bip-0446.md | Title: OP_TEMPLATEHASH | Status: Draft | Assigned: 2026-02-06
+bip-0448.md | Title: Taproot-native (Re)bindable Transactions | Status: Draft | Assigned: 2026-03-11
+bip-0449.md | Title: OP_TWEAKADD - x-only key tweak addition | Status: Draft | Assigned: 2026-03-05
+bip-0460.mediawiki | Title: CISA for Taproot Key Path Spends in SegWit v2 | Status: Draft | Assigned: 2026-07-28
