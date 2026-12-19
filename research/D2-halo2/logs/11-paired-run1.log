@@ -1,0 +1,69 @@
+=== round 1
+## 2026-12-17T11:13:46Z load averages: 20.85 24.34 21.05
+##   935.3 target/debug/build/pbit-wallet/aded17451cfb7898/out/pbit-aded17451cfb7898
+##   10.6 /Applications/NordVPN.app/Contents/MacOS/NordVPN
+groth16 verify valid (prepared vk) x300 [threads 1]: wall median 1.697 ms p95 3.728 ms | cpu median 1.698 ms p95 3.578 ms
+groth16 verify invalid (x3+1) x300 [threads 1]: wall median 1.773 ms p95 3.652 ms | cpu median 1.771 ms p95 3.592 ms
+groth16 deserialize(validate)+verify x300 [threads 1]: wall median 1.931 ms p95 4.549 ms | cpu median 1.930 ms p95 4.049 ms
+## 2026-12-17T11:13:48Z load averages: 20.85 24.34 21.05
+##   311.4 target/debug/build/pbit-wallet/aded17451cfb7898/out/pbit-aded17451cfb7898
+##   66.4 /System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/BackgroundShortcutRunner.xpc/Contents/MacOS/BackgroundShortcutRunner
+verify valid x100: wall median 30.688 ms p95 63.216 ms | cpu median 23.697 ms p95 29.473 ms
+verify invalid (cm_0 + 1) x100: wall median 32.654 ms p95 84.373 ms | cpu median 24.358 ms p95 28.925 ms
+verify invalid (1 bit flipped near the end of the proof) x100: wall median 31.444 ms p95 85.692 ms | cpu median 23.827 ms p95 29.650 ms
+## 2026-12-17T11:14:02Z load averages: 28.09 25.81 21.64
+##   174.7 target/debug/build/pbit-wallet/aded17451cfb7898/out/pbit-aded17451cfb7898
+##   76.4 target/debug/build/pbit-relayer/34279e384910e5f1/out/regtest_e2e-34279e384910e5f1
+verify valid x100: wall median 5.232 ms p95 56.398 ms | cpu median 27.925 ms p95 30.204 ms
+verify invalid (cm_0 + 1) x100: wall median 5.298 ms p95 50.512 ms | cpu median 28.013 ms p95 31.829 ms
+verify invalid (1 bit flipped near the end of the proof) x100: wall median 5.255 ms p95 47.269 ms | cpu median 28.140 ms p95 31.898 ms
+batch verify 8 valid proofs: median 9.24 ms total, 1.155 ms per proof
+batch verify 32 valid proofs: median 84.01 ms total, 2.625 ms per proof
+batch verify 128 valid proofs: median 52.56 ms total, 0.411 ms per proof
+=== round 2
+## 2026-12-17T11:14:09Z load averages: 29.12 26.06 21.75
+##   699.0 target/debug/build/pbit-relayer/34279e384910e5f1/out/regtest_e2e-34279e384910e5f1
+##   68.7 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+groth16 verify valid (prepared vk) x300 [threads 1]: wall median 1.934 ms p95 6.643 ms | cpu median 1.934 ms p95 3.597 ms
+groth16 verify invalid (x3+1) x300 [threads 1]: wall median 2.013 ms p95 6.342 ms | cpu median 2.012 ms p95 3.605 ms
+groth16 deserialize(validate)+verify x300 [threads 1]: wall median 2.240 ms p95 7.249 ms | cpu median 2.229 ms p95 4.078 ms
+## 2026-12-17T11:14:12Z load averages: 27.83 25.85 21.70
+##   728.4 target/debug/build/pbit-wallet/aded17451cfb7898/out/pbit-aded17451cfb7898
+##   34.0 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+verify valid x100: wall median 52.739 ms p95 172.707 ms | cpu median 26.847 ms p95 39.943 ms
+verify invalid (cm_0 + 1) x100: wall median 60.227 ms p95 150.966 ms | cpu median 27.270 ms p95 40.300 ms
+verify invalid (1 bit flipped near the end of the proof) x100: wall median 66.221 ms p95 158.861 ms | cpu median 27.762 ms p95 39.817 ms
+## 2026-12-17T11:14:42Z load averages: 36.17 28.15 22.68
+##   239.4 target/debug/build/pbit-wallet/aded17451cfb7898/out/pbit-aded17451cfb7898
+##   228.5 target/debug/build/pbit-relayer/34279e384910e5f1/out/regtest_e2e-34279e384910e5f1
+verify valid x100: wall median 14.779 ms p95 28.902 ms | cpu median 40.979 ms p95 43.186 ms
+verify invalid (cm_0 + 1) x100: wall median 16.940 ms p95 43.814 ms | cpu median 41.125 ms p95 43.674 ms
+verify invalid (1 bit flipped near the end of the proof) x100: wall median 17.453 ms p95 34.541 ms | cpu median 41.055 ms p95 43.457 ms
+batch verify 8 valid proofs: median 14.87 ms total, 1.859 ms per proof
+batch verify 32 valid proofs: median 26.60 ms total, 0.831 ms per proof
+batch verify 128 valid proofs: median 73.26 ms total, 0.572 ms per proof
+=== round 3
+## 2026-12-17T11:14:51Z load averages: 35.13 28.19 22.76
+##   321.1 target/debug/build/pbit-relayer/34279e384910e5f1/out/regtest_e2e-34279e384910e5f1
+##   62.7 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+groth16 verify valid (prepared vk) x300 [threads 1]: wall median 5.075 ms p95 26.319 ms | cpu median 4.460 ms p95 4.678 ms
+groth16 verify invalid (x3+1) x300 [threads 1]: wall median 5.151 ms p95 27.754 ms | cpu median 4.484 ms p95 4.713 ms
+groth16 deserialize(validate)+verify x300 [threads 1]: wall median 6.022 ms p95 26.154 ms | cpu median 5.049 ms p95 5.338 ms
+## 2026-12-17T11:15:00Z load averages: 35.04 28.29 22.83
+##   353.5 target/debug/build/pbit-wallet/aded17451cfb7898/out/pbit-aded17451cfb7898
+##   150.3 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+verify valid x100: wall median 62.319 ms p95 159.803 ms | cpu median 38.409 ms p95 41.091 ms
+verify invalid (cm_0 + 1) x100: wall median 62.223 ms p95 144.569 ms | cpu median 38.095 ms p95 41.120 ms
+verify invalid (1 bit flipped near the end of the proof) x100: wall median 67.669 ms p95 169.424 ms | cpu median 38.074 ms p95 41.152 ms
+## 2026-12-17T11:15:38Z load averages: 40.80 30.49 23.88
+##   550.2 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+##   85.6 /Applications/Google
+verify valid x100: wall median 14.996 ms p95 64.030 ms | cpu median 41.783 ms p95 44.708 ms
+verify invalid (cm_0 + 1) x100: wall median 17.760 ms p95 55.431 ms | cpu median 41.310 ms p95 44.794 ms
+verify invalid (1 bit flipped near the end of the proof) x100: wall median 17.827 ms p95 79.146 ms | cpu median 41.371 ms p95 43.948 ms
+batch verify 8 valid proofs: median 27.43 ms total, 3.429 ms per proof
+batch verify 32 valid proofs: median 41.50 ms total, 1.297 ms per proof
+batch verify 128 valid proofs: median 62.17 ms total, 0.486 ms per proof
+## 2026-12-17T11:15:48Z load averages: 42.87 31.28 24.23
+##   362.4 target/debug/build/pbit-relayer/34279e384910e5f1/out/regtest_e2e-34279e384910e5f1
+##   122.8 target/release/build/pbit-circuit/cb2c279dac3dfde5/out/pbit_circuit-cb2c279dac3dfde5

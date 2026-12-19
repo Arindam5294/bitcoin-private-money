@@ -1,0 +1,70 @@
+## 2026-12-17T11:09:58Z load averages: 14.00 22.55 19.04
+##   697.5 target/debug/build/pbit-relayer/fe559d78ea6912ac/out/pbit_relayer-fe559d78ea6912ac
+##   57.5 target/release/build/pbit-ledger/e66d8d6b82944a05/out/pbit_ledger-e66d8d6b82944a05
+##   28.6 /Applications/Google
+### prove, 10 threads
+threads = 10
+keygen: Params::new = 687.6 ms, keygen_vk = 265.0 ms, keygen_pk = 364.5 ms
+prove tx1 x10: median 1231.5 ms, p95 2077.7 ms, min 508.3, max 2077.7, proof 3232 B
+## 2026-12-17T11:10:12Z load averages: 22.54 24.03 19.64
+##   417.2 target/debug/build/pbit-relayer/fe559d78ea6912ac/out/pbit_relayer-fe559d78ea6912ac
+##   43.7 /Applications/Google
+##   14.2 /Applications/Google
+### prove, 1 thread
+threads = 1
+keygen: Params::new = 2124.7 ms, keygen_vk = 2302.1 ms, keygen_pk = 918.3 ms
+prove tx1 x5: median 3715.8 ms, p95 4252.3 ms, min 2348.2, max 4252.3, proof 3232 B
+## 2026-12-17T11:10:35Z load averages: 34.98 26.84 20.78
+##   67.1 /Applications/Google
+##   63.4 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+##   61.5 target/debug/build/pbit-relayer/fe559d78ea6912ac/out/pbit_relayer-fe559d78ea6912ac
+### verify, 10 threads
+threads = 10
+verify valid x200: median 9.077 ms, p95 41.434 ms
+verify invalid (cm_0 + 1) x200: median 9.286 ms, p95 50.678 ms
+verify invalid (1 bit flipped near the end of the proof) x200: median 9.530 ms, p95 44.739 ms
+verify patterned garbage bytes: false in 0.258 ms
+batch verify 8 valid proofs: median 26.16 ms total, 3.270 ms per proof
+batch verify 32 valid proofs: median 11.33 ms total, 0.354 ms per proof
+batch verify 128 valid proofs: median 89.57 ms total, 0.700 ms per proof
+## 2026-12-17T11:10:47Z load averages: 41.48 28.52 21.44
+##   575.9 target/debug/build/pbit-relayer/fe559d78ea6912ac/out/pbit_relayer-fe559d78ea6912ac
+##   94.0 /Applications/NordVPN.app/Contents/MacOS/NordVPN
+##   16.8 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+### verify, 1 thread
+threads = 1
+verify valid x200: median 30.921 ms, p95 64.980 ms
+verify invalid (cm_0 + 1) x200: median 31.257 ms, p95 78.683 ms
+verify invalid (1 bit flipped near the end of the proof) x200: median 29.667 ms, p95 67.922 ms
+verify patterned garbage bytes: false in 0.175 ms
+batch verify 8 valid proofs: median 41.41 ms total, 5.176 ms per proof
+batch verify 32 valid proofs: median 46.15 ms total, 1.442 ms per proof
+batch verify 128 valid proofs: median 168.59 ms total, 1.317 ms per proof
+## 2026-12-17T11:11:13Z load averages: 40.31 29.24 21.90
+##   481.7 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+##   71.7 /Applications/Google
+##   55.5 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+### peak RSS: keygen + 1 proof, 10 threads
+ram-prove: keygen + 1 proof done, proof 3232 B, threads 10
+        2.85 real         3.93 user         0.12 sys
+            99336192  maximum resident set size
+## 2026-12-17T11:11:16Z load averages: 39.88 29.34 21.98
+##   477.6 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+##   98.7 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+##   35.9 (ld)
+### peak RSS: keygen + 1 proof, 1 thread
+ram-prove: keygen + 1 proof done, proof 3232 B, threads 1
+        5.39 real         3.59 user         0.07 sys
+            99844096  maximum resident set size
+## 2026-12-17T11:11:22Z load averages: 38.69 29.26 22.00
+##   265.5 <scratchpad>/B-review-D-1797505713/target/release/build/pbit-circuit/6e1be33d11cf0a90/out/pbit_circuit-6e1be33d11cf0a90
+##   16.0 /Applications/Google
+##   15.0 /Applications/Google
+### peak RSS: verifier from scratch (Params::new + keygen_vk + verify), 1 thread
+ram-verify: Params::new + keygen_vk 2572.1 ms, verify true in 43.70 ms
+        2.62 real         1.84 user         0.03 sys
+            14663680  maximum resident set size
+## 2026-12-17T11:11:24Z load averages: 38.69 29.26 22.00
+##   586.0 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+##   110.4 target/release/build/pbit-circuit/cb2c279dac3dfde5/out/pbit_circuit-cb2c279dac3dfde5
+##   47.9 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc

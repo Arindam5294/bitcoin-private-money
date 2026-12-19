@@ -1,0 +1,27 @@
+cs.degree = 6
+cs.blinding_factors = 5
+cs.minimum_rows = 8
+k = 10: MockProver synthesis error: NotEnoughRowsAvailable { current_k: 10 }
+k = 11: MockProver synthesis error: NotEnoughRowsAvailable { current_k: 11 }
+k = 12: MockProver synthesis ok, verify = Ok(())
+k = 13: MockProver synthesis ok, verify = Ok(())
+CircuitCost(k=12) = CircuitCost {
+    k: 12,
+    max_deg: 6,
+    advice_columns: 5,
+    instance_queries: 1,
+    advice_queries: 13,
+    fixed_queries: 14,
+    lookups: 1,
+    permutation_cols: 9,
+    point_sets: 5,
+    max_rows: 3753,
+    max_advice_rows: 3753,
+    max_fixed_rows: 3604,
+    num_fixed_columns: 14,
+    num_advice_columns: 5,
+    num_instance_columns: 1,
+    num_total_columns: 20,
+    _marker: PhantomData<(pasta_curves::curves::Eq, r_transfer_halo2::circuit::TransferCircuit<0>)>,
+}
+CircuitCost estimated proof size (1 instance) = 3232 B

@@ -1,0 +1,26 @@
+# build.rs review, 2026-12-19T16:14:43Z: crates in Cargo.lock with a custom-build target; grep for process/network/file-write calls
+=== cpufeatures-0.3.2 (      80 lines, sha256 e500f33baf1ae00c)
+35:    let output = Command::new(env::var_os("RUSTC").expect("Cargo did not set RUSTC"))
+78:    fs::write(Path::new(&out_dir).join("feature_cfg.rs"), rules)
+=== crossbeam-deque-0.8.8 (      17 lines, sha256 c8c35fc536a2e648)
+=== crossbeam-epoch-0.9.21 (      17 lines, sha256 c8c35fc536a2e648)
+=== crossbeam-utils-0.8.23 (      51 lines, sha256 79cc5363313f77ab)
+=== crunchy-0.2.4 (     255 lines, sha256 08bfcfa380ded687)
+25:    let mut f = File::create(&dest_path).unwrap();
+=== generic-array-0.14.7 (       5 lines, sha256 08fa30c4a2c1ad24)
+=== getrandom-0.4.4 (      11 lines, sha256 662faa06d7b2a9c5)
+=== libc-0.2.191 (     630 lines, sha256 e70593206df4d2a3)
+395:        Some(ref wrapper) if wrapper.is_empty() => Command::new(rustc),
+397:            let mut cmd = Command::new(wrapper);
+405:        None => Command::new(rustc),
+558:    let output = Command::new("freebsd-version").output().ok()?;
+585:    let output = Command::new(emcc).arg("-dumpversion").output().ok()?;
+=== num-traits-0.2.19 (       7 lines, sha256 d3969209fc1c9d20)
+=== proc-macro2-1.0.107 (     267 lines, sha256 baeb20b52f6b536b)
+190:    let mut cmd = Command::new(rustc.next().unwrap());
+250:    let output = Command::new(rustc).arg("--version").output().ok()?;
+=== quote-1.0.47 (      32 lines, sha256 cd6808c02e476b09)
+25:    let output = Command::new(rustc).arg("--version").output().ok()?;
+=== radium-0.7.0 (     118 lines, sha256 198e126042203936)
+=== rayon-core-1.13.0 (       7 lines, sha256 fa31cb198b772600)
+verdict: only rustc --version / --print target-features, freebsd-version/emcc probes (other targets), writes in OUT_DIR; no network

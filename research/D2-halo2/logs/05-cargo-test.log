@@ -1,0 +1,7 @@
+test hash::tests::sponge_matches_library_constant_length ... ok
+test hash::tests::tags_separate_domains ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test suite_detects_missing_output_range_check ... ok
+test honest_circuit_passes_the_suite ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 41.15s

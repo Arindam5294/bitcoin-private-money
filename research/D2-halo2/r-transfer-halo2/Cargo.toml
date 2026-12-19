@@ -1,0 +1,32 @@
+[package]
+name = "r-transfer-halo2"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "PBIT R_transfer v0.1 (2 inputs, 3 outputs, C1-C14) in halo2 (zcash/halo2, IPA over Pasta). Research prototype, synthetic data only."
+
+# Standalone crate: not part of any workspace.
+[workspace]
+
+[lib]
+doctest = false
+
+[dependencies]
+halo2_proofs = { version = "=0.4.2" }  # default features: batch, glv, multicore
+halo2_gadgets = { version = "=0.6.0" }
+halo2_poseidon = { version = "=0.2.1", default-features = false }
+pasta_curves = { version = "=0.6.4" }
+ff = { version = "=0.14.0" }
+group = { version = "=0.14.0" }
+rand = { version = "=0.10.5", default-features = false, features = ["std", "std_rng", "sys_rng"] }
+sha2 = { version = "=0.10.9" }
+hmac = { version = "=0.12.1" }
+hex = { version = "=0.4.3" }
+libc = { version = "=0.2.191" }
+
+[profile.release]
+opt-level = 3
+debug = false
+
+[profile.test]
+opt-level = 3

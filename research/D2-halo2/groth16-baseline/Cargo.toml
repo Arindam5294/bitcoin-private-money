@@ -1,0 +1,21 @@
+[package]
+name = "d2-groth16-baseline"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Paired baseline: times D's Groth16 BLS12-381 verification (D's vk/proof files, read-only) under the same machine load as the halo2 measurement."
+
+[workspace]
+
+[dependencies]
+# same versions/features as research/D-crypto/bench/ark-bls12-381/Cargo.toml
+ark-bls12-381 = { version = "=0.6.0", features = ["curve"] }
+ark-groth16 = { version = "=0.6.0", features = ["parallel", "std"] }
+ark-serialize = { version = "=0.6.0", features = ["std"] }
+ark-ff = { version = "=0.6.0", features = ["parallel", "std", "asm"] }
+ark-ec = { version = "=0.6.0", features = ["parallel", "std"] }
+ark-snark = { version = "=0.6.0" }
+libc = "=0.2.191"
+
+[profile.release]
+opt-level = 3

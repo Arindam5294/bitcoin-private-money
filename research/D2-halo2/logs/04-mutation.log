@@ -1,0 +1,17 @@
+baseline (honest circuit):
+  45 cases, unexpected: 0
+mutant  1 (C6 range on v_out removed): KILLED by N1
+mutant  2 (C2 range on v_in removed): KILLED by N3
+mutant  3 (C9 range on v_pub removed): KILLED by N4
+mutant  4 (C13 nf_0 != nf_1 removed): KILLED by N5
+mutant  5 (C14 non-vacuity removed): KILLED by N6
+mutant  6 (C10 conservation removed): KILLED by N7,I0.6,I0.7
+mutant  7 (C11 asset reveal removed): KILLED by N8,I0.8
+mutant  8 (C4 root == anchor removed): KILLED by N9,N11,I1.0,I2.0
+mutant  9 (C5 nf not bound to instance): KILLED by I0.1,I0.2,I1.1,I1.2,I2.1,I2.2
+mutant 10 (C8 cm_out not bound to instance): KILLED by I0.3,I0.4,I0.5,I1.3,I1.4,I1.5,I2.3,I2.4,I2.5
+mutant 11 (C12 ext_hash not used): SURVIVED (no MockProver test detects it)
+mutant 12 (C1/C3 input owner free (not a_pk)): KILLED by N10
+mutant 1, wrap witness 100 -> 200 + (p-100): real proof 3232 B, verify = true
+honest circuit, same witness: verify = false
+mutant 11 (ext_hash unused): honest verify = true, verify with ext_hash+1 = false

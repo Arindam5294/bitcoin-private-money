@@ -1,0 +1,33 @@
+threads = default(all cores)
+k = 10: MockProver synthesis error: NotEnoughRowsAvailable { current_k: 10 }
+k = 11: MockProver synthesis ok, verify = Ok(())
+k = 12: MockProver synthesis ok, verify = Ok(())
+CircuitCost(k=11) = CircuitCost {
+    k: 11,
+    max_deg: 6,
+    advice_columns: 9,
+    instance_queries: 1,
+    advice_queries: 23,
+    fixed_queries: 22,
+    lookups: 1,
+    permutation_cols: 16,
+    point_sets: 5,
+    max_rows: 1910,
+    max_advice_rows: 1910,
+    max_fixed_rows: 1869,
+    num_fixed_columns: 22,
+    num_advice_columns: 9,
+    num_instance_columns: 1,
+    num_total_columns: 32,
+    _marker: PhantomData<(pasta_curves::curves::Eq, r_transfer_halo2::circuit::TransferCircuit<0, 2>)>,
+}
+CircuitCost estimated proof size = 4224 B
+witness cases on the 2-lane circuit: 15, unexpected 0
+keygen k=11: Params::new = 110.3 ms, keygen_vk = 70.7 ms, keygen_pk = 56.0 ms
+prove: wall 212.2 ms, cpu 1017.1 ms, proof 4224 B, verify true
+prove: wall 208.4 ms, cpu 1010.4 ms, proof 4224 B, verify true
+prove: wall 210.8 ms, cpu 996.1 ms, proof 4224 B, verify true
+altered public input (+1), real proof: rejected 30/30
+[2-lane k=11] verify valid x50: wall median 1.869 ms p95 2.280 ms | cpu median 12.397 ms p95 13.497 ms
+[2-lane k=11] verify invalid (cm_0 + 1) x50: wall median 1.858 ms p95 2.484 ms | cpu median 12.233 ms p95 13.640 ms
+[2-lane k=11] prove tx1 x5: wall median 205.9 ms | cpu median 1022.0 ms

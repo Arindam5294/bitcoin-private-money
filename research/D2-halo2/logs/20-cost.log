@@ -1,0 +1,22 @@
+# cost.py, 2026-12-19T16:13:37Z. E model (benchmarks/results/cost_model.csv). Verify CPU, 1 thread, quiet windows: halo2 k=12 11.9-12.2 ms (logs/12 pairs 9,11,12), 2-lane k=11 6.92-7.25 ms (logs/12, logs/13), Groth16 deserialize+verify 1.386 ms (logs/11 quiet1 round 1), verify only 1.21-1.26 ms (logs/12).
+| sistema | prova B | record B | marginale vB/record | +push 520 B | singolo (commit+reveal) vB | reveal singolo vB | TRUC (<= 1.000 vB) con commit non confermato | batch K=32 vB/rec | batch K=128 vB/rec | punteggio costo §5.3 (singolo) |
+|---|---:|---:|---:|---:|---:|---:|---|---:|---:|---:|
+| Groth16 BLS12-381 | 192 | 664 | 167.7 | +0.0 | 454 | 300 | si | 176.7 | 170.0 | 3.70 |
+| Halo2-IPA Pasta | 3232 | 3704 | 927.7 | +4.5 | 1214 | 1060 | no | 936.7 | 930.0 | 2.53 |
+| Halo2-IPA Pasta | 4224 | 4696 | 1175.7 | +6.0 | 1462 | 1308 | no | 1184.7 | 1178.0 | 2.30 |
+| Halo2 Orchard proxy (2 azioni) | 7264 | 7736 | 1935.7 | +9.8 | 2222 | 2068 | no | 1944.7 | 1938.0 | 1.80 |
+
+fee in sat, single / batch K=32, at 1 / 5 / 10 / 25 / 50 / 100 sat/vB:
+  Groth16: 454 / 2,270 / 4,540 / 11,350 / 22,700 / 45,400  |  177 / 883 / 1,767 / 4,417 / 8,833 / 17,667
+  Halo2 3232 B: 1,214 / 6,070 / 12,140 / 30,350 / 60,700 / 121,400  |  937 / 4,683 / 9,367 / 23,417 / 46,833 / 93,667
+  Halo2 4224 B: 1,462 / 7,310 / 14,620 / 36,550 / 73,100 / 146,200  |  1,185 / 5,923 / 11,847 / 29,617 / 59,233 / 118,467
+
+spam: verifier CPU per vB of an invalid record (vB = marginal vB of the record, E's model):
+  Groth16: 1.386 ms / 167.7 vB = 8.26 us/vB
+  Halo2 3232 B: verify CPU 12.0 ms (see per-layout values below) -> threshold 10 us/vB allows 9.28 ms
+  Halo2 4224 B: verify CPU 12.0 ms (see per-layout values below) -> threshold 10 us/vB allows 11.76 ms
+
+  Groth16 deser+verify: 1.386 ms / 167.7 vB = 8.26 us/vB; with one record per carrier (+286.28 vB): 3.05 us/vB
+  Groth16 verify only: 1.24 ms / 167.7 vB = 7.39 us/vB; with one record per carrier (+286.28 vB): 2.73 us/vB
+  Halo2 k=12 (1 corsia): 12.0 ms / 927.7 vB = 12.93 us/vB; with one record per carrier (+286.28 vB): 9.88 us/vB
+  Halo2 k=11 (2 corsie): 7.0 ms / 1175.7 vB = 5.95 us/vB; with one record per carrier (+286.28 vB): 4.79 us/vB

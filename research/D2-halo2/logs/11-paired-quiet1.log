@@ -1,0 +1,90 @@
+=== round 1
+## 2026-12-17T11:20:42Z load averages: 20.69 35.99 29.31 | CPU usage: 9.24% user, 5.40% sys, 85.35% idle 
+##   60.0 /Applications/Google
+##   27.8 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+groth16 verify valid (prepared vk) x300 [threads 1]: wall median 1.219 ms p95 1.280 ms | cpu median 1.219 ms p95 1.280 ms
+groth16 verify invalid (x3+1) x300 [threads 1]: wall median 1.270 ms p95 1.316 ms | cpu median 1.270 ms p95 1.313 ms
+groth16 deserialize(validate)+verify x300 [threads 1]: wall median 1.386 ms p95 1.454 ms | cpu median 1.386 ms p95 1.454 ms
+## 2026-12-17T11:20:45Z load averages: 20.69 35.99 29.31 | CPU usage: 15.67% user, 13.22% sys, 71.10% idle 
+##   29.7 /Applications/Google
+##   22.6 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+verify valid x100: wall median 35.228 ms p95 73.961 ms | cpu median 30.374 ms p95 40.743 ms
+verify invalid (cm_0 + 1) x100: wall median 37.857 ms p95 72.187 ms | cpu median 32.360 ms p95 40.639 ms
+verify invalid (1 bit flipped near the end of the proof) x100: wall median 35.395 ms p95 78.801 ms | cpu median 31.164 ms p95 40.421 ms
+## 2026-12-17T11:21:02Z load averages: 17.81 34.34 28.88 | CPU usage: 81.17% user, 15.0% sys, 3.81% idle 
+##   227.5 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+##   71.8 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+verify valid x100: wall median 6.921 ms p95 10.253 ms | cpu median 37.588 ms p95 42.125 ms
+verify invalid (cm_0 + 1) x100: wall median 6.780 ms p95 11.995 ms | cpu median 37.740 ms p95 42.163 ms
+verify invalid (1 bit flipped near the end of the proof) x100: wall median 6.785 ms p95 8.567 ms | cpu median 37.840 ms p95 41.714 ms
+batch verify 8 valid proofs: median 7.09 ms total, 0.886 ms per proof
+batch verify 32 valid proofs: median 10.19 ms total, 0.318 ms per proof
+batch verify 128 valid proofs: median 21.37 ms total, 0.167 ms per proof
+## 2026-12-17T11:21:08Z load averages: 17.58 34.02 28.79 | CPU usage: 36.84% user, 20.87% sys, 42.28% idle 
+##   240.4 target/release/pbit
+##   55.3 /Applications/Google
+witness cases on the 2-lane circuit: 15, unexpected 0
+prove: wall 948.2 ms, cpu 919.9 ms, proof 4224 B, verify true
+prove: wall 930.4 ms, cpu 918.7 ms, proof 4224 B, verify true
+prove: wall 930.0 ms, cpu 911.4 ms, proof 4224 B, verify true
+=== round 2
+## 2026-12-17T11:21:21Z load averages: 14.41 32.51 28.35 | CPU usage: 24.28% user, 20.42% sys, 55.28% idle 
+##   387.7 target/release/pbit
+##   15.5 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+groth16 verify valid (prepared vk) x300 [threads 1]: wall median 2.456 ms p95 4.134 ms | cpu median 2.450 ms p95 3.898 ms
+groth16 verify invalid (x3+1) x300 [threads 1]: wall median 2.511 ms p95 4.291 ms | cpu median 2.501 ms p95 3.784 ms
+groth16 deserialize(validate)+verify x300 [threads 1]: wall median 2.811 ms p95 5.613 ms | cpu median 2.797 ms p95 4.583 ms
+## 2026-12-17T11:21:26Z load averages: 13.74 32.07 28.22 | CPU usage: 40.10% user, 11.53% sys, 48.36% idle 
+##   171.1 /Applications/NordVPN.app/Contents/MacOS/NordVPN
+##   22.3 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+verify valid x100: wall median 13.819 ms p95 20.746 ms | cpu median 13.819 ms p95 19.956 ms
+verify invalid (cm_0 + 1) x100: wall median 13.757 ms p95 20.968 ms | cpu median 13.756 ms p95 20.138 ms
+verify invalid (1 bit flipped near the end of the proof) x100: wall median 13.690 ms p95 19.396 ms | cpu median 13.688 ms p95 19.354 ms
+## 2026-12-17T11:21:36Z load averages: 12.96 31.60 28.08 | CPU usage: 9.40% user, 6.3% sys, 84.56% idle 
+##   36.2 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+##   19.4 /Applications/NordVPN.app/Contents/MacOS/NordVPN
+verify valid x100: wall median 3.183 ms p95 4.035 ms | cpu median 21.982 ms p95 25.026 ms
+verify invalid (cm_0 + 1) x100: wall median 3.173 ms p95 4.071 ms | cpu median 21.781 ms p95 24.800 ms
+verify invalid (1 bit flipped near the end of the proof) x100: wall median 3.197 ms p95 4.006 ms | cpu median 21.955 ms p95 24.868 ms
+batch verify 8 valid proofs: median 5.44 ms total, 0.681 ms per proof
+batch verify 32 valid proofs: median 8.04 ms total, 0.251 ms per proof
+batch verify 128 valid proofs: median 17.76 ms total, 0.139 ms per proof
+## 2026-12-17T11:21:39Z load averages: 12.08 31.11 27.92 | CPU usage: 19.69% user, 8.25% sys, 72.5% idle 
+##   29.7 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer
+##   28.9 /Applications/Claude.app/Contents/Frameworks/Claude
+witness cases on the 2-lane circuit: 15, unexpected 0
+prove: wall 1142.1 ms, cpu 1043.6 ms, proof 4224 B, verify true
+prove: wall 919.0 ms, cpu 904.6 ms, proof 4224 B, verify true
+prove: wall 883.6 ms, cpu 865.3 ms, proof 4224 B, verify true
+=== round 3
+## 2026-12-17T11:21:54Z load averages: 10.30 29.78 27.50 | CPU usage: 37.32% user, 8.45% sys, 54.22% idle 
+##   71.0 /Applications/Google
+##   31.9 /Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python
+groth16 verify valid (prepared vk) x300 [threads 1]: wall median 2.186 ms p95 5.108 ms | cpu median 2.186 ms p95 3.583 ms
+groth16 verify invalid (x3+1) x300 [threads 1]: wall median 2.251 ms p95 4.821 ms | cpu median 2.243 ms p95 3.617 ms
+groth16 deserialize(validate)+verify x300 [threads 1]: wall median 2.503 ms p95 4.998 ms | cpu median 2.502 ms p95 4.011 ms
+## 2026-12-17T11:21:59Z load averages: 9.71 29.34 27.36 | CPU usage: 64.56% user, 20.71% sys, 14.71% idle 
+##   293.3 research/D-crypto/bench/ark-bls12-381/target/release/d-ark-bench
+##   74.2 /System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XprotectService.xpc/Contents/MacOS/XprotectService
+verify valid x100: wall median 66.154 ms p95 192.892 ms | cpu median 38.622 ms p95 40.550 ms
+verify invalid (cm_0 + 1) x100: wall median 64.963 ms p95 191.782 ms | cpu median 38.702 ms p95 40.883 ms
+verify invalid (1 bit flipped near the end of the proof) x100: wall median 63.227 ms p95 195.617 ms | cpu median 38.467 ms p95 40.876 ms
+## 2026-12-17T11:22:40Z load averages: 22.93 30.30 27.80 | CPU usage: 82.84% user, 10.83% sys, 6.32% idle 
+##   118.3 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+##   90.7 research/D-crypto/bench/ark-bls12-381/target/release/d-ark-bench
+verify valid x100: wall median 16.406 ms p95 56.983 ms | cpu median 40.391 ms p95 43.344 ms
+verify invalid (cm_0 + 1) x100: wall median 17.265 ms p95 60.471 ms | cpu median 41.200 ms p95 44.171 ms
+verify invalid (1 bit flipped near the end of the proof) x100: wall median 17.150 ms p95 66.232 ms | cpu median 41.030 ms p95 44.247 ms
+batch verify 8 valid proofs: median 12.51 ms total, 1.564 ms per proof
+batch verify 32 valid proofs: median 30.03 ms total, 0.938 ms per proof
+batch verify 128 valid proofs: median 61.12 ms total, 0.477 ms per proof
+## 2026-12-17T11:22:53Z load averages: 24.86 30.36 27.87 | CPU usage: 56.87% user, 10.78% sys, 32.34% idle 
+##   105.8 /Applications/Google
+##   96.0 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+witness cases on the 2-lane circuit: 15, unexpected 0
+prove: wall 1307.5 ms, cpu 1243.9 ms, proof 4224 B, verify true
+prove: wall 1383.6 ms, cpu 1309.5 ms, proof 4224 B, verify true
+prove: wall 2336.6 ms, cpu 1581.3 ms, proof 4224 B, verify true
+## 2026-12-17T11:23:25Z load averages: 27.01 30.22 27.89 | CPU usage: 73.7% user, 24.71% sys, 2.21% idle 
+##   169.9 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+##   65.4 ~/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc

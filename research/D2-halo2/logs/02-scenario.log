@@ -1,0 +1,16 @@
+threads = default(all cores)
+k = 12
+keygen: Params::new = 2326.0 ms, keygen_vk = 866.9 ms, keygen_pk = 1391.4 ms
+vk_id (SHA256 of pinned VK) = c2c1e74ffb41d40559b7d8cba7a41bbb708409d0ffe748fffde00e3db53629e0
+tx0 MINT 100 -> Alice: prove 3088.8 ms, proof 3232 B, verify true in 10.77 ms, record 3776 B (kind 0x02)
+tx1 Alice 100 -> Bob 37 / Alice 63 / fee 0: prove 2251.3 ms, proof 3232 B, verify true in 22.83 ms, record 3704 B (kind 0x01)
+tx2 Bob 37 -> Carla 12 / Bob 25 / fee 0: prove 2232.4 ms, proof 3232 B, verify true in 39.00 ms, record 3704 B (kind 0x01)
+ledger: height 3, leaves 9, nullifiers 6, root 5997124d637b780ed8909ebe38303408d1d7f05b89c16337647acc88ceec4625
+notes: Bob 37 spent; Alice 63, Carla 12, Bob 25 unspent; zero-value notes: 4 (tx0 x2, tx1 x1, tx2 x1)
+altered public input (+1), real proof: rejected 30/30
+proof of tx1 against public inputs of tx2: verify = false
+proof with one flipped bit at 7 positions: rejected 7/7
+proof + 7 trailing zero bytes: verify = true | proof minus last byte: verify = false
+T32-style: one change in M (6 record fields + vk_id), recomputed ext_hash: rejected 7/7
+V2: decode(nf_0 + p) -> None (overflowed 2^256: false); decode(nf_0) -> ok = true
+V4 replay of tx1 after inclusion: Err("V4: nullifier already spent")

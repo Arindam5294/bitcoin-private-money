@@ -1,0 +1,37 @@
+## start 11:39:22 CPU usage: 7.84% user, 4.58% sys, 87.56% idle 
+### 1-lane k=12, 10 threads
+threads = 10
+keygen: Params::new = 233.6 ms, keygen_vk = 69.9 ms, keygen_pk = 65.0 ms
+prove tx1 x10: wall median 259.4 ms, p95 262.2 ms, min 253.1, max 262.2 | cpu median 1323.4 ms p95 1342.9 ms | proof 3232 B
+## 11:39:26 CPU usage: 10.39% user, 6.72% sys, 82.88% idle 
+### 1-lane k=12, 1 thread
+threads = 1
+keygen: Params::new = 760.6 ms, keygen_vk = 329.0 ms, keygen_pk = 137.4 ms
+prove tx1 x3: wall median 823.5 ms, p95 828.1 ms, min 821.9, max 828.1 | cpu median 823.9 ms p95 828.4 ms | proof 3232 B
+## 11:39:32 CPU usage: 9.61% user, 6.23% sys, 84.14% idle 
+### 2-lane k=11, 10 threads
+CircuitCost estimated proof size = 4224 B
+witness cases on the 2-lane circuit: 15, unexpected 0
+keygen k=11: Params::new = 111.3 ms, keygen_vk = 72.2 ms, keygen_pk = 57.1 ms
+prove: wall 216.0 ms, cpu 1038.8 ms, proof 4224 B, verify true
+prove: wall 212.2 ms, cpu 1029.9 ms, proof 4224 B, verify true
+prove: wall 207.1 ms, cpu 1024.8 ms, proof 4224 B, verify true
+[2-lane k=11] verify valid x50: wall median 1.891 ms p95 2.270 ms | cpu median 12.371 ms p95 13.143 ms
+[2-lane k=11] verify invalid (cm_0 + 1) x50: wall median 1.887 ms p95 2.329 ms | cpu median 12.147 ms p95 13.039 ms
+[2-lane k=11] prove tx1 x5: wall median 213.1 ms | cpu median 1050.8 ms
+## 11:39:37 CPU usage: 6.3% user, 6.39% sys, 87.56% idle 
+### 2-lane k=11, 1 thread
+witness cases on the 2-lane circuit: 15, unexpected 0
+keygen k=11: Params::new = 360.7 ms, keygen_vk = 348.3 ms, keygen_pk = 104.2 ms
+prove: wall 615.7 ms, cpu 616.5 ms, proof 4224 B, verify true
+prove: wall 612.6 ms, cpu 613.4 ms, proof 4224 B, verify true
+prove: wall 611.0 ms, cpu 611.7 ms, proof 4224 B, verify true
+[2-lane k=11] verify valid x20: wall median 7.249 ms p95 7.312 ms | cpu median 7.249 ms p95 7.312 ms
+[2-lane k=11] verify invalid (cm_0 + 1) x20: wall median 7.181 ms p95 7.317 ms | cpu median 7.179 ms p95 7.317 ms
+[2-lane k=11] prove tx1 x5: wall median 611.9 ms | cpu median 612.6 ms
+## 11:39:47 CPU usage: 5.53% user, 6.34% sys, 88.12% idle 
+### peak RSS 2-lane k=11 (lanes2 mode: MockProver suite + keygen + 8 proofs), 10 threads
+altered public input (+1), real proof: rejected 30/30
+        3.70 real        10.63 user         1.18 sys
+            97320960  maximum resident set size
+## end 11:39:52 CPU usage: 9.95% user, 6.23% sys, 83.80% idle 
