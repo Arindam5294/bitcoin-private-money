@@ -1,0 +1,60 @@
+{
+  "_format": "decode 32-byte LE; result ok (value given) or NonCanonical. sha256_be_253: int_BE(h) mod 2^253",
+  "decode": [
+    {
+      "le": "0000000000000000000000000000000000000000000000000000000000000000",
+      "result": "ok",
+      "value": {
+        "dec": "0",
+        "le": "0000000000000000000000000000000000000000000000000000000000000000"
+      }
+    },
+    {
+      "le": "00000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7ed73",
+      "result": "ok",
+      "value": {
+        "dec": "52435875175126190479447740508185965837690552500527637822603658699938581184512",
+        "le": "00000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7ed73"
+      }
+    },
+    {
+      "le": "01000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7ed73",
+      "note": "r",
+      "result": "NonCanonical"
+    },
+    {
+      "le": "02000000fffffffffe5bfeff02a4bd5305d8a10908d83933487d9d2953a7ed73",
+      "note": "r + 1",
+      "result": "NonCanonical"
+    },
+    {
+      "le": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "note": "2^256 - 1",
+      "result": "NonCanonical"
+    }
+  ],
+  "mod_order_le_64": {
+    "bytes": "a748067768f3c901453bb220c1cd74485e95daf3bf66da245e14fe40a1a0b4628789d4e9451420e1954835d9f3d744004161d7361ceca6d2d3a98dd948953094",
+    "value": {
+      "dec": "1256212797299041741286527441696402161928662411909750358268532301129423027681",
+      "le": "e17d3c5bb987d20f760e3515f46ec1b7821afd2e76002b27d5edd757c2fdc602"
+    }
+  },
+  "sha256_be_253": [
+    {
+      "sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "value": {
+        "dec": "14474011154664524427946373126085988481658748083205070504932198000989141204991",
+        "le": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff1f"
+      }
+    },
+    {
+      "input_ascii": "abc",
+      "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "value": {
+        "dec": "11972312713768178226791969297712321251811143278991161852801995824771111065005",
+        "le": "ad1500f261ff10b49c7a1796a36103b02322ae5dde404141eacf018fbf16781a"
+      }
+    }
+  ]
+}

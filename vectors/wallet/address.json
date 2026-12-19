@@ -1,0 +1,47 @@
+{
+  "format": "bech32m, hrp 'pbrt', data = 0x00 || a_pk (32, LE canonical) || pk_enc (33, compressed); no 90-char limit",
+  "invalid": [
+    {
+      "address": "pbrt1qrl2fz0360ytlrfr46efzqcht72uq8w67ekwx5303s8r2dwfcfxx6qjwml8emlnvpdwg85dt8audrvu6gm46ceucuz8pjasltmvfajpuzqd66rf9",
+      "reason": "bech32 checksum instead of bech32m"
+    },
+    {
+      "address": "pbit1qrl2fz0360ytlrfr46efzqcht72uq8w67ekwx5303s8r2dwfcfxx6qjwml8emlnvpdwg85dt8audrvu6gm46ceucuz8pjasltmvfajpuzq4yuvx6",
+      "reason": "wrong prefix"
+    },
+    {
+      "address": "pbrt1qrl2fz0360ytlrfr46efzqcht72uq8w67ekwx5303s8r2dwfcfxx6qjwml8emlnvpdwg85dt8audrvu6gm46ceucuz8pjasltmvfajpuh25c5a",
+      "reason": "65 data bytes"
+    },
+    {
+      "address": "pbrt1q8l2fz0360ytlrfr46efzqcht72uq8w67ekwx5303s8r2dwfcfxx6qjwml8emlnvpdwg85dt8audrvu6gm46ceucuz8pjasltmvfajpuzqs42lpe",
+      "reason": "unknown version 0x01"
+    },
+    {
+      "address": "pbrt1qqqsqqqqlllllll7t0l07q4yh4fstk9ppyydswfnfp7e622n5lkhxqjwml8emlnvpdwg85dt8audrvu6gm46ceucuz8pjasltmvfajpuzqgtuq29",
+      "reason": "a_pk = r (non-canonical)"
+    },
+    {
+      "address": "pbrt1qrl2fz0360ytlrfr46efzqcht72uq8w67ekwx5303s8r2dwfcfxx6qsqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq533hwla",
+      "reason": "pk_enc not on curve"
+    }
+  ],
+  "spec": "PBIT-v0 DRAFT 0.2, section 3.4",
+  "valid": [
+    {
+      "a_pk_le": "7b55dfb48d7c4dcd0b71395eadf10925f574120647e5905466c2908bb1ad8d6f",
+      "address": "pbrt1qpa4tha5347ymngtwyu4at03pyjl2aqjqer7tyz5vmpfpza34kxk7quej7jf0ktylsdx9zzmqkj3ze4xt2gd7qzf9jxheasadtx02jqrhcfx7pd5",
+      "pk_enc": "039997a497d964fc1a62885b05a51166a65a90df00492c8d7cf61d6accf54803be"
+    },
+    {
+      "a_pk_le": "fea489f1d3c8bf8d23aeb29103175f95c01ddaf66ce3522f8c0e3535c9c24c6d",
+      "address": "pbrt1qrl2fz0360ytlrfr46efzqcht72uq8w67ekwx5303s8r2dwfcfxx6qjwml8emlnvpdwg85dt8audrvu6gm46ceucuz8pjasltmvfajpuzqcx20v8",
+      "pk_enc": "024edfcf9dfe6c0b5c83d1ab3f78d1b39a46ebac6798e08e19761f5ed89ec83c10"
+    },
+    {
+      "a_pk_le": "b4624654bac4242786b67da8d05770272211858d95921711e16237d14e8bf249",
+      "address": "pbrt1qz6xy3j5htzzgfuxke7635zhwqnjyyv93k2ey9c3u93r052w30eyjqhwpx6gpm9uplacxngrn5cyx52ez0f4n6326tcvscgc7t4xm0fx4c4nmte8",
+      "pk_enc": "02ee09b480ecbc0ffb834d039d3043515913d359ea2ad2f0c86118f2ea6dbd26ae"
+    }
+  ]
+}
