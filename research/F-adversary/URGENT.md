@@ -1,0 +1,73 @@
+# URGENT — F (2026-12-16 UTC)
+
+Scoperte che cambiano il lavoro di altri ruoli. Ognuna con fonte ed etichetta.
+
+1. **I filtri compatti BIP 158 non vedono le note in witness né in `OP_RETURN`.** Il filtro base contiene solo gli script degli output (esclusi gli `OP_RETURN`) e gli script spesi dagli input `[CODE]` (bips@c383715, `bip-0158.mediawiki` righe 267-282). Un client leggero non trova le proprie note tramite BIP 158: deve scaricare tutti i blocchi dalla genesi del protocollo o interrogare un indexer, che allora vede le sue query. **Per C (wallet), A (trasporto), E**: dichiarare il metodo di scansione, i byte scaricati e chi vede le query; un output con script derivato dal destinatario (stile BIP 352) aiuta solo se il destinatario può calcolarlo senza dati extra, e BIP 352 stesso dichiara il supporto ai client leggeri "area of open research" `[CODE]` (`bip-0352.mediawiki` riga 36).
+
+2. **Chi paga la fee BTC si identifica.** Nel simulatore (dati sintetici), se le uscite sono pagate con UTXO propri, i round trip (stesso utente entra ed esce) sono collegati nel 97-100% dei casi a ogni N da 100 a 10 000; con relayer al 100% scendono al 35-70% (N = 1000-10 000), per via di importi, ritardi e collegamento dell'indirizzo `[REPL]` (`sim/results/summary.md`, Tabelle 1-2). **Per C e coordinatore**: nessuna affermazione "pagatore nascosto" senza relayer; il wallet deve avvisare l'utente quando autopubblica.
+
+3. **Lo spam costa poco con la policy attuale.** Bitcoin Core v32.1: `DEFAULT_MIN_RELAY_TX_FEE{100}` sat/kvB = 0,1 sat/vB `[CODE]` (`src/policy/policy.h` riga 70). Riempire ogni blocco di record invalidi da ~688 B costa ≥ 0,144 BTC/giorno a 0,1 sat/vB (mempool vuoto) e impone a ogni client validante 0,24 / 1,16 / 11,5 ore CPU al giorno con verifica da 1 / 5 / 50 ms per prova `[INF]` (aritmetica dei pesi + microbenchmark, `sim/results/econ_spam.csv`). **Per D**: riportare il tempo di verifica per prova e in batch sull'M4. **Per B**: controlli economici prima della prova (radice, nullifier, limiti di formato) e limite di lavoro per record. Il ripristino da zero (G2) ripaga tutto lo spam storico.
+
+4. **"Due ricostruzioni concordano" non dimostra correttezza** (A-FORGE, su segnalazione del coordinatore, fonti verificate da F). Su Bitcoin nessuno script verifica la prova: con un sistema di prova non solido entrambi i lettori accettano lo stesso conio falso. **Per B e D**: serve un turnstile pubblico per asset (Σ ingressi − Σ uscite calcolato dai record di bordo) e niente BN254 come unico strato di solidità; ePrint 2026/2831 stima ≈ 2^95,4 istruzioni per BN254 `[TEAM]`. Test T18 in `acceptance-plan.md`.
+
+5. **Credito riscattabile con custode UE: conflitto diretto dal 10 luglio 2027.** AMLR, Reg. (UE) 2024/1624, Art. 79(1): i CASP non possono tenere conti che consentano "anonymisation or increased obfuscation of transactions, including through anonymity-enhancing coins"; applicazione dal 10 luglio 2027 (Art. 90) `[TEAM]` (testo OJ letto da F). **Per E**: un custode autorizzato in UE di una riserva che alimenta un pool schermato è esposto a questo divieto; un custode non autorizzato che offre custodia/trasferimento a clienti UE viola MiCA Art. 59 (in Italia reato: D.Lgs. 129/2024 art. 30, letto dal sotto-agente da copia secondaria).
+
+6. **USA, relayer citato nel caso Storm.** Il retrial di Roman Storm sui capi di riciclaggio e IEEPA è fissato al 26 aprile 2027 (Dkt 300, 2026-08-25), la mozione di assoluzione Rule 29 sul capo § 1960 è ancora pendente al 2026-12-05 `[TEAM]` (documenti del tribunale letti da F). Nel frattempo FinCEN ha ritirato la proposta Section 311 sul "CVC mixing" (91 FR 63513, 2026-10-06). **Per C**: il ruolo di relayer non è neutro sul piano legale; tenerlo separabile dal software.
+
+7. **I tagli fissi non bastano contro i tempi.** Nel simulatore (N = 1000, relayer 100%, ritardo 10 min) i tagli fissi 1e5/1e6/1e7 con trasferimento di note intere fanno salire il collegamento corretto dal 37,2% al 51,8% `[REPL]`: il flusso diventa 1:1 e il tempo lo tradisce. È un risultato del modello, non universale. Ritardi lunghi o batch del relayer ogni 144 blocchi lo portano al 19,6%.
+
+8. **(2026-12-16, revisione di D) Il circuito R_transfer v0 permette di spendere la stessa nota due volte nello stesso record e di emettere qualunque asset: solo il validatore lo impedisce.** Attacchi eseguiti su una copia del prototipo di D (`attack-D/logs/04-attack.log`) `[REPL]`:
+   - A1: input = due volte la stessa nota da 63, uscite 100 + 26; la prova Groth16 **verifica**. Un validatore che controlla i nullifier contro lo stato prima di inserirli la accetta (63 → 126).
+   - A1b: due record nello stesso blocco spendono la stessa nota; entrambe le prove verificano.
+   - A2d: `v_pub_in = 2^64−1` per un asset inventato, prova valida.
+   **Per B (ledger/)**: V4 deve rifiutare `nf_0 = nf_1` e controllare i nullifier anche contro i record precedenti dello stesso blocco; V5 deve legare ogni emissione a una firma dell'emittente o a un deposito impegnato in M. **Per D**: aggiungere `nf_0 ≠ nf_1` nel circuito (1 vincolo) e implementare M in `ext_hash` (oggi copre solo nf e cm).
+
+## Seconda ondata — acceptance/ (2026-12-17, spec DRAFT 0.5)
+
+9. **Ancore prima dell'attivazione: lettori e wallet divergono sulla prassi, non sul consenso.**
+   - Il lettore F e `pbit-ledger` di B trattano `root(h)` per `h < activation_height` come la radice dell'albero vuoto. Un record ancorato a `activation − 1` viene accettato da entrambi: caso L01, digest uguali [REPL].
+   - Il wallet di C rifiuta di costruirlo: "Anchor block not found in the ledger". Per questo lo scenario aspetta 1 + 3 blocchi dopo l'attivazione.
+   - **Coordinatore:** scrivere la regola in §4/§8.2. Se la si vieta, F e B devono cambiare insieme.
+10. **Errori di framing del payload** (byte in coda, varbytes troncato): F ignora l'intero envelope, B lo rifiuta come `Framing`; i digest coincidono (L17b). La regola non è scritta in §7.1: aggiungere "errore di framing ⇒ envelope ignorato per intero".
+11. **MINT con `v_pub_in = 0` e BURN con `v_pub_out = 0`.**
+    - La tabella §6.1 dice "> 0", V5 no.
+    - F li rifiuta in V5; su B non l'ho testato.
+    - C14 rende impossibile la prova del MINT nullo, ma un BURN nullo è dimostrabile.
+    - **Coordinatore:** spostare la regola in V5. **B:** aggiungere un test.
+12. **Controlli sulla VK:** D e F rifiutano all'avvio punti all'infinito e `gamma == delta`; la spec non lo dice (§9, controllo dei pin). Va aggiunto.
+13. **Formato di stampa del digest:** B stampa `<h> <hash> <digest>`, F stampa `h=… hash=… digest=…`. Proposta non normativa: una riga `h hash digest` per il confronto automatico. Non è un problema di consenso.
+14. **Esiti verificati** [REPL]:
+    - la rigenerazione Grain di Poseidon coincide byte per byte con `params/poseidon-bls12-381-v0.json`;
+    - gli algoritmi MDS 1–3 sono superati;
+    - gli R_P della spec sono ≥ di quelli dello script di riferimento attuale;
+    - lettore Python (snarkjs) e lettore Rust (arkworks) danno lo stesso digest 0.5 a ogni altezza, anche in una reorg con stato e con il caso AT1;
+    - lo scenario 63/25/12 passa con prove reali in entrambe le modalità.
+
+## Test residui su regtest (2026-12-19, spec DRAFT 0.8; binari `ws08`, cioè il workspace del 19-12 17:28 compilato da F)
+
+15. **Foglia PBIT senza chunk** [REPL, vettori A]. Per `decoder_vectors` "valid leaf, zero chunks", A restituisce un payload vuoto, mentre F rifiuta la foglia. Lo stato non cambia, perché un payload vuoto fallisce il framing §7.1 e l'envelope viene ignorato. Gli altri 18 vettori coincidono. **Coordinatore:** dire in §7.1 se servono ≥ 1 chunk.
+16. **`pk_sha256` non è l'hash del file distribuito** [CODE `pbit-circuit/src/lib.rs` `pk_sha256` contro `pk_save`]. Il pin è SHA256 della PK **compressa**, mentre `pk.bin` è salvata **non compressa** (12,5 MB, contro i ~6,3 MB della spec).
+    - Conseguenza: un wallet non può controllare i byte scaricati prima di leggerli. Deve deserializzare il file (con `Validate::No`) e poi ricomprimerlo.
+    - Il mio primo deployment con SHA256 del file è stato rifiutato dal wallet di C.
+    - **D/coordinatore:** salvare la PK compressa, oppure fissare in §8.5.10 l'hash del file.
+17. **T21: dal manifest non si raggiungono parametri e spec** [REPL `results/extra/ext-*/t21.json`]. Ho inscritto con ord 0.29.2 VK, parametri, spec e manifest, poi ho riestratto tutto con un parser mio: byte identici, pin corretti, scenario eseguito con l'id reale. Però §9 dà solo `vk_inscription`. Chi parte dal solo id del manifest trova la VK, non i parametri Poseidon né la spec (FC-G5-1 soddisfatto solo in parte). **Coordinatore/B:** aggiungere `poseidon_params_inscription` e `spec_inscription`, oppure dichiarare che i parametri sono compilati nel client.
+18. **Il wallet di C ripubblica un record già minato** [REPL T14f, entrambe le modalità].
+    - `pbit publish --id N` dopo 1 conferma pubblica una seconda portante, che i lettori marcano `V4_NF_SPENT`.
+    - I saldi non cambiano. Bob però paga la fee e lega di nuovo il proprio wallet Bitcoin (T15).
+    - **C:** rifiutare `publish` quando i nullifier del record sono già on-chain (stato "in block …").
+19. **Ripiego su un secondo relayer impossibile** [REPL T14d]. `pbit-relayer submit` rifiuta un record la cui fee note è intestata a un altro relayer (`FeeNoteUnreadable`), anche con fee 0.
+    - Rifare il record per il secondo relayer non si può finché le note restano riservate nell'outbox, cioè fino a `expiry_height` (144 blocchi).
+    - Se il relayer tace, resta solo l'autopubblicazione, che espone chi paga (T15).
+    - **A/C:** accettare record con fee 0 non leggibile, oppure permettere al wallet di annullare e rifare.
+20. **Messaggi fuorvianti con dati mancanti** [REPL T23].
+    - `pbit-ledger sync`, se l'arresto avviene al primo blocco, termina con `chain below the start height`. Il motivo `halted` non viene stampato: `l.tip()` è `None` prima del JSON (`main.rs:81`).
+    - Il wallet dice `the ledger has no blocks yet (chain below the activation height?)`.
+    - Il nodo invece risponde `Block not available (pruned data)`.
+    - Inoltre `pbit-ledger digest --all` stampa ancora `<h> <hash> <digest>`, non il formato §8.5.5 (`<h> <digest>`): i miei script accettano entrambi. **B, C.**
+21. **T19, costo dello spam** [REPL, misure con carico medio 13–30 su 10 core].
+    - Con il batch per envelope chi fa spam mette 1 record per envelope, quindi conta la verifica individuale.
+    - `pbit-ledger`: 8,2–11,3 ms di CPU per record con 1 record per portante (288 vB), cioè 28–39 µs/vB contro una soglia di 10. In batch da 100: 4,7–5,3 µs/vB.
+    - Microbenchmark di `verify` di D: 5,5 ms di CPU (contro 1,39 ms misurati da D).
+    - `check()` esegue 4 Miller loop senza VK preparata: niente e(α,β) precalcolato, niente linee precalcolate per γ e δ.
+    - **D:** cache della VK preparata. **Coordinatore:** ripetere la misura a macchina scarica prima del verdetto.
+22. **Il filtro degli input 0.7 non cambia lo stato con i record v0** [REPL L25]. Segwit v0 limita per consenso gli elementi del witness a 520 B (`Push value size limit exceeded`), meno dei 664 B di un record minimo. Il filtro resta una difesa giusta, ma oggi non separa i lettori.

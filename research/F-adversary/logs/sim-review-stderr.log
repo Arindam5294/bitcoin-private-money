@@ -1,0 +1,121 @@
+[0s] R0_ref_relayer {"N":100,"relayerFrac":1,"delayMean":600} s=1 all:top1=0.6121 self=0.8391 pay=0.4759 AS=15.3914/58.5 | noamount:top1=0.5991 self=0.8161 pay=0.469 AS=18.4655/58.5
+[0s] R0_ref_relayer {"N":100,"relayerFrac":1,"delayMean":600} s=2 all:top1=0.5874 self=0.8 pay=0.438 AS=7.8662/55.5 | noamount:top1=0.5583 self=0.7765 pay=0.405 AS=9.4589/55.5
+[0s] R0_ref_relayer {"N":100,"relayerFrac":1,"delayMean":600} s=3 all:top1=0.515 self=0.7222 pay=0.3846 AS=14.4687/52 | noamount:top1=0.4807 self=0.7111 pay=0.3357 AS=16.2425/52
+[0s] R0_ref_relayer {"N":100,"relayerFrac":1,"delayMean":21600} s=1 all:top1=0.3435 self=0.6837 pay=0.0909 AS=25.0969/59 | noamount:top1=0.2609 self=0.5306 pay=0.0606 AS=30.7519/59
+[0s] R0_ref_relayer {"N":100,"relayerFrac":1,"delayMean":21600} s=2 all:top1=0.2582 self=0.5684 pay=0.0604 AS=20.9982/66 | noamount:top1=0.2336 self=0.5053 pay=0.0604 AS=27.8513/66
+[0s] R0_ref_relayer {"N":100,"relayerFrac":1,"delayMean":21600} s=3 all:top1=0.2403 self=0.5889 pay=0.021 AS=20.1135/59 | noamount:top1=0.1845 self=0.4667 pay=0.007 AS=22.9512/59
+[0s] R0_ref_relayer {"N":1000,"relayerFrac":1,"delayMean":600} s=1 all:top1=0.3638 self=0.6762 pay=0.1441 AS=69.0348/587 | noamount:top1=0.2957 self=0.5768 pay=0.098 AS=87.0535/587
+[1s] R0_ref_relayer {"N":1000,"relayerFrac":1,"delayMean":600} s=2 all:top1=0.376 self=0.7104 pay=0.1437 AS=70.9898/647 | noamount:top1=0.3078 self=0.606 pay=0.1006 AS=92.0124/647
+[1s] R0_ref_relayer {"N":1000,"relayerFrac":1,"delayMean":600} s=3 all:top1=0.3769 self=0.6987 pay=0.1568 AS=73.784/611 | noamount:top1=0.3015 self=0.5996 pay=0.0975 AS=95.8125/611
+[1s] R0_ref_relayer {"N":1000,"relayerFrac":1,"delayMean":21600} s=1 all:top1=0.2172 self=0.5241 pay=0.0099 AS=165.0093/615 | noamount:top1=0.1399 self=0.3407 pay=0.0042 AS=230.3282/615
+[1s] R0_ref_relayer {"N":1000,"relayerFrac":1,"delayMean":21600} s=2 all:top1=0.2249 self=0.5347 pay=0.0101 AS=168.4274/685 | noamount:top1=0.1328 self=0.3171 pay=0.005 AS=247.5928/685
+[1s] R0_ref_relayer {"N":1000,"relayerFrac":1,"delayMean":21600} s=3 all:top1=0.2137 self=0.519 pay=0.0078 AS=174.3762/664 | noamount:top1=0.132 self=0.3203 pay=0.005 AS=230.3629/664
+[16s] R0_ref_relayer {"N":10000,"relayerFrac":1,"delayMean":600} s=1 all:top1=0.2339 self=0.5486 pay=0.0171 AS=445.0916/6044
+[16s] R1_tacit_like {"N":30,"relayerFrac":0.5,"delayMean":600,"pDestLink":0.6} s=1 noamount:top1=0.5867 self=0.7931 pay=0.4565 AS=2.885/17 | all:top1=0.6267 self=0.8966 pay=0.4565 AS=2.669/17
+[16s] R1_tacit_like {"N":30,"relayerFrac":0.5,"delayMean":600,"pDestLink":0.6} s=2 noamount:top1=0.6111 self=0.8065 pay=0.4634 AS=2.7107/16.5 | all:top1=0.625 self=0.8387 pay=0.4634 AS=2.3743/16.5
+[16s] R1_tacit_like {"N":30,"relayerFrac":0.5,"delayMean":600,"pDestLink":0.6} s=3 noamount:top1=0.6 self=0.871 pay=0.3846 AS=2.284/18 | all:top1=0.6143 self=0.871 pay=0.4103 AS=1.3063/18
+[16s] R1_tacit_like {"N":30,"relayerFrac":0.5,"delayMean":21600,"pDestLink":0.6} s=1 noamount:top1=0.4571 self=0.7586 pay=0.2439 AS=5.5247/16 | all:top1=0.4714 self=0.8276 pay=0.2195 AS=4.3485/16
+[16s] R1_tacit_like {"N":30,"relayerFrac":0.5,"delayMean":21600,"pDestLink":0.6} s=2 noamount:top1=0.4627 self=0.8462 pay=0.2195 AS=7.0935/19 | all:top1=0.4776 self=0.9231 pay=0.1951 AS=7.0789/19
+[16s] R1_tacit_like {"N":30,"relayerFrac":0.5,"delayMean":21600,"pDestLink":0.6} s=3 noamount:top1=0.4722 self=0.8235 pay=0.1579 AS=3.9393/18 | all:top1=0.5139 self=0.8529 pay=0.2105 AS=3.6076/18
+[16s] R1_tacit_like {"N":100,"relayerFrac":0.5,"delayMean":600,"pDestLink":0.6} s=1 noamount:top1=0.6125 self=0.9 pay=0.44 AS=6.4242/61 | all:top1=0.6125 self=0.9 pay=0.44 AS=6.7655/61
+[16s] R1_tacit_like {"N":100,"relayerFrac":0.5,"delayMean":600,"pDestLink":0.6} s=2 noamount:top1=0.6111 self=0.9326 pay=0.4138 AS=5.6439/69 | all:top1=0.6239 self=0.9326 pay=0.4345 AS=5.27/69
+[16s] R1_tacit_like {"N":100,"relayerFrac":0.5,"delayMean":600,"pDestLink":0.6} s=3 noamount:top1=0.5678 self=0.8889 pay=0.3475 AS=10.1798/63 | all:top1=0.5779 self=0.9012 pay=0.3559 AS=8.7574/63
+[16s] R1_tacit_like {"N":100,"relayerFrac":0.5,"delayMean":21600,"pDestLink":0.6} s=1 noamount:top1=0.4292 self=0.9208 pay=0.0719 AS=13.4508/67 | all:top1=0.4167 self=0.8911 pay=0.0719 AS=11.4226/67
+[16s] R1_tacit_like {"N":100,"relayerFrac":0.5,"delayMean":21600,"pDestLink":0.6} s=2 noamount:top1=0.3256 self=0.7952 pay=0.0303 AS=16.783/67 | all:top1=0.3488 self=0.8313 pay=0.0455 AS=14.3325/67
+[16s] R1_tacit_like {"N":100,"relayerFrac":0.5,"delayMean":21600,"pDestLink":0.6} s=3 noamount:top1=0.2874 self=0.7143 pay=0.0385 AS=19.1036/65 | all:top1=0.3158 self=0.7473 pay=0.0641 AS=17.1085/65
+[16s] R1_tacit_like {"N":1000,"relayerFrac":0.5,"delayMean":600,"pDestLink":0.6} s=1 noamount:top1=0.4286 self=0.8441 pay=0.139 AS=28.4956/638.5 | all:top1=0.446 self=0.8706 pay=0.15 AS=23.977/638.5
+[17s] R1_tacit_like {"N":1000,"relayerFrac":0.5,"delayMean":600,"pDestLink":0.6} s=2 noamount:top1=0.4045 self=0.8535 pay=0.106 AS=36.1537/683 | all:top1=0.4319 self=0.8749 pay=0.1373 AS=30.1889/683
+[17s] R1_tacit_like {"N":1000,"relayerFrac":0.5,"delayMean":600,"pDestLink":0.6} s=3 noamount:top1=0.392 self=0.8457 pay=0.099 AS=29.8303/676 | all:top1=0.4141 self=0.879 pay=0.1138 AS=26.0709/676
+[17s] R1_tacit_like {"N":1000,"relayerFrac":0.5,"delayMean":21600,"pDestLink":0.6} s=1 noamount:top1=0.3361 self=0.7942 pay=0.0103 AS=137.098/668 | all:top1=0.3594 self=0.8555 pay=0.0067 AS=84.8622/668
+[17s] R1_tacit_like {"N":1000,"relayerFrac":0.5,"delayMean":21600,"pDestLink":0.6} s=2 noamount:top1=0.3198 self=0.7671 pay=0.0176 AS=144.027/702 | all:top1=0.3478 self=0.8451 pay=0.0117 AS=93.9817/702
+[18s] R1_tacit_like {"N":1000,"relayerFrac":0.5,"delayMean":21600,"pDestLink":0.6} s=3 noamount:top1=0.337 self=0.7875 pay=0.0137 AS=138.695/698 | all:top1=0.3597 self=0.851 pay=0.0072 AS=89.1697/698
+[18s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":false,"relayerFrac":0,"delayMean":600} s=1 all:top1=0.5931 self=0.999 pay=0.3037 AS=3.574/606
+[18s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":false,"relayerFrac":0,"delayMean":600} s=2 all:top1=0.5902 self=0.998 pay=0.3124 AS=3.5963/599
+[18s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":false,"relayerFrac":0,"delayMean":600} s=3 all:top1=0.595 self=1 pay=0.3116 AS=3.6973/596.5
+[18s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":false,"relayerFrac":0,"delayMean":21600} s=1 all:top1=0.4144 self=0.999 pay=0.0094 AS=40.4306/623.5
+[19s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":false,"relayerFrac":0,"delayMean":21600} s=2 all:top1=0.4038 self=0.9917 pay=0.007 AS=37.1415/616
+[19s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":false,"relayerFrac":0,"delayMean":21600} s=3 all:top1=0.4108 self=0.997 pay=0.0075 AS=33.5756/607
+[19s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":false,"relayerFrac":0.5,"delayMean":600} s=1 all:top1=0.4876 self=0.8316 pay=0.2551 AS=15.984/378
+[19s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":false,"relayerFrac":0.5,"delayMean":600} s=2 all:top1=0.4959 self=0.8409 pay=0.2422 AS=13.1327/373
+[19s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":false,"relayerFrac":0.5,"delayMean":600} s=3 all:top1=0.4818 self=0.8349 pay=0.2429 AS=15.8363/407.5
+[19s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":false,"relayerFrac":0.5,"delayMean":21600} s=1 all:top1=0.3197 self=0.76 pay=0.0087 AS=61.3109/406
+[20s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":false,"relayerFrac":0.5,"delayMean":21600} s=2 all:top1=0.322 self=0.7545 pay=0.0122 AS=64.6369/392
+[20s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":false,"relayerFrac":0.5,"delayMean":21600} s=3 all:top1=0.3302 self=0.7736 pay=0.0159 AS=75.9006/445
+[20s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":true,"relayerFrac":0,"delayMean":600} s=1 all:top1=0.7524 self=0.998 pay=0.5774 AS=1.6949/267
+[20s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":true,"relayerFrac":0,"delayMean":600} s=2 all:top1=0.7699 self=0.998 pay=0.6145 AS=1.6846/246.5
+[20s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":true,"relayerFrac":0,"delayMean":600} s=3 all:top1=0.7388 self=0.9981 pay=0.5574 AS=1.8885/278
+[21s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":true,"relayerFrac":0,"delayMean":21600} s=1 all:top1=0.4659 self=0.9958 pay=0.0988 AS=8.0152/269
+[21s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":true,"relayerFrac":0,"delayMean":21600} s=2 all:top1=0.4636 self=0.9876 pay=0.1099 AS=7.9177/253
+[21s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":true,"relayerFrac":0,"delayMean":21600} s=3 all:top1=0.4559 self=0.9931 pay=0.0863 AS=6.9781/289
+[21s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":true,"relayerFrac":0.5,"delayMean":600} s=1 all:top1=0.5778 self=0.8503 pay=0.3935 AS=8.1885/202
+[21s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":true,"relayerFrac":0.5,"delayMean":600} s=2 all:top1=0.5973 self=0.8622 pay=0.4024 AS=7.0575/198
+[21s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":true,"relayerFrac":0.5,"delayMean":600} s=3 all:top1=0.5654 self=0.8554 pay=0.3692 AS=9.3909/227
+[21s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":true,"relayerFrac":0.5,"delayMean":21600} s=1 all:top1=0.3551 self=0.7703 pay=0.0618 AS=32.1138/236
+[22s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":true,"relayerFrac":0.5,"delayMean":21600} s=2 all:top1=0.3596 self=0.7747 pay=0.0624 AS=33.643/235
+[22s] R2_asset_public {"N":1000,"nAssets":5,"recordAssetPublic":true,"relayerFrac":0.5,"delayMean":21600} s=3 all:top1=0.3681 self=0.7852 pay=0.0724 AS=41.651/233
+[22s] R2_asset_public {"N":1000,"nAssets":1,"relayerFrac":0,"delayMean":600} s=1 all:top1=0.6279 self=1 pay=0.3696 AS=3.615/699
+[22s] R2_asset_public {"N":1000,"nAssets":1,"relayerFrac":0,"delayMean":600} s=2 all:top1=0.6297 self=1 pay=0.3705 AS=4.0648/734
+[22s] R2_asset_public {"N":1000,"nAssets":1,"relayerFrac":0,"delayMean":600} s=3 all:top1=0.6258 self=0.999 pay=0.3775 AS=3.5601/708
+[23s] R2_asset_public {"N":1000,"nAssets":1,"relayerFrac":0,"delayMean":21600} s=1 all:top1=0.4053 self=0.9926 pay=0.0221 AS=24.3393/703
+[23s] R2_asset_public {"N":1000,"nAssets":1,"relayerFrac":0,"delayMean":21600} s=2 all:top1=0.4253 self=0.9929 pay=0.0229 AS=15.4246/772
+[23s] R2_asset_public {"N":1000,"nAssets":1,"relayerFrac":0,"delayMean":21600} s=3 all:top1=0.4137 self=0.9918 pay=0.0222 AS=27.2501/739
+[23s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":600,"pDestLink":0} s=1 all:top1=0.346 self=0.5943 pay=0.1715 AS=86.6225/587
+[23s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":600,"pDestLink":0} s=2 all:top1=0.3518 self=0.6153 pay=0.1688 AS=93.8653/647
+[24s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":600,"pDestLink":0} s=3 all:top1=0.3556 self=0.6037 pay=0.1857 AS=89.7855/611
+[24s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":21600,"pDestLink":0} s=1 all:top1=0.1526 self=0.3595 pay=0.0127 AS=207.2284/615
+[24s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":21600,"pDestLink":0} s=2 all:top1=0.1591 self=0.3679 pay=0.0144 AS=237.5542/685
+[24s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":21600,"pDestLink":0} s=3 all:top1=0.1516 self=0.3615 pay=0.01 AS=229.7039/664
+[24s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":600,"pDestLink":0.3} s=1 all:top1=0.3638 self=0.6762 pay=0.1441 AS=69.0348/587
+[25s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":600,"pDestLink":0.3} s=2 all:top1=0.376 self=0.7104 pay=0.1437 AS=70.9898/647
+[25s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":600,"pDestLink":0.3} s=3 all:top1=0.3769 self=0.6987 pay=0.1568 AS=73.784/611
+[25s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":21600,"pDestLink":0.3} s=1 all:top1=0.2172 self=0.5241 pay=0.0099 AS=165.0093/615
+[25s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":21600,"pDestLink":0.3} s=2 all:top1=0.2249 self=0.5347 pay=0.0101 AS=168.4274/685
+[25s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":21600,"pDestLink":0.3} s=3 all:top1=0.2137 self=0.519 pay=0.0078 AS=174.3762/664
+[25s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":600,"pDestLink":0.6} s=1 all:top1=0.3892 self=0.7674 pay=0.1232 AS=57.3113/587
+[26s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":600,"pDestLink":0.6} s=2 all:top1=0.3993 self=0.7952 pay=0.1243 AS=60.2292/647
+[26s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":600,"pDestLink":0.6} s=3 all:top1=0.3958 self=0.7874 pay=0.1278 AS=63.5829/611
+[26s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":21600,"pDestLink":0.6} s=1 all:top1=0.2773 self=0.6751 pay=0.0085 AS=132.7705/615
+[26s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":21600,"pDestLink":0.6} s=2 all:top1=0.2978 self=0.715 pay=0.0086 AS=135.5746/685
+[26s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":21600,"pDestLink":0.6} s=3 all:top1=0.281 self=0.6903 pay=0.005 AS=141.4318/664
+[26s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":600,"pDestLink":1} s=1 all:top1=0.4239 self=0.8996 pay=0.0893 AS=42.5291/587
+[27s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":600,"pDestLink":1} s=2 all:top1=0.4243 self=0.9131 pay=0.0848 AS=44.9562/647
+[27s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":600,"pDestLink":1} s=3 all:top1=0.4138 self=0.8989 pay=0.0819 AS=49.9035/611
+[27s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":21600,"pDestLink":1} s=1 all:top1=0.3728 self=0.914 pay=0.0071 AS=99.8543/615
+[27s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":21600,"pDestLink":1} s=2 all:top1=0.3831 self=0.9275 pay=0.0057 AS=100.9803/685
+[27s] R3_dest_link {"N":1000,"relayerFrac":1,"delayMean":21600,"pDestLink":1} s=3 all:top1=0.3759 self=0.9239 pay=0.0064 AS=106.3762/664
+[28s] R4_min_delay {"N":1000,"relayerFrac":1,"delayMean":600,"minDelay":0} s=1 all:top1=0.3638 self=0.6762 pay=0.1441 AS=69.0348/587
+[28s] R4_min_delay {"N":1000,"relayerFrac":1,"delayMean":600,"minDelay":0} s=2 all:top1=0.376 self=0.7104 pay=0.1437 AS=70.9898/647
+[28s] R4_min_delay {"N":1000,"relayerFrac":1,"delayMean":600,"minDelay":0} s=3 all:top1=0.3769 self=0.6987 pay=0.1568 AS=73.784/611
+[28s] R4_min_delay {"N":1000,"relayerFrac":1,"delayMean":600,"minDelay":3600} s=1 all:top1=0.3172 self=0.6484 pay=0.0761 AS=74.5489/589
+[28s] R4_min_delay {"N":1000,"relayerFrac":1,"delayMean":600,"minDelay":3600} s=2 all:top1=0.2906 self=0.6208 pay=0.0636 AS=91.1796/630.5
+[29s] R4_min_delay {"N":1000,"relayerFrac":1,"delayMean":600,"minDelay":3600} s=3 all:top1=0.3017 self=0.6285 pay=0.0722 AS=97.2961/639
+[29s] R4_min_delay {"N":1000,"relayerFrac":1,"delayMean":600,"minDelay":21600} s=1 all:top1=0.2638 self=0.5838 pay=0.0156 AS=109.4485/612
+[29s] R4_min_delay {"N":1000,"relayerFrac":1,"delayMean":600,"minDelay":21600} s=2 all:top1=0.2504 self=0.5841 pay=0.0108 AS=129.4038/668
+[29s] R4_min_delay {"N":1000,"relayerFrac":1,"delayMean":600,"minDelay":21600} s=3 all:top1=0.2479 self=0.5965 pay=0.012 AS=132.4258/667
+[29s] R4_min_delay {"N":1000,"relayerFrac":1,"delayMean":600,"minDelay":86400} s=1 all:top1=0.2311 self=0.5648 pay=0.0058 AS=182.7415/758
+[29s] R4_min_delay {"N":1000,"relayerFrac":1,"delayMean":600,"minDelay":86400} s=2 all:top1=0.2229 self=0.5355 pay=0.0043 AS=191.388/773
+[30s] R4_min_delay {"N":1000,"relayerFrac":1,"delayMean":600,"minDelay":86400} s=3 all:top1=0.2301 self=0.5631 pay=0.0028 AS=194.5405/793
+[30s] R5_exit_unit {"N":1000,"relayerFrac":1,"delayMean":600,"exitUnit":100000} s=1 all:top1=0.4206 self=0.7039 pay=0.1901 AS=28.4366/593
+[30s] R5_exit_unit {"N":1000,"relayerFrac":1,"delayMean":600,"exitUnit":100000} s=2 all:top1=0.4619 self=0.7219 pay=0.2298 AS=35.9987/614
+[30s] R5_exit_unit {"N":1000,"relayerFrac":1,"delayMean":600,"exitUnit":100000} s=3 all:top1=0.4461 self=0.7143 pay=0.209 AS=24.3151/621
+[30s] R5_exit_unit {"N":1000,"relayerFrac":1,"delayMean":21600,"exitUnit":100000} s=1 all:top1=0.2082 self=0.43 pay=0.0204 AS=142.529/612
+[30s] R5_exit_unit {"N":1000,"relayerFrac":1,"delayMean":21600,"exitUnit":100000} s=2 all:top1=0.2127 self=0.4276 pay=0.0106 AS=142.7329/666
+[30s] R5_exit_unit {"N":1000,"relayerFrac":1,"delayMean":21600,"exitUnit":100000} s=3 all:top1=0.208 self=0.4141 pay=0.0138 AS=155.0821/670
+[30s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":100,"delayMean":600} s=1 all:top1=0.3019 self=0.4267 pay=0.1905 AS=13.6848/59
+[30s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":100,"delayMean":600} s=2 all:top1=0.4386 self=0.5323 pay=0.3269 AS=12.2887/64
+[30s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":100,"delayMean":600} s=3 all:top1=0.3451 self=0.4648 pay=0.2254 AS=14.0497/58
+[30s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":100,"delayMean":21600} s=1 all:top1=0.1605 self=0.1857 pay=0.1413 AS=33.6464/65.5
+[30s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":100,"delayMean":21600} s=2 all:top1=0.1756 self=0.2424 pay=0.1077 AS=25.2786/66
+[30s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":100,"delayMean":21600} s=3 all:top1=0.1348 self=0.1622 pay=0.1045 AS=27.4623/59
+[30s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":1000,"delayMean":600} s=1 all:top1=0.1059 self=0.1948 pay=0.0268 AS=140.3083/643
+[31s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":1000,"delayMean":600} s=2 all:top1=0.1146 self=0.2141 pay=0.0277 AS=138.6756/668
+[31s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":1000,"delayMean":600} s=3 all:top1=0.1227 self=0.1989 pay=0.0512 AS=155.1032/685
+[31s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":1000,"delayMean":21600} s=1 all:top1=0.0521 self=0.1023 pay=0.0086 AS=244.2053/662
+[31s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":1000,"delayMean":21600} s=2 all:top1=0.0632 self=0.1136 pay=0.0149 AS=273.1323/706
+[31s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":1000,"delayMean":21600} s=3 all:top1=0.0352 self=0.0662 pay=0.0085 AS=261.1988/700
+[37s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":10000,"delayMean":600} s=1 all:top1=0.0455 self=0.0929 pay=0.0019 AS=1177.9206/6425
+[37s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":30,"delayMean":600} s=1 all:top1=0.4634 self=0.55 pay=0.381 AS=4.7984/15
+[38s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":30,"delayMean":600} s=2 all:top1=0.3 self=0.45 pay=0.2 AS=6.0562/14
+[38s] R6_combined {"relayerFrac":1,"batchBlocks":6,"minDelay":21600,"pDestLink":0.05,"pFpDest":0,"exitUnit":100000,"N":30,"delayMean":600} s=3 all:top1=0.4464 self=0.4516 pay=0.44 AS=6.9612/18
+done 119 jobs in 38 s
+node review_runs.mjs  37.80s user 0.32s system 101% cpu 37.587 total

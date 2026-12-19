@@ -1,0 +1,7 @@
+# F run log
+start_utc: 2026-12-16T13:20:11Z
+host: Darwin host 25.6.0 Darwin Kernel Version 25.6.0: Mon Oct 12 00:41:28 PDT 2026; root:xnu-12377.161.15.701.48~2/RELEASE_ARM64_T8132 arm64
+node: v24.15.0
+python: Python 3.9.6
+numpy: not installed (ModuleNotFoundError) -> simulator written in Node without dependencies
+network: web access via WebSearch/WebFetch/curl available

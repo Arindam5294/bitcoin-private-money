@@ -1,0 +1,18 @@
+# Verifiche dirette di F sulle fonti legali (2026-12-16 UTC)
+# I due sotto-agenti di F (US, UE/IT) hanno scaricato i documenti nello scratchpad di sessione;
+# F ha riletto personalmente i seguenti estratti (copie in logs/legal-evidence/):
+- federalregister.gov FR Doc 2026-20429 (91 FR 63513, 2026-10-06): ritiro dell'NPRM sul CVC mixing (88 FR 72701). Header letto: "Withdrawal of finding and notice of proposed rulemaking", RIN 1506-AB47.
+- CourtListener RECAP nysd.604938 (US v. Storm, 23-cr-430-KPF): Dkt 224 (verdetto, filed 08/07/25: GUILTY solo Count Two), Dkt 300 (filed 08/25/26: retrial ADJOURNED to April 26, 2027), Dkt 313 (filed 12/05/26: lettera del governo su Peraire-Bueno, memo endorsed). HTTP 200 verificato con curl sugli URL storage.courtlistener.com/.../gov.uscourts.nysd.604938.{224,300,313}.0.pdf
+- CourtListener RECAP nysd.620167 (US v. Rodriguez/Hill): Dkt 163 p.2 (immagine): William Lonergan Hill, "48 months", surrender before 2 p.m. 1/2/2026.
+- D.C. Cir. No. 24-3161 (Sterlingov), decided September 25, 2026: "Accordingly, we affirm the District Court."
+- congress.gov API, H.R. 3633 actions: 2026-09-15 "Cloture on the motion to proceed ... not invoked ... 49 - 50. Record Vote Number: 234."
+- FinCEN FIN-2019-G001 (testo locale): "An anonymizing services provider is a money transmitter under FinCEN regulations."; "anonymizing software provider is not a money transmitter".
+- DAG memo 2025-04-07: "will no longer target virtual currency exchanges, mixing and tumbling services, and offline wallets for the acts of their end users".
+- GENIUS Act (Pub. L. 119-27) testo: esclusioni dalla definizione di digital asset service provider: "(iii) an immutable and self-custodial software interface".
+- OJ (Cellar) Reg. (UE) 2024/1624 Art. 79(1) e Art. 90 (applicazione dal 10 luglio 2027); Art. 2(1)(25) definizione di anonymity-enhancing coins.
+- OJ (Cellar) Reg. (UE) 2023/1114: Art. 76(3) (anonymisation function), Considerando 22 (fully decentralised), Considerando 83 (non-custodial wallets).
+- EBA/GL/2024/01 (testo locale): "platforms that aim to obfuscate transactions and facilitate anonymity such as mixer or tumbler platforms".
+- Banca d'Italia/Consob comunicato congiunto 30 giugno 2026: fine periodo transitorio MiCAR, 8 CASP autorizzati + 1 notifica bancaria.
+- blog.ethereum.org 2026-12-06 (WebFetch) e IACR ePrint 2026/2831 (curl, abstract): vedi threat-model.md §4-bis.
+# Non verificati direttamente da F (solo via sotto-agente): sentenza Pertsev (rechtspraak.nl 403), Van Loon W.D. Tex. Dkt 110/111,
+# Galeotti speech, OFAC press release, D.Lgs. 129/2024 e 204/2024 (letti dal sotto-agente da copia secondaria dirittobancario.it).

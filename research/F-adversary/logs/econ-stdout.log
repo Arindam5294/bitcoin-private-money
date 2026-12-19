@@ -1,0 +1,94 @@
+{
+ "price": {
+  "usd": 43886,
+  "eur": 41075,
+  "src": "https://mempool.space/api/v1/prices",
+  "utc": "2026-12-16T13:23:47Z"
+ },
+ "bench": [
+  {
+   "op": "x25519_ecdh_incl_parse",
+   "iterations_per_run": 3000,
+   "runs": 5,
+   "us_per_op_median": "18.55",
+   "us_per_op_min": "18.09",
+   "us_per_op_max": "20.24"
+  },
+  {
+   "op": "secp256k1_ecdh_openssl",
+   "iterations_per_run": 3000,
+   "runs": 5,
+   "us_per_op_median": "304.17",
+   "us_per_op_min": "293.04",
+   "us_per_op_max": "317.72"
+  },
+  {
+   "op": "sha256_kdf_plus_chacha20poly1305_reject_100B",
+   "iterations_per_run": 20000,
+   "runs": 5,
+   "us_per_op_median": "4.19",
+   "us_per_op_min": "3.80",
+   "us_per_op_max": "4.46"
+  }
+ ],
+ "sample_fee": [
+  {
+   "record": "groth16_2x2",
+   "record_bytes": 688,
+   "arch": "self_commit_reveal",
+   "batch_k": 1,
+   "total_wu": 1860,
+   "vbytes_per_record": "465.0",
+   "feerate_sat_vb": 10,
+   "sat_per_record": "4980.0",
+   "usd_per_record": "2.1855"
+  },
+  {
+   "record": "groth16_2x2",
+   "record_bytes": 688,
+   "arch": "self_op_return",
+   "batch_k": 1,
+   "total_wu": 3256,
+   "vbytes_per_record": "814.0",
+   "feerate_sat_vb": 10,
+   "sat_per_record": "8140.0",
+   "usd_per_record": "3.5723"
+  },
+  {
+   "record": "groth16_2x2",
+   "record_bytes": 688,
+   "arch": "relayer_batch",
+   "batch_k": 10,
+   "total_wu": 8088,
+   "vbytes_per_record": "202.2",
+   "feerate_sat_vb": 10,
+   "sat_per_record": "2055.0",
+   "usd_per_record": "0.9019"
+  },
+  {
+   "record": "groth16_2x2",
+   "record_bytes": 688,
+   "arch": "relayer_batch",
+   "batch_k": 100,
+   "total_wu": 70367,
+   "vbytes_per_record": "175.9",
+   "feerate_sat_vb": 10,
+   "sat_per_record": "1762.5",
+   "usd_per_record": "0.7735"
+  }
+ ],
+ "recordBytes": [
+  [
+   "groth16_2x2",
+   688
+  ],
+  [
+   "plonkish_2x2",
+   1696
+  ],
+  [
+   "halo2ipa_2x2",
+   5496
+  ]
+ ]
+}

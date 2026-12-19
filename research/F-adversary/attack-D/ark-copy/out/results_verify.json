@@ -1,0 +1,19 @@
+{
+  "inflation_witness_unsatisfied": true,
+  "ledger_nullifier_present_for_replay_check": true,
+  "poseidon_param_gen_ms": 4.589459,
+  "rayon_threads": 1,
+  "scenario_final_values": {
+    "alice_change": 63,
+    "bob_change": 25,
+    "carla": 12
+  },
+  "tx0_foreign_proof_rejected": true,
+  "tx0_tampered_public_rejected": "9/9",
+  "tx1_foreign_proof_rejected": true,
+  "tx1_tampered_public_rejected": "9/9",
+  "tx2_foreign_proof_rejected": true,
+  "tx2_tampered_public_rejected": "9/9",
+  "verify_ms_median": 1.285917,
+  "verify_ok_all_txs": true
+}

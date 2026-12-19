@@ -1,0 +1,22 @@
+# F: snarkjs 0.8.0 (D's node_modules, read-only) cross-verification, 2026-12-16T13:56:54Z
+v24.15.0
+== F proofs (my setup) tx0
+[32;22m[INFO]  [39;1msnarkJS[0m: OK!
+== F proofs (my setup) tx1
+[32;22m[INFO]  [39;1msnarkJS[0m: OK!
+== F proofs (my setup) tx2
+[32;22m[INFO]  [39;1msnarkJS[0m: OK!
+== F proof tx1 with F_public_tx1_nf0_plus_r
+[31;22m[ERROR] [39;1msnarkJS[0m: Public inputs are not valid.
+== F proof tx1 with F_public_tx1_vpubin_plus1
+[31;22m[ERROR] [39;1msnarkJS[0m: Invalid proof
+== F proof tx1 with F_public_tx1_ext_plus1
+[31;22m[ERROR] [39;1msnarkJS[0m: Invalid proof
+== D's original files tx0 (read-only)
+[32;22m[INFO]  [39;1msnarkJS[0m: OK!
+== D's original files tx1 (read-only)
+[32;22m[INFO]  [39;1msnarkJS[0m: OK!
+== D's original files tx2 (read-only)
+[32;22m[INFO]  [39;1msnarkJS[0m: OK!
+== D's proof tx1 against MY vk (different setup): must fail
+[31;22m[ERROR] [39;1msnarkJS[0m: Invalid proof

@@ -1,0 +1,144 @@
+       Case 1:23-cr-00430-KPF          Document 313 Filed 12/05/26 Page 1 of 3
+                                                 U.S. Department of Justice
+[Type text]
+                                                     United States Attorney
+                                                     Southern District of New York
+                                                     Jakob K. Javitz Federal Building
+                                                     26 Federal Plaza
+                                                     New York, New York 10278
+
+
+
+
+                                                     December 4, 2026
+
+
+BY ECF AND EMAIL
+
+The Honorable Katherine Polk Failla
+United States District Judge
+Southern District of New York
+                                               MEMO ENDORSED
+40 Foley Square
+New York, New York 10007
+
+       Re:     United States v. Roman Storm, S1 23 Cr. 430 (KPF)
+
+Dear Judge Failla:
+
+        The Government respectfully writes in opposition to defendant Roman Storm’s letter of
+November 19, 2026 (the “Letter”) concerning Judge Clarke’s recent decision in United States v.
+Peraire-Bueno, No. 24 Cr. 293 (JGLC), 2026 WL 3520573 (S.D.N.Y. Nov 16, 2026). Because
+Peraire-Bueno concerns the material misrepresentation element of wire fraud—a crime not
+charged in this case—substantially all of the decision’s analysis is irrelevant to the issues before
+the Court. And contrary to Storm’s claims that the Government has somehow tried to improperly
+“substitute” evidence on certain elements for evidence on others, Peraire-Bueno recognizes and
+affirms the well-established principle that a court resolving a Rule 29 motion should “consider the
+Government’s case in its totality rather than in its parts.” 2026 WL 3520573, at *20 (internal
+quotation marks and citations omitted).
+
+        Peraire-Bueno examines whether “three features” of a scheme to profit from technically
+complicated “sandwich transactions” by “exploit[ing] a bug in a software” could “reasonably
+constitute a material misrepresentation either separately or considered together” and found that
+“none of these three features of [the scheme] can properly be considered a material
+misrepresentation.” Id. at *1, *10-11. None of the court’s discussion on those topics is relevant
+here because Storm has not been charged with wire fraud, and a material misrepresentation is not
+an element of any of the offenses that are charged. 1 Wire fraud is relevant only to the extent that
+it was included as one of several predicates for the money laundering offense. But unlike the
+defendant in Peraire-Bueno, Storm does not contest the fraudulent nature of the many scams and
+
+1
+  Peraire-Bueno also concerned norms and technical aspects of transactions on the Ethereum
+blockchain, such as MEV boosting, validators, and proposing blocks. These aspects of Ethereum
+transactions were not the focus of the trial—or the subject of any disagreement between the
+parties—in this case.
+       Case 1:23-cr-00430-KPF          Document 313        Filed 12/05/26     Page 2 of 3
+
+
+
+
+hacks that generated the criminal proceeds concealed by the Tornado Cash service. Accordingly,
+the legal conclusions set forth in Peraire-Bueno regarding the sufficiency of the evidence to
+establish wire fraud have no bearing on the issues before the Court.
+
+         Moreover, Storm is simply incorrect in asserting that Peraire-Bueno somehow stands for
+the proposition that the Government’s “[e]vidence probative of consciousness of guilt, knowledge
+of illicit use, or continued operation” of the Tornado Cash service does not “bear on each of the
+elements of the crimes charged.” (Letter at 2). That evidence continues to be relevant to Storm’s
+state of mind, knowledge, and intent, considered with the totality of the other trial evidence.
+Peraire-Bueno acknowledges that the Court must “‘draw all permissible inferences in favor of the
+Government’” and that “‘the evidence must be viewed in conjunction, not in isolation.’” Peraire-
+Bueno, 2026 WL 3520573 at *10 (quoting United States v. Kozeny, 667 F.3d 122, 139 (2d Cir.
+2011) (internal modification omitted)), *21 (quoting United States v. Persico, 645 F.3d 85, 104
+(2d Cir. 2011)). There was copious evidence at trial that, inter alia, Storm: knew the Tornado Cash
+service was laundering criminal proceeds for sanctioned hackers; developed the user interface and
+relayer network to make the protocol more attractive to criminals and more profitable for himself;
+and took affirmative steps to facilitate the concealment of these criminal proceeds, such as lying
+to victims about his degree of control and lying to the public about purportedly “blocking” North
+Korean transactions—which he knowingly continued to execute for weeks after learning they were
+flowing through Tornado Cash in quantities that would have allowed him to easily identify and
+wall off their source addresses. (See, e.g., Rule 29 Opp. at 71-72; Rule 29 Tr. at 81:8-82:6).
+Peraire-Bueno does not undermine that evidence.
+
+
+
+
+                [REMAINDER OF PAGE INTENTIONALLY LEFT BLANK.]
+
+
+
+
+                                                2
+       Case 1:23-cr-00430-KPF          Document 313         Filed 12/05/26      Page 3 of 3
+
+
+
+
+        To the extent Storm urges a reading of Peraire-Bueno that requires the Court to divide and
+isolate the Government’s evidence, that reading is plainly contrary to established Second Circuit
+precedent, which provides that the Court must look “to the totality of the government’s case and
+not to each element, as each fact may gain color from others.” United States v. Avenatti, 81 F.4th
+171, 184 (2d Cir. 2023). For that reason, the Letter is wrong to claim that the Government has
+somehow improperly sought to “substitute” evidence from some elements of the charged crimes
+for evidence of others. (Letter at 1-2). The Court can and must consider the totality of the evidence
+presented at trial, from which it follows that Storm knowingly and intentionally joined illegal
+conspiracies to launder money, evade sanctions, and operate an unlicensed money transmitting
+business. As explained in the Government’s opposition to the defendant’s Rule 29 motion, the
+Government has introduced sufficient evidence proving each element of these charged crimes—
+including the “requisite knowledge and willful intent” evidence that the Letter claims was
+insufficient. (Letter at 2); see, e.g., Rule 29 Opp. at 45-62 (discussing mens rea evidence on Count
+Two), 69-76 (discussing mens rea evidence on Count One), 83-88 (discussing mens rea evidence
+on Count Three). Pierre-Bueno does not diminish the sufficiency of the overwhelming evidence
+against Storm.
+
+
+                                              Respectfully submitted,
+
+                                              JAMES M. MCDONALD
+                                              United States Attorney
+
+
+                                          By: _____________________________
+                                              Ben Arad
+                                              Christopher D. Brumwell
+                                              Assistant United States Attorneys
+                                              (212) 637-6521 / 2477
+
+                                              Kevin Mosley
+                                              Special Assistant United States Attorney
+
+
+cc:    Defense counsel of record
+The Court is in receipt of Mr. Storm's letter (Dkt. #309) and
+the Government's response (Dkt. #312). The Clerk of Court is
+directed to terminate the pending motion at docket entry 309.
+
+Dated:         December 4, 2026                      SO ORDERED.
+               New York, New York
+
+
+
+
+                                                     HON. KATHERINE POLK FAILLA
+                                                     UNITED STATES DISTRICT JUDGE
+
