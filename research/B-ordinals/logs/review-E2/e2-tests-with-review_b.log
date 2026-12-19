@@ -1,0 +1,12 @@
+test tests::review_b::rb5_esk_reuse_leaks_value_difference ... ok
+test tests::tags_match_pbit_core_and_base_has_prime_order ... ok
+test tests::non_recipient_never_decrypts ... ok
+test tests::review_b::rb2_small_order_recipient_key ... ok
+test tests::review_b::rb3_esk_zero ... ok
+test tests::mismatched_auth_and_key_is_unspendable ... ok
+test tests::review_b::rb4_swapped_ciphertexts ... ok
+test tests::review_b::rb1_identity_recipient_key ... ok
+test tests::scenario_and_restore_from_seed ... ok
+test tests::inconsistent_ciphertext_cannot_be_proven ... ok
+test result: ok. 10 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 24.49s
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

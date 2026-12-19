@@ -1,0 +1,408 @@
+    Updating crates.io index
+    Updating git repository `https://github.com/privacy-scaling-explorations/halo2`
+     Locking 56 packages to highest compatible versions
+      Adding addchain v0.2.2
+      Adding base16ct v0.2.0
+      Adding bincode v1.3.3
+      Adding blake3 v1.8.9
+      Adding btc-pool-zk-core v0.1.0 (research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/btc-pool-zk-core)
+      Adding bytemuck v1.25.2
+      Adding bytemuck_derive v1.12.1
+      Adding byteorder v1.5.1
+      Adding cc v1.14.0
+      Adding const-oid v0.9.6
+      Adding constant_time_eq v0.6.2
+      Adding cpufeatures v0.3.2
+      Adding crunchy v0.2.4
+      Adding crypto-bigint v0.5.5
+      Adding cxfer-core v0.1.0 (research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core)
+      Adding der v0.7.10
+      Adding elf v0.7.4
+      Adding elliptic-curve v0.13.8
+      Adding ff_derive v0.13.1
+      Adding find-msvc-tools v0.1.18
+      Adding gcd v2.3.0
+      Adding hkdf v0.12.4
+      Adding hmac v0.12.1
+      Adding itertools v0.12.1
+      Adding itertools v0.14.0
+      Adding k256 v0.13.4
+      Adding num-bigint v0.3.3
+      Adding p3-bn254-fr v0.4.3-succinct
+      Adding p3-challenger v0.4.3-succinct (available: v0.4.3)
+      Adding p3-dft v0.4.3-succinct (available: v0.4.3)
+      Adding p3-field v0.4.3-succinct (available: v0.4.3)
+      Adding p3-koala-bear v0.4.3-succinct (available: v0.4.3)
+      Adding p3-matrix v0.4.3-succinct (available: v0.4.3)
+      Adding p3-maybe-rayon v0.4.3-succinct (available: v0.4.3)
+      Adding p3-mds v0.4.3-succinct (available: v0.4.3)
+      Adding p3-poseidon2 v0.4.3-succinct (available: v0.4.3)
+      Adding p3-symmetric v0.4.3-succinct (available: v0.4.3)
+      Adding p3-util v0.4.3-succinct (available: v0.4.3)
+      Adding rustc-hex v2.1.0
+      Adding rustc_version v0.4.1
+      Adding sec1 v0.7.3
+      Adding semver v1.0.28
+      Adding shlex v2.0.1
+      Adding slop-algebra v6.10.0
+      Adding slop-bn254 v6.10.0
+      Adding slop-challenger v6.10.0
+      Adding slop-koala-bear v6.10.0
+      Adding slop-poseidon2 v6.10.0
+      Adding slop-primitives v6.10.0
+      Adding slop-symmetric v6.10.0
+      Adding sp1-lib v6.10.0
+      Adding sp1-primitives v6.10.0
+      Adding substrate-bn-succinct-rs v0.6.2
+      Adding syn v1.0.109
+      Adding tiny-keccak v2.0.2
+      Adding zeroize v1.9.2
+ Downloading crates ...
+  Downloaded addchain v0.2.2
+  Downloaded bytemuck v1.25.2
+  Downloaded base16ct v0.2.0
+  Downloaded cfg-if v1.0.5
+  Downloaded crypto-common v0.1.7
+  Downloaded block-buffer v0.10.4
+  Downloaded crunchy v0.2.4
+  Downloaded lazy_static v1.5.0
+  Downloaded itoa v1.0.18
+  Downloaded pairing v0.23.0
+  Downloaded arrayvec v0.7.8
+  Downloaded block-padding v0.2.1
+  Downloaded block-buffer v0.9.0
+  Downloaded digest v0.9.0
+  Downloaded cpufeatures v0.2.17
+  Downloaded keccak v0.1.6
+  Downloaded hex v0.4.3
+  Downloaded opaque-debug v0.3.1
+  Downloaded radium v0.7.0
+  Downloaded generic-array v0.14.7
+  Downloaded rand_chacha v0.3.1
+  Downloaded version_check v0.9.5
+  Downloaded tap v1.0.1
+  Downloaded autocfg v1.5.1
+  Downloaded crossbeam-deque v0.8.8
+  Downloaded digest v0.10.7
+  Downloaded ff_derive v0.13.1
+  Downloaded funty v2.0.0
+  Downloaded num-integer v0.1.47
+  Downloaded paste v1.0.15
+  Downloaded quote v1.0.47
+  Downloaded rand_core v0.6.4
+  Downloaded rustc-hex v2.1.0
+  Downloaded sec1 v0.7.3
+  Downloaded subtle v2.6.1
+  Downloaded tiny-keccak v2.0.2
+  Downloaded wyz v0.5.1
+  Downloaded zmij v1.0.23
+  Downloaded bytemuck_derive v1.12.1
+  Downloaded byteorder v1.5.1
+  Downloaded constant_time_eq v0.4.2
+  Downloaded either v1.18.0
+  Downloaded ff v0.13.1
+  Downloaded pin-project-lite v0.2.17
+  Downloaded group v0.13.0
+  Downloaded crossbeam-epoch v0.9.21
+  Downloaded hmac v0.12.1
+  Downloaded zeroize v1.9.2
+  Downloaded blake2b_simd v1.0.5
+  Downloaded const-oid v0.9.6
+  Downloaded static_assertions v1.1.0
+  Downloaded once_cell v1.21.4
+  Downloaded spin v0.9.9
+  Downloaded ppv-lite86 v0.2.21
+  Downloaded sha2 v0.10.9
+  Downloaded unicode-ident v1.0.26
+  Downloaded blake2 v0.10.6
+  Downloaded tracing-attributes v0.1.31
+  Downloaded crossbeam-utils v0.8.23
+  Downloaded serde_core v1.0.229
+  Downloaded tracing-core v0.1.36
+  Downloaded num-traits v0.2.19
+  Downloaded proc-macro2 v1.0.107
+  Downloaded serde_derive v1.0.229
+  Downloaded elliptic-curve v0.13.8
+  Downloaded getrandom v0.2.17
+  Downloaded rayon-core v1.13.0
+  Downloaded substrate-bn-succinct-rs v0.6.2
+  Downloaded crypto-bigint v0.5.5
+  Downloaded num-bigint v0.3.3
+  Downloaded der v0.7.10
+  Downloaded k256 v0.13.4
+  Downloaded num-bigint v0.4.8
+  Downloaded rand v0.8.8
+  Downloaded serde v1.0.229
+  Downloaded halo2curves v0.6.1
+  Downloaded memchr v2.8.3
+  Downloaded typenum v1.20.1
+  Downloaded serde_json v1.0.151
+  Downloaded rayon v1.12.0
+  Downloaded hkdf v0.12.4
+  Downloaded bitvec v1.1.1
+  Downloaded syn v1.0.109
+  Downloaded zerocopy v0.8.59
+  Downloaded syn v3.0.6
+  Downloaded syn v2.0.119
+  Downloaded pasta_curves v0.5.2
+  Downloaded tracing v0.1.44
+  Downloaded sha3 v0.9.1
+  Downloaded libc v0.2.189
+   Compiling libc v0.2.189
+   Compiling version_check v0.9.5
+   Compiling zeroize v1.9.2
+   Compiling cfg-if v1.0.5
+   Compiling typenum v1.20.1
+   Compiling subtle v2.6.1
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.26
+   Compiling radium v0.7.0
+   Compiling tap v1.0.1
+   Compiling funty v2.0.0
+   Compiling autocfg v1.5.1
+   Compiling wyz v0.5.1
+   Compiling zerocopy v0.8.59
+   Compiling generic-array v0.14.7
+   Compiling crossbeam-utils v0.8.23
+   Compiling crossbeam-epoch v0.9.21
+   Compiling num-traits v0.2.19
+   Compiling crossbeam-deque v0.8.8
+   Compiling spin v0.9.9
+   Compiling lazy_static v1.5.0
+   Compiling rayon-core v1.13.0
+   Compiling serde_core v1.0.229
+   Compiling crunchy v0.2.4
+   Compiling const-oid v0.9.6
+   Compiling der v0.7.10
+   Compiling syn v3.0.6
+   Compiling num-integer v0.1.47
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling num-bigint v0.4.8
+   Compiling digest v0.10.7
+   Compiling bitvec v1.1.1
+   Compiling zmij v1.0.23
+   Compiling paste v1.0.15
+   Compiling arrayvec v0.7.8
+   Compiling constant_time_eq v0.4.2
+   Compiling getrandom v0.2.17
+   Compiling cpufeatures v0.2.17
+   Compiling ppv-lite86 v0.2.21
+   Compiling base16ct v0.2.0
+   Compiling blake2b_simd v1.0.5
+   Compiling rand_core v0.6.4
+   Compiling sec1 v0.7.3
+   Compiling syn v2.0.119
+   Compiling rand_chacha v0.3.1
+   Compiling rand v0.8.8
+   Compiling ff v0.13.1
+   Compiling crypto-bigint v0.5.5
+   Compiling group v0.13.0
+   Compiling once_cell v1.21.4
+   Compiling halo2curves v0.6.1
+   Compiling block-padding v0.2.1
+   Compiling either v1.18.0
+   Compiling serde_json v1.0.151
+   Compiling static_assertions v1.1.0
+   Compiling tiny-keccak v2.0.2
+   Compiling rayon v1.12.0
+   Compiling pasta_curves v0.5.2
+   Compiling elliptic-curve v0.13.8
+   Compiling block-buffer v0.9.0
+   Compiling tracing-core v0.1.36
+   Compiling pairing v0.23.0
+   Compiling keccak v0.1.6
+   Compiling sha2 v0.10.9
+   Compiling bytemuck_derive v1.12.1
+   Compiling digest v0.9.0
+   Compiling serde v1.0.229
+   Compiling itoa v1.0.18
+   Compiling memchr v2.8.3
+   Compiling pin-project-lite v0.2.17
+   Compiling opaque-debug v0.3.1
+   Compiling sha3 v0.9.1
+   Compiling bytemuck v1.25.2
+   Compiling k256 v0.13.4
+   Compiling serde_derive v1.0.229
+   Compiling byteorder v1.5.1
+   Compiling rustc-hex v2.1.0
+   Compiling tracing-attributes v0.1.31
+   Compiling blake2 v0.10.6
+   Compiling cxfer-core v0.1.0 (research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core)
+   Compiling hex v0.4.3
+   Compiling substrate-bn-succinct-rs v0.6.2
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+  --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:62:65
+   |
+62 |     compress(&(gen_h() * Scalar::from(value) + ProjectivePoint::generator() * scalar_reduce_be(blinding_be)))
+   |                                                                 ^^^^^^^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated associated function `k256::ProjectivePoint::identity`: use `ProjectivePoint::IDENTITY` instead
+  --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:93:41
+   |
+93 |     points.iter().fold(ProjectivePoint::identity(), |a, p| a + p)
+   |                                         ^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+   --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:183:22
+    |
+183 |     ProjectivePoint::generator() * z == *r + x * e
+    |                      ^^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+   --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:478:22
+    |
+478 |     ProjectivePoint::generator() * z == *r + x * e
+    |                      ^^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+   --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:512:39
+    |
+512 |     gen_h() * *z_v + ProjectivePoint::generator() * *z_r == *r_announce + *commitment * e
+    |                                       ^^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+   --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:582:30
+    |
+582 |     let r = ProjectivePoint::generator() * s - p * e;
+    |                              ^^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::identity`: use `ProjectivePoint::IDENTITY` instead
+   --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:583:30
+    |
+583 |     if r == ProjectivePoint::identity() {
+    |                              ^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::identity`: use `ProjectivePoint::IDENTITY` instead
+   --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:665:30
+    |
+665 |     if p == ProjectivePoint::identity() {
+    |                              ^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::identity`: use `ProjectivePoint::IDENTITY` instead
+   --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:707:26
+    |
+707 |         ProjectivePoint::identity() // sentinel (no change) ⇒ a zero output
+    |                          ^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::identity`: use `ProjectivePoint::IDENTITY` instead
+   --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:809:30
+    |
+809 |     if p == ProjectivePoint::identity() {
+    |                              ^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::identity`: use `ProjectivePoint::IDENTITY` instead
+   --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:958:38
+    |
+958 |             if p != ProjectivePoint::identity() { return p; }
+    |                                      ^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::identity`: use `ProjectivePoint::IDENTITY` instead
+   --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:979:42
+    |
+979 |                 if p != ProjectivePoint::identity() {
+    |                                          ^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:1025:62
+     |
+1025 |     let c = gen_h() * Scalar::from(value) + ProjectivePoint::generator() * scalar_reduce_be(blinding);
+     |                                                              ^^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:1080:37
+     |
+1080 |     gen_h() * za + ProjectivePoint::generator() * zrs == asp + cs * es
+     |                                     ^^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:1103:46
+     |
+1103 |         Some(sum) => sum == ProjectivePoint::generator() * scalar_reduce_be(r_net_x),
+     |                                              ^^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::identity`: use `ProjectivePoint::IDENTITY` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:1136:30
+     |
+1136 |     if x == ProjectivePoint::identity() {
+     |                              ^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:1144:22
+     |
+1144 |     ProjectivePoint::generator() * z == r + x * e
+     |                      ^^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::identity`: use `ProjectivePoint::IDENTITY` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:1181:36
+     |
+1181 |     let mut sum = ProjectivePoint::identity();
+     |                                    ^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:1396:30
+     |
+1396 |     let g = ProjectivePoint::generator();
+     |                              ^^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::identity`: use `ProjectivePoint::IDENTITY` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:1402:34
+     |
+1402 |     if acc_a != ProjectivePoint::identity() { return false; }
+     |                                  ^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::identity`: use `ProjectivePoint::IDENTITY` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:1426:31
+     |
+1426 |     acc_b == ProjectivePoint::identity()
+     |                               ^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:1577:36
+     |
+1577 |     let mut acc = ProjectivePoint::generator() * g_scalar;
+     |                                    ^^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::identity`: use `ProjectivePoint::IDENTITY` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:1592:29
+     |
+1592 |     acc == ProjectivePoint::identity()
+     |                             ^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:1612:56
+     |
+1612 |     *c == gen_h() * Scalar::from(v) + ProjectivePoint::generator() * r
+     |                                                        ^^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:5973:81
+     |
+5973 |         let c_reward = gen_h() * Scalar::from(reward_amount) + ProjectivePoint::generator() * scalar_reduce_be(reward_r);
+     |                                                                                 ^^^^^^^^^
+
+warning: use of deprecated associated function `k256::ProjectivePoint::generator`: use `ProjectivePoint::GENERATOR` instead
+    --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:6265:71
+     |
+6265 |         let c_ret = gen_h() * Scalar::from(shares) + ProjectivePoint::generator() * scalar_reduce_be(lp_return_r);
+     |                                                                       ^^^^^^^^^
+
+warning: unused import: `k256::elliptic_curve::group::Group`
+  --> research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/cxfer-core/src/lib.rs:11:5
+   |
+11 | use k256::elliptic_curve::group::Group; // ProjectivePoint::generator() needs this in scope on the RISC-V target (sp1-lib)
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+   Compiling tracing v0.1.44
+   Compiling btc-pool-zk-core v0.1.0 (research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/btc-pool-zk-core)
+   Compiling halo2_proofs v0.3.0 (https://github.com/privacy-scaling-explorations/halo2?tag=v0.3.0#73408a14)
+warning: `cxfer-core` (lib) generated 27 warnings
+   Compiling btc-pool-halo2 v0.1.0 (research/B-ordinals/src/tacit@8c3647f/contracts/sp1/confidential/btc-pool-halo2)
+   Compiling tacit-shield-check v0.1.0 (research/B-ordinals/src/tacit-shield-check)
+    Finished `release` profile [optimized] target(s) in 36.59s
+exit 0

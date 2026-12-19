@@ -1,0 +1,103 @@
+{
+ "Ra1-leaf-only-OP_CAT": {
+  "testmempoolaccept": {
+   "allowed": false,
+   "reject-reason": "mempool-script-verify-flag-failed (OP_SUCCESSx reserved for soft-fork upgrades)"
+  },
+  "generateblock": {
+   "included": true,
+   "hash": "5a475e22b34bfcceae3fe3386f0edb0f1e4c076629b9ae5f8a25a8241ddb1272"
+  },
+  "ord_decode_inscriptions": 0
+ },
+ "Ra2-envelope-with-stray-0x50": {
+  "testmempoolaccept": {
+   "allowed": false,
+   "reject-reason": "mempool-script-verify-flag-failed (OP_SUCCESSx reserved for soft-fork upgrades)"
+  },
+  "generateblock": {
+   "included": true,
+   "hash": "0a348e3a4c90d88ce9da8f064479236052e93c6a47719f926cc7170c9fb7393c"
+  },
+  "ord_decode_inscriptions": 0
+ },
+ "Ra3-envelope-correct-no-sig-control": {
+  "testmempoolaccept": {
+   "allowed": false,
+   "reject-reason": "mempool-script-verify-flag-failed (Operation not valid with the current stack size)"
+  },
+  "generateblock": {
+   "included": false,
+   "error": "bitcoin-cli generateblock failed: error code: -25\nerror message:\nTestBlockValidity failed: block-script-verify-flag-failed (Operation not valid with the current stack size), input 0 of 4c3323db4f9b401"
+  },
+  "ord_decode_inscriptions": 1
+ },
+ "Re1-genesis": {
+  "commit": "968f4a8512193cfefbb57ddc3b9fb27dd526d05f8af15ee897a366c7cf76b0e3",
+  "commit_vsize": 154,
+  "reveal": "426500473550deee09294aacb555ef77581f5eade1bfde5e92cc12a6b6e719fc",
+  "reveal_vsize": 215,
+  "allowed": true,
+  "script_len": 378
+ },
+ "Re2-rotation": {
+  "commit": "824ccf7f52dee3074f3371aaf8e5f4ec72ad379040ec53fcb64b01a2b47b8c9c",
+  "commit_vsize": 154,
+  "reveal": "a98cb50ee015275b374a2ad285f133784601c6979b3233e0034110d9d3821cec",
+  "reveal_vsize": 324,
+  "allowed": true,
+  "script_len": 413,
+  "ord_children": [
+   {
+    "id": "a98cb50ee015275b374a2ad285f133784601c6979b3233e0034110d9d3821ceci0",
+    "parents": [
+     "426500473550deee09294aacb555ef77581f5eade1bfde5e92cc12a6b6e719fci0"
+    ],
+    "charms": [],
+    "satpoint": "a98cb50ee015275b374a2ad285f133784601c6979b3233e0034110d9d3821cec:0:0"
+   }
+  ]
+ },
+ "Re3-equivocation": {
+  "commit": "73da08abf872792d7892ce79605e7effd89d787b8093ec09e4a6012374ebdd34",
+  "commit_vsize": 154,
+  "reveal": "70766710a9b200c581d43f16ff43a00f3d037c9628d89da007781c79825ccc6c",
+  "reveal_vsize": 419,
+  "allowed": true,
+  "script_len": 793,
+  "ord_children": [
+   {
+    "id": "70766710a9b200c581d43f16ff43a00f3d037c9628d89da007781c79825ccc6ci0",
+    "parents": [
+     "426500473550deee09294aacb555ef77581f5eade1bfde5e92cc12a6b6e719fci0"
+    ],
+    "charms": [],
+    "satpoint": "70766710a9b200c581d43f16ff43a00f3d037c9628d89da007781c79825ccc6c:0:0"
+   },
+   {
+    "id": "70766710a9b200c581d43f16ff43a00f3d037c9628d89da007781c79825ccc6ci1",
+    "parents": [
+     "426500473550deee09294aacb555ef77581f5eade1bfde5e92cc12a6b6e719fci0"
+    ],
+    "charms": [
+     "reinscription",
+     "vindicated"
+    ],
+    "satpoint": "70766710a9b200c581d43f16ff43a00f3d037c9628d89da007781c79825ccc6c:0:0"
+   }
+  ]
+ },
+ "genesis_children": {
+  "ids": [
+   "a98cb50ee015275b374a2ad285f133784601c6979b3233e0034110d9d3821ceci0",
+   "70766710a9b200c581d43f16ff43a00f3d037c9628d89da007781c79825ccc6ci0",
+   "70766710a9b200c581d43f16ff43a00f3d037c9628d89da007781c79825ccc6ci1"
+  ],
+  "more": false,
+  "page": 0
+ },
+ "genesis_after": {
+  "child_count": 3,
+  "satpoint": "70766710a9b200c581d43f16ff43a00f3d037c9628d89da007781c79825ccc6c:1:6000"
+ }
+}

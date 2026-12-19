@@ -1,0 +1,27 @@
+# Agent B review of E — code checks, 2026-12-16 UTC (read-only)
+
+## (c) zkCoins  research/E-custody/src/zk-coins_node@166d2b6 (2026-06-09)
+node/src/publisher.rs:56    pub const INSCRIPTION_MARKER_PREFIX: &str = "4242";
+node/src/publisher.rs:59    const MAX_MINING_ATTEMPTS: u32 = 400000;
+node/src/publisher.rs:211-224  <xonly pk> OP_CHECKSIG OP_FALSE OP_IF <push_slice chunks> OP_ENDIF   (no "ord" protocol id)
+node/src/publisher.rs:346-375  nonce = nSequence of reveal input 0; re-sign; accept when txid.as_byte_array().starts_with([0x42,0x42])
+node/src/publisher.rs:313   reveal_tx version: Version(1)  -> BIP68 not enforced, nSequence free
+node/src/scanner.rs:57      filter: txid.as_byte_array().starts_with(marker_bytes)
+node/src/scanner_tests.rs:162  Txid::from_byte_array([0x42,0x42,...]) is the "matching" case
+=> the marker is on the INTERNAL byte order; rust-bitcoin displays Txid reversed, so explorer/RPC txids END with "4242" [CODE+INF]
+shared/src/commitment.rs:17  on-chain Commitment { public_key, signature, message }; CoinProof only in node/src/{flow,account_node}.rs (off-chain)
+
+## (d) Bitcoin Core v32.1  third_party/bitcoin-v32.1
+src/consensus/params.h:38-43  enum DeploymentPos { DEPLOYMENT_TESTDUMMY, MAX_VERSION_BITS_DEPLOYMENTS }
+src/kernel/chainparams.cpp:132-137 (and 262, 369, 520, ...) TESTDUMMY bit 28, NEVER_ACTIVE
+src/versionbits.h:25  VERSIONBITS_NUM_BITS = 5   ("Total bits available for versionbits (BIP 323)")
+src/versionbits.cpp:337  CheckUnknownActivations loops bit < 5 only (unknown-deployment WARNINGS)
+doc/release-notes.md:399-400 (section "Logging"): bits 5..28 ignored for soft fork signaling; no warning for unknown deployments on those bits
+bips/bip-0323.mediawiki:15,29-30: 24 bits (0x1fffffe0) reserved as miner nonce; mask 0xe000001f
+=> confirmed; nuance: in v32.1 the effect is on warnings; a client that defines its own deployment on bit 5 still counts it, but miner nonce-rolling on 5..28 makes such signals unreliable.
+
+## OP_SUCCESS
+src/script/interpreter.cpp:1847-1861 pre-scan: any OP_SUCCESSx -> success (or DISCOURAGE error under policy flag)
+src/policy/policy.h:130  SCRIPT_VERIFY_DISCOURAGE_OP_SUCCESS in standard flags
+src/script/script.cpp:365  IsOpSuccess list (80, 98, 126-129, 131-134, 137-138, 141-142, 149-153, 187-254)
+ord-0.29.2 src/inscriptions/envelope.rs: non-push opcode inside envelope -> `Some(_) => return Ok((false, None))` (no inscription)

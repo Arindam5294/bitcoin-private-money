@@ -1,0 +1,13 @@
+# Agent B, 2026-12-16 UTC. Source: mempool.space API (read-only), raw JSON in logs/web/tacit-tx-*.json, tacit-commit-*.json
+# Parsed with an inline Python reader of the TACIT envelope (SPEC §3.10 T_BTC_SPEND layout).
+
+979887  2fc44445...40aa  commit funding: in bc1qcatf4qjqmyxr54phznwsr7r79l47uxena4yt20 (12623) -> P2TR commit 546 + change 11927 to same address
+979887  d5faeb81...2f81  T_BTC_SHIELD (0x6c): vin0 commit, vin1 transparent note at bc1qcatf4...yt20 (546); vout bc1qcatf4...yt20 546
+980178  93f3a18a...d01c  commit funding: in bc1qcatf4...yt20 (11927, the change above) -> P2TR commit 1708 + change 9719 to same address
+980180  2b45f19a...5bc4  T_BTC_SPEND (0x6d): anchor 980166 (age 14), n_in 2, n_out 3, has_exit 1, bind none;
+                          exit_vout 0 -> bc1qcatf4...yt20 (sha256(spk) == dest_spk_hash: True)
+=> shield (979887) and spend+exit (980180) are linked on-chain by the fee-funding address and by the exit address.
+
+979964  8f02fc18...cf61  T_BTC_SPEND: vin1 bc1q7zscdfnead28xh3cryrdzjd4ehawwmp9hh4qj8 (693) returned to same address
+980028  755ff85e...2e86  T_BTC_SPEND: bind = 8f02fc18...:0 (the 693-sat output above), returned again to bc1q7zscdfnead...
+=> relayer carriers chained through the bind UTXO (documented leakage: relayer subset is linkable).

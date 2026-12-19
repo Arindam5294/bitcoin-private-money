@@ -1,0 +1,2135 @@
+{
+ "rune_utxos": [],
+ "fee_utxos": [
+  [
+   "6d2391bd360f1e3f27ccbe3af7f7db1587289c47543efeae4e7250c3fdb9c38a",
+   1
+  ],
+  [
+   "e5949baf40385bdac775ede6ddc60740e72010c5184296876e40520601e84663",
+   1
+  ],
+  [
+   "b6f8b603718be8e56ccf743d8c7399358d916c2867579185c3d313eb7c839ea2",
+   0
+  ],
+  [
+   "ccec2be1ea8a0ca41faa20da52943a44cfdb2c30dbc7d986566773ef0510eed0",
+   0
+  ],
+  [
+   "bff78b66461d1f97b5b9028108d0c451d64162e26c8accef360c9de97d5d1d78",
+   1
+  ],
+  [
+   "91926957ab4256ca6aa240d0dece2c3f37c7f2adc63ba1d10daaf8cd87be07f5",
+   1
+  ],
+  [
+   "9b14abfcbe547907cc118df593e9c3202952b6df49dc06ef8027528023b1f648",
+   0
+  ],
+  [
+   "ecc1ebf4ad0686ddfe92700ba58b93580b91e4a2b71fac48d887899b34be4bad",
+   1
+  ],
+  [
+   "58fefb7040d1d7ad73a6bc712c6358056a8db1a78f48abe70b80b78985cbe883",
+   0
+  ],
+  [
+   "88def08d1a31fa33aa54f7d0266706d8058d632f684e27bf83034888e310f350",
+   15
+  ]
+ ],
+ "results": [
+  {
+   "label": "S00-split",
+   "txid": "88def08d1a31fa33aa54f7d0266706d8058d632f684e27bf83034888e310f350",
+   "testmempoolaccept": {
+    "txid": "88def08d1a31fa33aa54f7d0266706d8058d632f684e27bf83034888e310f350",
+    "wtxid": "9da6900b505b23b8f7f7ed245cb0c41ec4dd9be1e6ded3115caff229cae0a228",
+    "allowed": true,
+    "vsize_adjusted": 945,
+    "vsize": 945,
+    "vsize_bip141": 945,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 3.174e-05,
+     "effective-includes": [
+      "9da6900b505b23b8f7f7ed245cb0c41ec4dd9be1e6ded3115caff229cae0a228"
+     ]
+    }
+   },
+   "sent": "88def08d1a31fa33aa54f7d0266706d8058d632f684e27bf83034888e310f350",
+   "description": "split 1500 into 15x100 with 15 explicit edicts",
+   "expected_by_code_reading": "outputs 0..14 get 100 each; 0 burned",
+   "burned_before": 0,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Runestone": {
+      "edicts": [
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 0
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 1
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 2
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 3
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 4
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 5
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 6
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 7
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 8
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 9
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 10
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 11
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 12
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 13
+       },
+       {
+        "id": "128:1",
+        "amount": 100,
+        "output": 14
+       }
+      ],
+      "etching": null,
+      "mint": null,
+      "pointer": null
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 0,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 2,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 3,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 4,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 5,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 6,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 7,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 8,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 9,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 10,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 11,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 12,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 13,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 14,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 15,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d3e0080010164000000640100006402000064030000640400006405000064060000640700006408000064090000640a0000640b0000640c0000640d0000640e",
+     "vout": 16,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 0,
+   "mints_after": 5,
+   "weight": 3780,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 2,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 3,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 4,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 5,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 6,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 7,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 8,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 9,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 10,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 11,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 12,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 13,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 14,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 15,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 16,
+     "owner": "OP_RETURN",
+     "spk": "6a5d3e0080010164000000640100006402000064030000640400006405000064060000640700006408000064090000640a0000640b0000640c0000640d0000640e"
+    }
+   ]
+  },
+  {
+   "label": "S01a-baseline-pointer",
+   "txid": "030ade1348b8865bf3e86dd7d33ccad9f39e640c661f05f395457e8aed0f6af1",
+   "testmempoolaccept": {
+    "txid": "030ade1348b8865bf3e86dd7d33ccad9f39e640c661f05f395457e8aed0f6af1",
+    "wtxid": "1a7481de4e4aadd5ce3dfefbc6b108a26b0f4fd4ba72bcf5eeae822810e59caa",
+    "allowed": true,
+    "vsize_adjusted": 232,
+    "vsize": 232,
+    "vsize_bip141": 232,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00012931,
+     "effective-includes": [
+      "1a7481de4e4aadd5ce3dfefbc6b108a26b0f4fd4ba72bcf5eeae822810e59caa"
+     ]
+    }
+   },
+   "sent": "030ade1348b8865bf3e86dd7d33ccad9f39e640c661f05f395457e8aed0f6af1",
+   "description": "Alice pays 37 to Bob: edict 37->vout0, pointer=1 (change)",
+   "expected_by_code_reading": "Bob 37, Alice 63, burned +0",
+   "burned_before": 0,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Runestone": {
+      "edicts": [
+       {
+        "id": "128:1",
+        "amount": 37,
+        "output": 0
+       }
+      ],
+      "etching": null,
+      "mint": null,
+      "pointer": 1
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d081601008001012500",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 0,
+   "mints_after": 5,
+   "weight": 926,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 37,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 63,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d081601008001012500"
+    }
+   ]
+  },
+  {
+   "label": "S01b-baseline-no-pointer",
+   "txid": "e54d4ec088143817e88d88e62c7a20f6f75c874010177ce3f7d970cd7fc3ba07",
+   "testmempoolaccept": {
+    "txid": "e54d4ec088143817e88d88e62c7a20f6f75c874010177ce3f7d970cd7fc3ba07",
+    "wtxid": "80d28c09a4d974695167b63dea509c0d7f5996b076888f592b659f926eb08eef",
+    "allowed": true,
+    "vsize_adjusted": 230,
+    "vsize": 230,
+    "vsize_bip141": 230,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00013043,
+     "effective-includes": [
+      "80d28c09a4d974695167b63dea509c0d7f5996b076888f592b659f926eb08eef"
+     ]
+    }
+   },
+   "sent": "e54d4ec088143817e88d88e62c7a20f6f75c874010177ce3f7d970cd7fc3ba07",
+   "description": "edict 37->vout0, no pointer: remainder goes to first non-OP_RETURN output",
+   "expected_by_code_reading": "Bob 100 (37 + 63 implicit), Alice 0, burned +0",
+   "burned_before": 0,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Runestone": {
+      "edicts": [
+       {
+        "id": "128:1",
+        "amount": 37,
+        "output": 0
+       }
+      ],
+      "etching": null,
+      "mint": null,
+      "pointer": null
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d06008001012500",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 0,
+   "mints_after": 5,
+   "weight": 918,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 100,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d06008001012500"
+    }
+   ]
+  },
+  {
+   "label": "S02-second-opreturn-appdata",
+   "txid": "5b929a32b6218c406031e5cbd572ba9ecc613397c67fd156f96a129901266cd0",
+   "testmempoolaccept": {
+    "txid": "5b929a32b6218c406031e5cbd572ba9ecc613397c67fd156f96a129901266cd0",
+    "wtxid": "8b1d1fea4dfbeec108075e4ccc751adf065e064acd45658e4b3cdc7a330d5e75",
+    "allowed": true,
+    "vsize_adjusted": 311,
+    "vsize": 311,
+    "vsize_bip141": 311,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 9.646e-05,
+     "effective-includes": [
+      "8b1d1fea4dfbeec108075e4ccc751adf065e064acd45658e4b3cdc7a330d5e75"
+     ]
+    }
+   },
+   "sent": "5b929a32b6218c406031e5cbd572ba9ecc613397c67fd156f96a129901266cd0",
+   "description": "vout0 = OP_RETURN <64-byte synthetic ciphertext> (no OP_13), runestone later at vout3",
+   "expected_by_code_reading": "Bob(vout1) 37, Alice(vout2) 63, burned +0; app OP_RETURN ignored by ord",
+   "burned_before": 0,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Runestone": {
+      "edicts": [
+       {
+        "id": "128:1",
+        "amount": 37,
+        "output": 1
+       }
+      ],
+      "etching": null,
+      "mint": null,
+      "pointer": 2
+     }
+    }
+   },
+   "outputs": [
+    {
+     "op_return": "6a4450424954475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765",
+     "vout": 0,
+     "owner": "OP_RETURN"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 1,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 2,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d081602008001012501",
+     "vout": 3,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 0,
+   "mints_after": 5,
+   "weight": 1242,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "OP_RETURN",
+     "spk": "6a4450424954475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765"
+    },
+    {
+     "vout": 1,
+     "owner": "K2(Bob)",
+     "runes_units": 37,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "K1(Alice)",
+     "runes_units": 63,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 3,
+     "owner": "OP_RETURN",
+     "spk": "6a5d081602008001012501"
+    }
+   ]
+  },
+  {
+   "label": "S03-unknown-odd-tag",
+   "txid": "0d788fb16127288a207da87fbba222d56e691c81d12cb92d6d09f966d113bfa5",
+   "testmempoolaccept": {
+    "txid": "0d788fb16127288a207da87fbba222d56e691c81d12cb92d6d09f966d113bfa5",
+    "wtxid": "01f3b256291a4f082b989bb6fedc1fc6fe80d65982e2e2840492dded419502b2",
+    "allowed": true,
+    "vsize_adjusted": 272,
+    "vsize": 272,
+    "vsize_bip141": 272,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00011029,
+     "effective-includes": [
+      "01f3b256291a4f082b989bb6fedc1fc6fe80d65982e2e2840492dded419502b2"
+     ]
+    }
+   },
+   "sent": "0d788fb16127288a207da87fbba222d56e691c81d12cb92d6d09f966d113bfa5",
+   "description": "runestone carries 32-byte commitment as two u128 under unknown ODD tag 33",
+   "expected_by_code_reading": "Bob 37, Alice 63, burned +0 (odd tags ignored)",
+   "burned_before": 0,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Runestone": {
+      "edicts": [
+       {
+        "id": "128:1",
+        "amount": 37,
+        "output": 0
+       }
+      ],
+      "etching": null,
+      "mint": null,
+      "pointer": 1
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 37,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 63,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d3021cbe1b8d7b6a589beedad9e9f9fbed5ef8e9003219aaabbb9df83feef90bbe395da8dc1ede1f0031601008001012500",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 0,
+   "mints_after": 5,
+   "weight": 1086,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 37,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 63,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d3021cbe1b8d7b6a589beedad9e9f9fbed5ef8e9003219aaabbb9df83feef90bbe395da8dc1ede1f0031601008001012500"
+    }
+   ]
+  },
+  {
+   "label": "S04-unknown-even-tag",
+   "txid": "3d3549191245a2033a38f06461bf7a5ae8300cb282bbbab03088d62d9ee01e13",
+   "testmempoolaccept": {
+    "txid": "3d3549191245a2033a38f06461bf7a5ae8300cb282bbbab03088d62d9ee01e13",
+    "wtxid": "57825a2d7d6392de67982b29fb138bc9fbeb885ade14e61459588fc2618e53f0",
+    "allowed": true,
+    "vsize_adjusted": 272,
+    "vsize": 272,
+    "vsize_bip141": 272,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00011029,
+     "effective-includes": [
+      "57825a2d7d6392de67982b29fb138bc9fbeb885ade14e61459588fc2618e53f0"
+     ]
+    }
+   },
+   "sent": "3d3549191245a2033a38f06461bf7a5ae8300cb282bbbab03088d62d9ee01e13",
+   "description": "same as S03 but tag 32 (EVEN, unrecognized)",
+   "expected_by_code_reading": "cenotaph (UnrecognizedEvenTag): all 100 input units burned",
+   "burned_before": 0,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Cenotaph": {
+      "etching": null,
+      "flaw": "unrecognized-even-tag",
+      "mint": null
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d3020cbe1b8d7b6a589beedad9e9f9fbed5ef8e9003209aaabbb9df83feef90bbe395da8dc1ede1f0031601008001012500",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 0,
+   "mints_after": 5,
+   "weight": 1086,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d3020cbe1b8d7b6a589beedad9e9f9fbed5ef8e9003209aaabbb9df83feef90bbe395da8dc1ede1f0031601008001012500"
+    }
+   ]
+  },
+  {
+   "label": "S05-trailing-ints-after-edicts",
+   "txid": "b9be25480e485439c12caaece83c0a6356cc24289e9e6f330cad88cc2a703cb7",
+   "testmempoolaccept": {
+    "txid": "b9be25480e485439c12caaece83c0a6356cc24289e9e6f330cad88cc2a703cb7",
+    "wtxid": "eec151978d42fe342d4bde312baabdcaf87045d51b71407b7ff6f8f237cdb0ff",
+    "allowed": true,
+    "vsize_adjusted": 270,
+    "vsize": 270,
+    "vsize_bip141": 270,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00011111,
+     "effective-includes": [
+      "eec151978d42fe342d4bde312baabdcaf87045d51b71407b7ff6f8f237cdb0ff"
+     ]
+    }
+   },
+   "sent": "b9be25480e485439c12caaece83c0a6356cc24289e9e6f330cad88cc2a703cb7",
+   "description": "commitment appended as two integers after the edict in the body",
+   "expected_by_code_reading": "cenotaph (TrailingIntegers): 100 burned",
+   "burned_before": 0,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Cenotaph": {
+      "etching": null,
+      "flaw": "trailing-integers",
+      "mint": null
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d2e1601008001012500cbe1b8d7b6a589beedad9e9f9fbed5ef8e90039aaabbb9df83feef90bbe395da8dc1ede1f003",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 200,
+   "mints_after": 5,
+   "weight": 1078,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d2e1601008001012500cbe1b8d7b6a589beedad9e9f9fbed5ef8e90039aaabbb9df83feef90bbe395da8dc1ede1f003"
+    }
+   ]
+  },
+  {
+   "label": "S06-raw-bytes-appended",
+   "txid": "63c1c96dbef72b497eb7d4b3aae25faecc12ee07ae4af4598615a54884eed9f8",
+   "testmempoolaccept": {
+    "txid": "63c1c96dbef72b497eb7d4b3aae25faecc12ee07ae4af4598615a54884eed9f8",
+    "wtxid": "489c20ea742f7ee2c9ed280369000c54010d9cb8068171ba19cf55785f2d927b",
+    "allowed": true,
+    "vsize_adjusted": 297,
+    "vsize": 297,
+    "vsize_bip141": 297,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00010101,
+     "effective-includes": [
+      "489c20ea742f7ee2c9ed280369000c54010d9cb8068171ba19cf55785f2d927b"
+     ]
+    }
+   },
+   "sent": "63c1c96dbef72b497eb7d4b3aae25faecc12ee07ae4af4598615a54884eed9f8",
+   "description": "64-byte synthetic ciphertext pushed as extra data push inside the runestone OP_RETURN",
+   "expected_by_code_reading": "payload pushes are concatenated: ciphertext is parsed as varints -> likely cenotaph (flaw depends on bytes)",
+   "burned_before": 200,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Cenotaph": {
+      "etching": null,
+      "flaw": "edict-output",
+      "mint": null
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d08160100800101250040475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 200,
+   "mints_after": 5,
+   "weight": 1186,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d08160100800101250040475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765"
+    }
+   ]
+  },
+  {
+   "label": "S07-opcode-in-runestone",
+   "txid": "0571d413f0f466c1d6c877cbbe2eb6e0cfb1463cb17849791273ce1319f3f06a",
+   "testmempoolaccept": {
+    "txid": "0571d413f0f466c1d6c877cbbe2eb6e0cfb1463cb17849791273ce1319f3f06a",
+    "wtxid": "610729fa9dede81ac9178e5da02cb187ca0ae860622873298f4a70211d7df203",
+    "allowed": true,
+    "vsize_adjusted": 233,
+    "vsize": 233,
+    "vsize_bip141": 233,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00012875,
+     "effective-includes": [
+      "610729fa9dede81ac9178e5da02cb187ca0ae860622873298f4a70211d7df203"
+     ]
+    }
+   },
+   "sent": "0571d413f0f466c1d6c877cbbe2eb6e0cfb1463cb17849791273ce1319f3f06a",
+   "description": "runestone followed by OP_1 (0x51) as a 'version byte'",
+   "expected_by_code_reading": "cenotaph (Opcode): 100 burned",
+   "burned_before": 200,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Cenotaph": {
+      "etching": null,
+      "flaw": "opcode",
+      "mint": null
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d08160100800101250051",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 400,
+   "mints_after": 5,
+   "weight": 930,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d08160100800101250051"
+    }
+   ]
+  },
+  {
+   "label": "S08a-two-runestones-valid-first",
+   "txid": "b1ab7e03b800082629999020bc06c5213d605695750791bbbf1b9a606530aa08",
+   "testmempoolaccept": {
+    "txid": "b1ab7e03b800082629999020bc06c5213d605695750791bbbf1b9a606530aa08",
+    "wtxid": "9168eb6c888e84c144d6ce9f09006020e8ad07a0237e53c76795c434a49ef884",
+    "allowed": true,
+    "vsize_adjusted": 264,
+    "vsize": 264,
+    "vsize_bip141": 264,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00011363,
+     "effective-includes": [
+      "9168eb6c888e84c144d6ce9f09006020e8ad07a0237e53c76795c434a49ef884"
+     ]
+    }
+   },
+   "sent": "b1ab7e03b800082629999020bc06c5213d605695750791bbbf1b9a606530aa08",
+   "description": "vout2 valid runestone, vout3 second OP_RETURN OP_13 with even tag",
+   "expected_by_code_reading": "only first runestone is read: Bob 37, Alice 63, burned +0",
+   "burned_before": 400,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Runestone": {
+      "edicts": [
+       {
+        "id": "128:1",
+        "amount": 37,
+        "output": 0
+       }
+      ],
+      "etching": null,
+      "mint": null,
+      "pointer": 1
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d081601008001012500",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    },
+    {
+     "op_return": "6a5d1420cbe1b8d7b6a589beedad9e9f9fbed5ef8e9003",
+     "vout": 3,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 400,
+   "mints_after": 5,
+   "weight": 1054,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 37,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 63,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d081601008001012500"
+    },
+    {
+     "vout": 3,
+     "owner": "OP_RETURN",
+     "spk": "6a5d1420cbe1b8d7b6a589beedad9e9f9fbed5ef8e9003"
+    }
+   ]
+  },
+  {
+   "label": "S08b-two-runestones-invalid-first",
+   "txid": "804735e839b6626aacde7aaf613d2ee10f0410b6b5f911203150780574775eb8",
+   "testmempoolaccept": {
+    "txid": "804735e839b6626aacde7aaf613d2ee10f0410b6b5f911203150780574775eb8",
+    "wtxid": "0eab68532443c9cb429fdca5dbdbfc509b51dfde22b75def4fa9564675b2a831",
+    "allowed": true,
+    "vsize_adjusted": 264,
+    "vsize": 264,
+    "vsize_bip141": 264,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00011363,
+     "effective-includes": [
+      "0eab68532443c9cb429fdca5dbdbfc509b51dfde22b75def4fa9564675b2a831"
+     ]
+    }
+   },
+   "sent": "804735e839b6626aacde7aaf613d2ee10f0410b6b5f911203150780574775eb8",
+   "description": "vout2 OP_RETURN OP_13 with even tag, vout3 valid runestone",
+   "expected_by_code_reading": "first (invalid) runestone wins: cenotaph, 100 burned",
+   "burned_before": 400,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Cenotaph": {
+      "etching": null,
+      "flaw": "unrecognized-even-tag",
+      "mint": null
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d1420cbe1b8d7b6a589beedad9e9f9fbed5ef8e9003",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    },
+    {
+     "op_return": "6a5d081601008001012500",
+     "vout": 3,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 500,
+   "mints_after": 5,
+   "weight": 1054,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d1420cbe1b8d7b6a589beedad9e9f9fbed5ef8e9003"
+    },
+    {
+     "vout": 3,
+     "owner": "OP_RETURN",
+     "spk": "6a5d081601008001012500"
+    }
+   ]
+  },
+  {
+   "label": "S09-edict-to-appdata-opreturn",
+   "txid": "54ac1247e2ddd7c49d5df9a04693415ce8eb7997d304bc560b8b0f83276e38d6",
+   "testmempoolaccept": {
+    "txid": "54ac1247e2ddd7c49d5df9a04693415ce8eb7997d304bc560b8b0f83276e38d6",
+    "wtxid": "0ed5867a0a8a8d076c80a1f991a2c5613bcce7c80c2ac9cd1ff21db0a72393cb",
+    "allowed": true,
+    "vsize_adjusted": 236,
+    "vsize": 236,
+    "vsize_bip141": 236,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00012711,
+     "effective-includes": [
+      "0ed5867a0a8a8d076c80a1f991a2c5613bcce7c80c2ac9cd1ff21db0a72393cb"
+     ]
+    }
+   },
+   "sent": "54ac1247e2ddd7c49d5df9a04693415ce8eb7997d304bc560b8b0f83276e38d6",
+   "description": "edict 37 -> vout0 which is an app-data OP_RETURN (note anchor), pointer=1",
+   "expected_by_code_reading": "37 burned, Alice 63",
+   "burned_before": 500,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Runestone": {
+      "edicts": [
+       {
+        "id": "128:1",
+        "amount": 37,
+        "output": 0
+       }
+      ],
+      "etching": null,
+      "mint": null,
+      "pointer": 1
+     }
+    }
+   },
+   "outputs": [
+    {
+     "op_return": "6a2450424954cb30ee6a2b257ced96e7f3f155df0ec81ad52ef71df8df90ddb8a26d04db61f8",
+     "vout": 0,
+     "owner": "OP_RETURN"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d081601008001012500",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 500,
+   "mints_after": 5,
+   "weight": 942,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "OP_RETURN",
+     "spk": "6a2450424954cb30ee6a2b257ced96e7f3f155df0ec81ad52ef71df8df90ddb8a26d04db61f8"
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 63,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d081601008001012500"
+    }
+   ]
+  },
+  {
+   "label": "S10-pointer-to-opreturn",
+   "txid": "fc29a1c0b0dfe8c5de41d62ba55ed5e7b196d6ed0010658d324abd6d2fb41539",
+   "testmempoolaccept": {
+    "txid": "fc29a1c0b0dfe8c5de41d62ba55ed5e7b196d6ed0010658d324abd6d2fb41539",
+    "wtxid": "24ddf37c43fdd0c933a817b6b218c06a2ae45511e9c858382f1fde90bf5fdc34",
+    "allowed": true,
+    "vsize_adjusted": 279,
+    "vsize": 279,
+    "vsize_bip141": 279,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00010752,
+     "effective-includes": [
+      "24ddf37c43fdd0c933a817b6b218c06a2ae45511e9c858382f1fde90bf5fdc34"
+     ]
+    }
+   },
+   "sent": "fc29a1c0b0dfe8c5de41d62ba55ed5e7b196d6ed0010658d324abd6d2fb41539",
+   "description": "edict 37->Bob(vout0); pointer=1 points to app-data OP_RETURN",
+   "expected_by_code_reading": "Bob 37, 63 burned",
+   "burned_before": 500,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Runestone": {
+      "edicts": [
+       {
+        "id": "128:1",
+        "amount": 37,
+        "output": 0
+       }
+      ],
+      "etching": null,
+      "mint": null,
+      "pointer": 1
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 37,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "op_return": "6a2450424954cb30ee6a2b257ced96e7f3f155df0ec81ad52ef71df8df90ddb8a26d04db61f8",
+     "vout": 1,
+     "owner": "OP_RETURN"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 2,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d081601008001012500",
+     "vout": 3,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 600,
+   "mints_after": 5,
+   "weight": 1114,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 37,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "OP_RETURN",
+     "spk": "6a2450424954cb30ee6a2b257ced96e7f3f155df0ec81ad52ef71df8df90ddb8a26d04db61f8"
+    },
+    {
+     "vout": 2,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 3,
+     "owner": "OP_RETURN",
+     "spk": "6a5d081601008001012500"
+    }
+   ]
+  },
+  {
+   "label": "S12-only-opreturn-outputs",
+   "txid": "19a73d8e0a2e887dec0fcca5736da0d06e0b609f0b3cd17ac114abc77e43c88a",
+   "testmempoolaccept": {
+    "txid": "19a73d8e0a2e887dec0fcca5736da0d06e0b609f0b3cd17ac114abc77e43c88a",
+    "wtxid": "36c4971b322dd7ca96325de9ca3c2f7ecb3269b6d3a6d0b40a94448fb61bccb1",
+    "allowed": true,
+    "vsize_adjusted": 205,
+    "vsize": 205,
+    "vsize_bip141": 205,
+    "fees": {
+     "base": 0.0011,
+     "effective-feerate": 0.00536585,
+     "effective-includes": [
+      "36c4971b322dd7ca96325de9ca3c2f7ecb3269b6d3a6d0b40a94448fb61bccb1"
+     ]
+    }
+   },
+   "sent": "19a73d8e0a2e887dec0fcca5736da0d06e0b609f0b3cd17ac114abc77e43c88a",
+   "description": "no runestone; the only outputs are OP_RETURN (data-only tx spending a runic UTXO)",
+   "expected_by_code_reading": "100 burned (no non-OP_RETURN output for default allocation)",
+   "burned_before": 600,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": null
+   },
+   "outputs": [
+    {
+     "op_return": "6a4450424954475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765",
+     "vout": 0,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 600,
+   "mints_after": 5,
+   "weight": 818,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "OP_RETURN",
+     "spk": "6a4450424954475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765"
+    }
+   ]
+  },
+  {
+   "label": "S14a-naive-pool-deposit",
+   "txid": "b7020b394ef776a00a13aa6a0d6e83b131a11f5366145f0defb476da1506cc35",
+   "testmempoolaccept": {
+    "txid": "b7020b394ef776a00a13aa6a0d6e83b131a11f5366145f0defb476da1506cc35",
+    "wtxid": "0f9e3a17c378d343d08aecdf647291281ece4b3b0438838550764e8eb4cae3a9",
+    "allowed": true,
+    "vsize_adjusted": 259,
+    "vsize": 259,
+    "vsize_bip141": 259,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00011583,
+     "effective-includes": [
+      "0f9e3a17c378d343d08aecdf647291281ece4b3b0438838550764e8eb4cae3a9"
+     ]
+    }
+   },
+   "sent": "b7020b394ef776a00a13aa6a0d6e83b131a11f5366145f0defb476da1506cc35",
+   "description": "Alice 'deposits' 100 to a single-key pool K3 plus an OP_RETURN note; no runestone",
+   "expected_by_code_reading": "K3 holds 100 (implicit allocation to first non-OP_RETURN output); ord shows K3 as holder",
+   "burned_before": 600,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": null
+   },
+   "outputs": [
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1pxmdjesg6lk5anfm7y4gteppgj5e5thxwkl6uejhep9m55vr3rj5q3zvpau",
+     "vout": 0,
+     "owner": "K3(pool)"
+    },
+    {
+     "op_return": "6a2450424954cb30ee6a2b257ced96e7f3f155df0ec81ad52ef71df8df90ddb8a26d04db61f8",
+     "vout": 1,
+     "owner": "OP_RETURN"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 2,
+     "owner": "K1(Alice)"
+    }
+   ],
+   "burned_after": 700,
+   "mints_after": 5,
+   "weight": 1034,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K3(pool)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 1,
+     "owner": "OP_RETURN",
+     "spk": "6a2450424954cb30ee6a2b257ced96e7f3f155df0ec81ad52ef71df8df90ddb8a26d04db61f8"
+    },
+    {
+     "vout": 2,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    }
+   ]
+  },
+  {
+   "label": "S14b-pool-key-spends-out-of-protocol",
+   "txid": "46fd9ddffbc84c45560867dba2734996b28ed1555779664ecf48f9d13bbc2ff9",
+   "testmempoolaccept": {
+    "txid": "46fd9ddffbc84c45560867dba2734996b28ed1555779664ecf48f9d13bbc2ff9",
+    "wtxid": "3b349e3a66e09dbd2a38cbdb976ec6a8e015343c76b452ab212ad1f66a5691d7",
+    "allowed": true,
+    "vsize_adjusted": 212,
+    "vsize": 212,
+    "vsize_bip141": 212,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.0001415,
+     "effective-includes": [
+      "3b349e3a66e09dbd2a38cbdb976ec6a8e015343c76b452ab212ad1f66a5691d7"
+     ]
+    }
+   },
+   "sent": "46fd9ddffbc84c45560867dba2734996b28ed1555779664ecf48f9d13bbc2ff9",
+   "description": "K3 alone signs a tx moving the pooled UTXO to K2; no runestone, no proof",
+   "expected_by_code_reading": "Bitcoin and ord accept; K2 holds 100; no note/proof is consulted by anyone",
+   "burned_before": 700,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": null
+   },
+   "outputs": [
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    }
+   ],
+   "burned_after": 700,
+   "mints_after": 5,
+   "weight": 846,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 100,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    }
+   ]
+  },
+  {
+   "label": "S13a-mint-with-odd-appdata",
+   "txid": "1d7271c2e840594734bb1f8ffec76f11cafa7acf6a0f18673d4f75388f94d62c",
+   "testmempoolaccept": {
+    "txid": "1d7271c2e840594734bb1f8ffec76f11cafa7acf6a0f18673d4f75388f94d62c",
+    "wtxid": "d89e2fd28f85002b89fb424bfab0ba1e50054f1b4f1320ab6aa9d300b975da44",
+    "allowed": true,
+    "vsize_adjusted": 191,
+    "vsize": 191,
+    "vsize_bip141": 191,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00015706,
+     "effective-includes": [
+      "d89e2fd28f85002b89fb424bfab0ba1e50054f1b4f1320ab6aa9d300b975da44"
+     ]
+    }
+   },
+   "sent": "1d7271c2e840594734bb1f8ffec76f11cafa7acf6a0f18673d4f75388f94d62c",
+   "description": "mint 128:1 with commitment under odd tag 33",
+   "expected_by_code_reading": "mint ok: vout0 +100, mints +1",
+   "burned_before": 700,
+   "mints_before": 5,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Runestone": {
+      "edicts": [],
+      "etching": null,
+      "mint": "128:1",
+      "pointer": null
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 0,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d19148001140121cbe1b8d7b6a589beedad9e9f9fbed5ef8e9003",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 700,
+   "mints_after": 6,
+   "weight": 764,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": true
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d19148001140121cbe1b8d7b6a589beedad9e9f9fbed5ef8e9003"
+    }
+   ]
+  },
+  {
+   "label": "S13b-mint-in-cenotaph",
+   "txid": "63dff2c9a948006879c6453bc1b0cca342823c105d373b939415114caefd942e",
+   "testmempoolaccept": {
+    "txid": "63dff2c9a948006879c6453bc1b0cca342823c105d373b939415114caefd942e",
+    "wtxid": "e1d26b5ff43c328a3705a78d8adc90f358fd6869ccceb8c239c06fe70ab916fd",
+    "allowed": true,
+    "vsize_adjusted": 191,
+    "vsize": 191,
+    "vsize_bip141": 191,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00015706,
+     "effective-includes": [
+      "e1d26b5ff43c328a3705a78d8adc90f358fd6869ccceb8c239c06fe70ab916fd"
+     ]
+    }
+   },
+   "sent": "63dff2c9a948006879c6453bc1b0cca342823c105d373b939415114caefd942e",
+   "description": "mint 128:1 with even tag 32",
+   "expected_by_code_reading": "cenotaph: mints +1 but the 100 minted are burned",
+   "burned_before": 700,
+   "mints_before": 6,
+   "ord_decode": {
+    "inscriptions": [],
+    "runestone": {
+     "Cenotaph": {
+      "etching": null,
+      "flaw": "unrecognized-even-tag",
+      "mint": "128:1"
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 0,
+     "owner": "K1(Alice)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d19148001140120cbe1b8d7b6a589beedad9e9f9fbed5ef8e9003",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 700,
+   "mints_after": 6,
+   "weight": 764,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d19148001140120cbe1b8d7b6a589beedad9e9f9fbed5ef8e9003"
+    }
+   ]
+  },
+  {
+   "label": "S11a-inscription-plus-runestone",
+   "txid": "9b41d31c7273cfea77305a9ba8e2439807252dc0edc1d2d246e5df4dc86051bc",
+   "testmempoolaccept": {
+    "txid": "9b41d31c7273cfea77305a9ba8e2439807252dc0edc1d2d246e5df4dc86051bc",
+    "wtxid": "e88ae2fe9b3b81b7bc98be5018fc8a256b88153ce025a38a7b980dda273ed9eb",
+    "allowed": true,
+    "vsize_adjusted": 279,
+    "vsize": 279,
+    "vsize_bip141": 279,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00010752,
+     "effective-includes": [
+      "e88ae2fe9b3b81b7bc98be5018fc8a256b88153ce025a38a7b980dda273ed9eb"
+     ]
+    }
+   },
+   "sent": "9b41d31c7273cfea77305a9ba8e2439807252dc0edc1d2d246e5df4dc86051bc",
+   "description": "reveal: input0 envelope (metaprotocol=privatebit-test, 64-byte body), input1 runic; runestone edict 37->Bob, pointer 1",
+   "expected_by_code_reading": "inscription on Bob's vout0 offset 0; Bob 37 runes, Alice 63; burned +0",
+   "burned_before": 800,
+   "mints_before": 7,
+   "ord_decode": {
+    "inscriptions": [
+     {
+      "input": 0,
+      "offset": 0,
+      "payload": {
+       "body": "475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765",
+       "content_encoding": null,
+       "content_type": "application/octet-stream",
+       "delegate": null,
+       "duplicate_field": false,
+       "incomplete_field": false,
+       "metadata": null,
+       "metaprotocol": "privatebit-test",
+       "parents": [],
+       "pointer": null,
+       "properties": null,
+       "property_encoding": null,
+       "rune": null,
+       "unrecognized_even_field": false
+      },
+      "pushnum": false,
+      "stutter": false
+     }
+    ],
+    "runestone": {
+     "Runestone": {
+      "edicts": [
+       {
+        "id": "128:1",
+        "amount": 37,
+        "output": 0
+       }
+      ],
+      "etching": null,
+      "mint": null,
+      "pointer": 1
+     }
+    }
+   },
+   "outputs": [
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    },
+    {
+     "op_return": "6a5d081601008001012500",
+     "vout": 2,
+     "owner": "OP_RETURN"
+    }
+   ],
+   "burned_after": 800,
+   "mints_after": 7,
+   "weight": 1113,
+   "commit_txid": "929dd04ac46713f5ff02fc7dfee22859f318066661aa06990cbab18606b9ed1f",
+   "envelope_script_len": 152,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 37,
+     "inscriptions": [
+      "9b41d31c7273cfea77305a9ba8e2439807252dc0edc1d2d246e5df4dc86051bci0"
+     ],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 63,
+     "inscriptions": [],
+     "spent": false
+    },
+    {
+     "vout": 2,
+     "owner": "OP_RETURN",
+     "spk": "6a5d081601008001012500"
+    }
+   ]
+  },
+  {
+   "label": "S11b-inscription-no-runestone",
+   "txid": "c83c47fafacd2b4dbbac4a788631d7cb952bcbcaca7d13cea38cb389e2a48480",
+   "testmempoolaccept": {
+    "txid": "c83c47fafacd2b4dbbac4a788631d7cb952bcbcaca7d13cea38cb389e2a48480",
+    "wtxid": "4dc39aa00261462d3e4677e24675867fced7d801954a67ad4a25ad7ecf7e6b43",
+    "allowed": true,
+    "vsize_adjusted": 259,
+    "vsize": 259,
+    "vsize_bip141": 259,
+    "fees": {
+     "base": 3e-05,
+     "effective-feerate": 0.00011583,
+     "effective-includes": [
+      "4dc39aa00261462d3e4677e24675867fced7d801954a67ad4a25ad7ecf7e6b43"
+     ]
+    }
+   },
+   "sent": "c83c47fafacd2b4dbbac4a788631d7cb952bcbcaca7d13cea38cb389e2a48480",
+   "description": "same reveal shape without runestone",
+   "expected_by_code_reading": "inscription and all 100 runes land on vout0 (first non-OP_RETURN)",
+   "burned_before": 800,
+   "mints_before": 7,
+   "ord_decode": {
+    "inscriptions": [
+     {
+      "input": 0,
+      "offset": 0,
+      "payload": {
+       "body": "475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765475f3b339c84235116def3baadbaa4d18f74e122fe368d73a948ceb585097765",
+       "content_encoding": null,
+       "content_type": "application/octet-stream",
+       "delegate": null,
+       "duplicate_field": false,
+       "incomplete_field": false,
+       "metadata": null,
+       "metaprotocol": "privatebit-test",
+       "parents": [],
+       "pointer": null,
+       "properties": null,
+       "property_encoding": null,
+       "rune": null,
+       "unrecognized_even_field": false
+      },
+      "pushnum": false,
+      "stutter": false
+     }
+    ],
+    "runestone": null
+   },
+   "outputs": [
+    {
+     "runes": {
+      "PRIVATE\u2022BIT\u2022RUNE": {
+       "amount": 100,
+       "divisibility": 0,
+       "symbol": "P"
+      }
+     },
+     "inscriptions": [
+      "c83c47fafacd2b4dbbac4a788631d7cb952bcbcaca7d13cea38cb389e2a48480i0"
+     ],
+     "address": "bcrt1prcpsnztc4f6mscju975dd48w77n9tq30wmm8985dhcwqdpcwk0eqshgrgw",
+     "vout": 0,
+     "owner": "K2(Bob)"
+    },
+    {
+     "runes": {},
+     "inscriptions": [],
+     "address": "bcrt1p4nasxaw7gjnzmzfnm6dwf0wfdsnmrs7eephjptz44xjg7wth40ds4p7cyh",
+     "vout": 1,
+     "owner": "K1(Alice)"
+    }
+   ],
+   "burned_after": 800,
+   "mints_after": 7,
+   "weight": 1033,
+   "commit_txid": "b15a8c88d680e17c5ac358b910777eb458b8842a2c05078690fd025c4cf07996",
+   "envelope_script_len": 152,
+   "final_outputs": [
+    {
+     "vout": 0,
+     "owner": "K2(Bob)",
+     "runes_units": 100,
+     "inscriptions": [
+      "c83c47fafacd2b4dbbac4a788631d7cb952bcbcaca7d13cea38cb389e2a48480i0"
+     ],
+     "spent": false
+    },
+    {
+     "vout": 1,
+     "owner": "K1(Alice)",
+     "runes_units": 0,
+     "inscriptions": [],
+     "spent": false
+    }
+   ]
+  }
+ ],
+ "final_rune_entry": {
+  "block": 128,
+  "burned": 800,
+  "divisibility": 0,
+  "etching": "1329874a15e62bdeabd2c008580c8a73467e660d03b7f1dafeb50cc150e112cc",
+  "mints": 7,
+  "number": 0,
+  "premine": 1000,
+  "spaced_rune": "PRIVATE\u2022BIT\u2022RUNE",
+  "symbol": "P",
+  "terms": {
+   "amount": 100,
+   "cap": 10,
+   "height": [
+    null,
+    null
+   ],
+   "offset": [
+    null,
+    null
+   ]
+  },
+  "timestamp": 1797425982,
+  "turbo": false
+ },
+ "final_height": 263
+}

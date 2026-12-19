@@ -1,0 +1,463 @@
+
+> shielded-ordinals@1.0.0 test
+> node test/run.mjs
+
+
+=== test/api-keys.mjs
+PASS  a key has the documented shape
+PASS  the keys file holds the hash, never the key
+PASS  without a key the first calls pass
+PASS  without a key the limit refuses the next call with 429 and Retry-After
+PASS  another address has its own allowance
+PASS  a valid key passes and reports what is left
+PASS  Authorization: Bearer works the same
+PASS  a key is not held back by the keyless limit of its address
+PASS  a key has its own limit, from any address
+PASS  a wrong key is refused with 401 (it does not fall back to keyless)
+PASS  a malformed key is refused with 401
+PASS  units are counted for the key (refused ones are not)
+PASS  the answer says what is left today
+PASS  a 20-unit call passes and leaves 5
+PASS  a second 20-unit call in the same minute is refused
+PASS  a 1-unit call still fits
+PASS  a call over the key's whole minute gets 403 with cost and limit, and no retry-after
+PASS  a 403 counts nothing: the whole minute is still there
+PASS  once the minute is used, a call that fits gets the usual 429
+PASS  a call over the key's whole day gets 403 with cost and the daily limit
+PASS  a call of exactly the limit passes
+PASS  without a key, a call over the per-address minute gets 403 with cost and limit
+PASS  without a key, the 403 takes nothing from the address's minute
+PASS  the daily cap refuses with 429 and says when it resets
+PASS  raising the limits lets the key through again
+PASS  limits refuse nonsense
+PASS  defaults are 60 a minute and 5000 a day
+PASS  revoke answers true for a live key
+PASS  a revoked key is refused at once
+PASS  revoking twice answers false
+PASS  the command line prints a new key once
+PASS  the running gate accepts it without a restart
+PASS  list shows the keys, one revoked, and no key text
+PASS  with keys required, a call without one gets 401
+PASS  with keys required, a valid key passes
+PASS  with keys required, an open route still answers keyless (shared limit)
+PASS  with keys required, a keyless call over the limit is 401 on a keyed route and 403 on an open one
+PASS  no trusted proxy: the connecting address counts (a forged header is ignored)
+PASS  one trusted proxy: the address it reports
+PASS  two trusted proxies: the client in front of both
+PASS  more hops than the header has: never past the first entry
+PASS  the limit holds inside the minute
+PASS  and resets in the next minute
+PASS  a fresh store on the same file sees the same keys
+PASS  usage is written next to the keys file
+
+45 passed, 0 failed
+
+=== test/chainview.test.mjs
+PASS  esplora hashesFrom: one GET /blocks/<h+9>, ten linked blocks ending there
+PASS  esplora hashesFrom: near the tip it asks for the tip and returns the ten blocks under it
+PASS  node hashesFrom: getblockhash once, then getblockheader down the chain; the same ten blocks
+PASS  linkedHashes: refuses a broken link, a missing top block and a malformed hash
+PASS  view: an empty index is built in batches of 10 (4 calls for 35 blocks), none one by one
+PASS  view: every height is then answered from memory
+PASS  view: the index file holds [height, hash, prevHash] from the base block, each one linked
+PASS  view: above the tip it answers null; knownHash answers from memory
+PASS  view: an idle round asks one batch (the top block)
+PASS  view: a restart from the index file checks the last 12 blocks in at most 2 calls, then nothing
+PASS  view: new blocks are added in the same batch that checks the top
+PASS  view: after a short reorg the new blocks are in the index
+PASS  view: a restart after it agrees
+PASS  view: after a deep reorg (15 blocks) it walks back in batches to the fork and rebuilds above it
+PASS  view: the older view object sees the same chain on its next round
+PASS  index: an entry whose prevHash is not the hash before it is refused (the index stops there)
+PASS  index: the view rebuilds the rest from the source, linked
+PASS  index: a file that starts above the base block is not used
+PASS  index: an unreadable file is an empty index
+PASS  view: with a stop height the tip is that block, nothing above it is asked or answered
+PASS  view: a lower stop height later keeps the index and answers up to it
+PASS  follower on the view: reaches the tip with the same state as a direct replay
+PASS  follower on the view: an idle round costs one batch (its reorg check reads the last block from memory)
+PASS  follower on the view: a restart loads its checkpoint with at most 2 hash calls and no download
+PASS  follower on the view: after a load, hashAt of a block older than the saved 12 comes from the index
+PASS  follower on the view: with no checkpoint a restart replays every block from the cache, still with at most 2 hash calls
+PASS  verifiedBlock: an honest block passes, with its previous block and on a test network
+PASS  verifiedBlock: a block that does not build on the previous block is refused
+PASS  verifiedBlock: a hash that does not meet its own target (no proof of work) is refused
+PASS  verifiedBlock: on mainnet a target far easier than mainnet's is refused
+PASS  checkBlockHeader: mainnet block 969342 passes; the floor is its target times 1024
+PASS  follower: a block that does not build on the block it applied before is refused (nothing published)
+
+32 passed, 0 failed
+
+=== test/checkpoint.test.mjs
+PASS  chain: every kind of event happened (accepted and refused)
+PASS  engine: saved at the start block and loaded, it is the same engine; replayed on to the tip it equals a straight replay (every field, the v1 digest, the /state bytes)
+PASS  engine: saved at start + 2 and loaded, it is the same engine; replayed on to the tip it equals a straight replay (every field, the v1 digest, the /state bytes)
+PASS  engine: saved at start + 5 and loaded, it is the same engine; replayed on to the tip it equals a straight replay (every field, the v1 digest, the /state bytes)
+PASS  engine: saved at start + 9 and loaded, it is the same engine; replayed on to the tip it equals a straight replay (every field, the v1 digest, the /state bytes)
+PASS  engine: saved at start + 19 and loaded, it is the same engine; replayed on to the tip it equals a straight replay (every field, the v1 digest, the /state bytes)
+PASS  engine: a checkpoint holds every block's root and leaf count (not only the last 101) and the whole log
+PASS  engine: the header carries the v1 digest (as /status), the block hash and the 12 recent hashes
+PASS  engine: listings keep every field (heights, scripts, lock, sold/closed/claim txids)
+PASS  engine: a FIELDS Map (nfCounts) and notes with extra fields come back exactly
+PASS  engine: a checkpoint with a field this engine does not have is refused
+PASS  engine: an engine field that checkpoints do not know stops the checkpoint being written
+PASS  engine: past 101 blocks every root is saved and comes back (/state serves 101)
+PASS  engine: a root far outside the anchor window that does not match the notes is refused
+PASS  encode/decode: BigInt, undefined, Buffer, bytes, Map, Set and a look-alike tag round-trip
+PASS  encode: a class instance it cannot rebuild is refused
+PASS  stamp: an LF and a CRLF checkout of src/v1 give the same stamp
+PASS  stamp: the real checkout equals its LF copy when the same packages are installed
+PASS  stamp: it changes when a src/v1 file changes, when a file is added, and when a dependency version changes
+PASS  stamp: it changes with the verification key, REGISTRY_START and NAMES_START
+PASS  follower: with checkpointEvery 1 it writes one at each tip, named <height>-<hash>.json.gz, by cid
+PASS  follower: a restart loads the newest checkpoint and replays only the blocks after it
+PASS  follower: ... and is the engine a straight replay reaches (every field), with the hook state too
+PASS  follower: hashAt covers the loaded recent hashes and the new blocks; checkpointInfo is the newest taken
+PASS  follower: only the newest checkpointKeep files are kept
+PASS  follower: at the tip it writes only when the height is a multiple of checkpointEvery
+PASS  follower: a hook with state but no snapshot()/restore() turns checkpoints off (none written)
+PASS  follower: checkpoints are off unless asked for (cosigner, relayer)
+PASS  refused: a file cut short -> the older checkpoint
+PASS  refused: a byte flipped, not resealed -> the older checkpoint
+PASS  refused: a nullifier dropped, resealed -> the older checkpoint
+PASS  refused: a note commitment changed, resealed -> the older checkpoint
+PASS  refused: a root changed, resealed -> the older checkpoint
+PASS  refused: an older root changed, resealed -> the older checkpoint
+PASS  refused: a leaf count changed, resealed -> the older checkpoint
+PASS  refused: a lock index entry pointed elsewhere, resealed -> the older checkpoint
+PASS  refused: another engine stamp -> the older checkpoint
+PASS  refused: another rules hash -> the older checkpoint
+PASS  refused: another verification key hash -> the older checkpoint
+PASS  refused: another network -> the older checkpoint
+PASS  refused: another start block -> the older checkpoint
+PASS  refused: another collection -> the older checkpoint
+PASS  refused: a hook that refuses its saved state -> the older checkpoint
+PASS  refused: a hook with no saved state -> the older checkpoint
+PASS  refused: every checkpoint damaged -> full replay
+PASS  refused: a follower with other rules text (both refused) -> full replay
+PASS  refused: a checkpoint whose block is no longer in the best chain -> the older checkpoint
+PASS  follower: a checkpoint above the tip is not used; the newest one under it is
+PASS  files: a temp file of another process is removed when listing
+PASS  files: persist with keep 0 still keeps the file just written
+PASS  files: no directory, no checkpoint (null)
+PASS  reorg: rolls back to the newest checkpoint at or below the fork, still in the best chain
+PASS  reorg: while the new state is built the old one is served (same object, same block)
+PASS  reorg: then it swaps: the new state equals a fresh replay of the new chain, hooks included
+PASS  reorg: a rebuild that fails leaves the old state served, the hooks as they were, and fresh() refusing
+PASS  reorg: the next round finishes the rollback
+PASS  reorg: a failed rebuild, then the old chain back: fresh() gives the served state again
+PASS  reorg: without checkpoints it replays from the start block next to the old state, then swaps
+PASS  stop: a sync told to stop ends after the block in hand; nothing is published before the tip
+PASS  stop: checkpoint() then saves that whole block: equal to a straight replay at that height
+PASS  stop: a stopped follower starts no new round
+PASS  server: SIGTERM mid-replay exits 0 and saves the last whole block before the tip
+PASS  server: ... and that checkpoint equals a straight replay at its height
+PASS  server: the next start loads it and finishes the replay
+PASS  server: /status carries the newest checkpoint { height }
+PASS  server: during the rollback every /status is 200 with the old block, then the new state
+PASS  server: it rolled back to the checkpoint under the fork
+PASS  discovery: the collection that minted writes its own checkpoints by cid; the one that never minted has none
+PASS  discovery: /collections lists the parent that never minted with followed: false and lastHeight null, and it costs no replay
+PASS  discovery: a restart loads each collection's checkpoint and asks the chain source for at most 2 batches of hashes and no block
+PASS  discovery: FOLLOW_MINTED_ONLY=0 follows the parent that never minted too, with the same state for the others
+
+71 passed, 0 failed
+
+=== test/dispatch.test.mjs
+PASS  synth: mint, transfer, list, buy, cancel and claim are all accepted
+PASS  synth: notes, nullifiers and listing states follow
+PASS  synth: the same calls give the same txids and block hashes
+PASS  follower: the hooks are on the returned object
+PASS  follower: reset once, then beforeBlock (hash, cached txs, source) and afterBlock (applied) for every block
+PASS  synth: reduced(h) is exactly what the follower caches
+PASS  synth: a direct engine replay and the follower reach the same state
+PASS  follower: a reorg starts a new engine: reset, then every block again from the start
+PASS  follower: after the reorg it stands on the new blocks, with the same state (same txs)
+PASS  follower: a hook that throws aborts the round before the block is applied
+PASS  follower: the next round applies it
+PASS  follower: without hooks it works as before (hooks = [])
+PASS  registry: hashAt(h) is the hash of every block it applied, null otherwise
+PASS  registry: each collection keeps its rules text exactly as inscribed
+PASS  registry: ranges from the first valid mints; list() has no text
+PASS  registry: the name is found
+PASS  loadRulesInfo: rules, the inscribed text and the reveal txid; no height from a source without one
+PASS  loadRulesInfo: esplora gives the height from /tx/<txid>
+PASS  loadRules: the same rules, and no extra request for the height
+PASS  loadRulesInfo: a rules file gives its text and no height
+PASS  loadRulesInfo: a node gives the height from getblockheader(rulesBlock), none without it
+PASS  server: /status is the primary at the tip, with the collection count
+PASS  server: /status ETag is "<height>-<last 8 hex of the block hash>-<sha256(key)[0:12]>"
+PASS  server: /c/<cid>, /c/<cid>/ and /c/<cid>/status are one answer with one ETag
+PASS  server: /c/<primary>/status equals /status (body and ETag)
+PASS  server: /c/<cid>/registry equals /registry (body and ETag)
+PASS  server: ETags follow the formula for every route (version = height + block hash; key = prefix + route + ?since)
+PASS  server: names ETags are "<height>-<block hash tail 8>-<sha256(key)[0:12]>"
+PASS  server: /collection without RULES_FILE shows the rules exactly as inscribed
+PASS  server: /collections ETag is "<registry height>.<8 hex of every collection height and block>-<registry block hash8>-<12 hex>"
+PASS  server: /collections lists the primary, the second and the skipped one
+PASS  server: a skipped collection gives 409
+PASS  server: a skipped collection still serves the global answers
+PASS  server: an unknown cid gives 404
+PASS  server: 'Accept-Encoding: gzip' on an answer over 1 KB returns gzip (1f8b)
+PASS  server: an answer of 1 KB or less is sent plain
+PASS  server: If-None-Match with the ETag gives 304 and no body
+PASS  server: /health, OPTIONS, a POST and an unknown route
+PASS  server: a name nobody holds gives 404
+PASS  --compare: AGREE with the running indexer (exit 0)
+PASS  --compare: an address that is not an indexer status exits 2
+PASS  --once: exits 0 at the tip, prints the status and every collection
+PASS  STOP_HEIGHT: --once stops at that block, exits 0, and never asks for a later block
+PASS  STOP_HEIGHT: a value that is not a block height is refused
+PASS  modules: a keyed module route without a key gives 401
+PASS  modules: parse() refusing (400) answers before the gate, with no key and no charge
+PASS  modules: a collection route answers for the primary with ctx (height, hash, registry, names, hooks)
+PASS  modules: the default version is the height and block hash; ETag "<height>-<hash8>-<sha256(key)[0:12]>"; headers() are added
+PASS  modules: the gate charges parse()'s cost
+PASS  modules: a 304 costs 1 and keeps the extra headers
+PASS  modules: under /c/<cid>/ a collection route answers for that collection (key /c/<cid>/...)
+PASS  modules: /c/<primary>/... is the unprefixed answer
+PASS  modules: a skipped collection gives 409, an unknown cid 404
+PASS  modules: answers over 1 KB are gzipped
+PASS  modules: no match, or a POST, gives 404
+PASS  modules: an open global route needs no key; version() sets the ETag; ctx.hash is the registry's
+PASS  modules: a global route is the same answer under any prefix, a skipped one too
+PASS  modules: keep 'own' keeps the `limit` most recently used answers
+PASS  modules: the built-in routes are unchanged
+PASS  modules: parse() without a key or a whole number of units (1 or more) gives 500 and charges nothing
+PASS  modules: a whole-number price is charged as it is
+PASS  modules: limit below 1, limit without keep 'own', or open that is not a boolean: refused at startup
+
+62 passed, 0 failed
+
+=== test/lint.test.mjs
+47 files checked, 0 control bytes found
+
+=== test/names.test.mjs
+PASS  names: the running digest is the documented chain (unchanged)
+PASS  names: digests[i] is the digest before list[i]
+PASS  names: page() walked from 0 recomputes to the digest (3 pages of 7)
+PASS  names: the page at the end is empty, with the digest itself and no next
+PASS  names: page() refuses a place outside the list
+PASS  names: an index restored without digests[] rebuilds them on the first page()
+PASS  names routes: the version is the height plus the last 8 hex of its block hash
+PASS  /names/info answers 200 with no key, the same body as before ({ ...state, index })
+PASS  /names/info is the same answer under a /c/<cid>/ prefix (a global route)
+PASS  /names without a key gives 401 (only /names/info is open)
+PASS  /names: walking from after=0 and recomputing sha256(prev|height|id|name|to) from genesis ends on the /names/info digest
+PASS  /names: pages of 500, each { start, height, count, digest, after, digestBefore, names, next } at 1 unit
+PASS  /names: the first names in chain order (reserved and taken labels never listed)
+PASS  /names?after=<count>: an empty page with the digest itself and no next
+PASS  /names: after=007 and after=7 are one answer (one key, one ETag)
+PASS  /names: a bad after (not a whole number, or past the last name) gives 400 and costs nothing
+PASS  /names: a.naka, x--y.naka and obi.btc give 400 'not a valid name'
+PASS  /names: admin.naka gives 400 'that name is reserved'
+PASS  /names: a malformed %-escape gives 400 (was a 500 after the charge)
+PASS  /names: every one of these is answered before the gate and costs nothing
+PASS  /names: a valid name nobody holds gives 404 'nobody has that name' and costs 1 unit
+PASS  /names: obi.shield, whose label obi.naka holds, is nobody's (404)
+PASS  /names/<name> carries both address and to: { name, address, to, id, height }
+PASS  /names: OBI.naka and obi.naka (and an escaped, padded spelling) share one cache entry: one key, one ETag
+PASS  /names: the ETag of obi.naka gives a 304 on OBI.naka, for 1 unit
+PASS  /names: a found name costs 1 unit
+PASS  /names/of: the records of an address, earliest first (shape unchanged)
+PASS  /names/of: an uppercase address gives the lowercase results (one key, one ETag)
+PASS  /names/of: an address with no names gives { names: [] }
+PASS  /names/of: a malformed address gives 400 and costs nothing
+PASS  /collection.rules deep-equals the parent inscription's JSON (same keys, same order)
+PASS  /collection.rules carries artistPayoutScript, platformPayoutScript and relayerPayoutScript again
+PASS  /c/<cid>/collection: a discovered collection's rules are its registry text, deep-equal, with no inscribeFee it never inscribed
+PASS  /collection: the other fields are unchanged; only the rules came back whole
+PASS  RULES_FILE: /collection.rules is the file's JSON (its key order)
+
+35 passed, 0 failed
+
+=== test/pieces.test.mjs
+PASS  reader: on the 10 real Nakas txs, the same inscriptions as the release reader (ids, content type, body hash, parents)
+PASS  reader: a reveal's inputs, output values and per-envelope fields (pointer, parent, shielded, metadata)
+PASS  tolerant reader: 3 children, the middle with unreadable tag-5 CBOR: 3 envelopes, the middle flagged, the others whole
+PASS  tolerant reader: the release reader loses all three (why the index has its own)
+PASS  reader: a 36-byte parent tag with a zero 4-byte index names <txid>i0
+PASS  parent field: 32 bytes is i0, 33 bytes names i1..i255, a trailing zero byte is refused (as ord)
+PASS  parent field: the fixed 4-byte index may end in zero bytes (ord InscriptionId::from_value): 00000000 is i0, 07000000 is i7
+PASS  script reader: an empty push in any encoding is OP_0; an unknown opcode is an opcode; a push past the end refuses the script
+PASS  Nakas pin: piece #0 child, its content hash, a 12-hash path that verifies against artRoot a6146695...128d
+PASS  Nakas: piece 1 -> 13fdb17b...i0, piece 2 -> 08957465...i0, piece 3 -> fb2b13f0...i0 (from shielded.piece)
+PASS  Nakas: piece 0 -> 647652c7...i0 via "pinned" (no shielded block; its path proves it)
+PASS  Nakas: the 9 reveals give pieces 0..9, none ignored, the parent at the last reveal's output 0, art not checkable yet
+PASS  Nakas: only the parent's reveal and the txs that spend the parent are read
+PASS  Nakas: the running digest is sha256(prev|height|child|piece|content sha256) in chain order
+PASS  Nakas: without the pin, piece 0 is left unassigned with a reason (never by name or elimination)
+PASS  follower: synced to the tip with the piece index as a hook
+PASS  children: each piece goes to the first valid child, in block, tx and inscription order
+PASS  children: the running digest over them
+PASS  the parent moving twice in one block is followed (reveal A, then reveal B spending A:0)
+PASS  a fake child (names the parent, does not spend it) is never assigned, and its tx is never fetched
+PASS  an inscription in a parent-spending tx that names another parent is not a child (not even ignored)
+PASS  duplicates: a second child for a piece, in the same block or a later one, is ignored with the piece
+PASS  invalid shielded blocks: out of range, not an integer, another parent, none, not an object; each unassigned with its reason
+PASS  sat flow: the parent at input 1 uses the spent-coin values; at input 0 (any offset) it does not
+PASS  sat flow: input 1 after a 1000-sat coin lands on output 1; offset 200 of input 0 lands on output 1 at offset 100
+PASS  sat flow: the parent's sat sent to the fees makes it "lost"; that tx's own child counts, a later one is never read
+PASS  reads: the parent's reveal and each parent-spending tx once
+PASS  cache: one file per read tx (hashes and metadata, no bodies), spent-coin values kept with it
+PASS  consensus guard: with and without the piece index, the state digest is byte-identical
+PASS  reorg: the follower rebuilds; same pieces and digest on the new blocks, and no tx is fetched again (cache by txid)
+PASS  snapshot/restore: the same index (info, pages, pieces)
+PASS  snapshot/restore: a saved state of another parent is refused
+PASS  checkpoint: a restart loads the piece index with the engine (same pieces, ignored, parent and digest) and reads no tx
+PASS  fetch failure: the round stops before block h (engine and index stay at h-1, nothing assigned)
+PASS  fetch failure: the next round ends on the same piece digest
+PASS  a source that cannot give spent-coin values stops where they are needed (never guesses)
+PASS  art: every leaf present (piece 0 by its pin) -> verified true
+PASS  art: one body tampered -> verified false
+PASS  art: a leaf missing -> verified null
+PASS  pins: a pin whose path does not verify against artRoot is refused; the child stays unassigned
+PASS  pins: a pin whose path holds but whose hash is not the child's content is refused
+PASS  page: rows [assetId, mint height, child tx (page dictionary), inscription index, inscribed height, [trait, value...]]; unchilded pieces have nulls
+PASS  page: the "Shielded #" trait and the shielded block are left out; the name follows "<base> #{global}"
+PASS  page: with another global start the names no longer follow the rule and are sent; no global start -> no rule
+PASS  page: the version is a hash of the answer: the same from block to block while its pieces do not change
+PASS  page: final once every piece of the page is minted and inscribed 6 blocks deep (then its version changes once)
+PASS  final: never without the registry's numbers (the answer would change when they arrive): a page without globalStart, a piece without global
+PASS  page: a page with a lost-parent gap is never final; the last page is shorter
+PASS  piece: mint, child (id, height, tx, content type, size, sha256, delegate, via), metadata as inscribed, tier
+PASS  info: parent, parentAt, supply, minted, withChild, pages, perPage, art, ignored, digest, height
+PASS  info: the ignored list is capped; the total is still given
+PASS  prepare-art: every metadata.json entry carries shielded.piece = its assetId
+PASS  server /pieces/info: counts, parentAt, art, ignored, and the same digest as an index run in this process
+PASS  server /c/<cid>/pieces/info: a fully inscribed collection verifies its artRoot
+PASS  server /pieces?page=0: rows 0..4, the name rule from the registry's range, the odd name sent
+PASS  server /pieces/<id>: mint, child, metadata, global number and tier
+PASS  server /c/<cid>/pieces/<id>: the second collection's global numbers continue after the first
+PASS  server: a bad page or piece number gets 404 before the gate (no charge) and nothing is built
+PASS  server: the pieces routes need a key when keys are required (1 unit each)
+PASS  server /listings: inscriptionId from the piece index; null for a piece with no child yet
+PASS  server /collection: the pieces summary
+PASS  ETag: page 0 is unchanged from block S+5 to the tip (another page changed): same ETag, same bytes
+PASS  ETag: If-None-Match with the earlier ETag gets 304 at the tip (1 unit)
+PASS  final: not final at S+5 (4 blocks deep), final at the tip: immutable, private
+PASS  final: the 304 carries the immutable header too
+PASS  cache: 3,333 /pieces/<id> answers do not evict /state (built once, before and after)
+PASS  consensus guard (server): PIECES=0 gives the byte-identical /status digest, for every collection
+PASS  PIECES=0: the pieces routes answer 404, /listings inscriptionId is null, /collection has no pieces
+
+68 passed, 0 failed
+
+=== test/rules-v2.test.mjs
+PASS  v2 parses; the royalty is max(royaltyMin, price × bps / 1e4)
+PASS  v2 rejects a rate above 10%, a missing or below-dust min, a min with a 0 rate, and v3
+PASS  v2 with a 0 rate pays no royalty
+PASS  v1 ignores royalty keys: no royalty, the sale fee as before
+PASS  v1 and v2 rules parse to the same object apart from v and the royalty keys
+PASS  v2: a buy paying price, platform fee and royalty is accepted
+PASS  v2: the accepted buy carried a 2,000-sat royalty output to the artist
+PASS  v2: a buy without the royalty is rejected and the spent lock closes the listing
+PASS  v2: artist == seller, price and royalty to the same script are summed and accepted
+PASS  v2: the royalty floor applies (50,000 × 1% = 500 → 1,000)
+PASS  v1: the buy has no artist output and is accepted
+PASS  registry: a v2 parent is found, a v3 one is not
+
+12 passed, 0 failed
+
+=== test/serve.test.mjs
+PASS  pickEncoding: the table (br, then gzip, then identity; q=0 refuses; * covers br and gzip; any case)
+PASS  notModified: exact, W/, a list, * (and spaces) match
+PASS  notModified: nothing, another tag or an unquoted one does not
+PASS  price: /state is 20; since=0 is the full price
+PASS  price: since=1 at 7,037 notes costs 19 (was 5)
+PASS  price: a poll (since = the note count, or a few below) costs 5
+PASS  price: 1 more per 500 notes returned, at most 20
+PASS  price: every other route is 1
+PASS  price: without a note count (or a bad one) a since costs the full 20; past the end 5; never negative or NaN
+PASS  price: every since and note count gives a whole number from 5 to 20
+PASS  parseSince: absent is 0, digits are the number, clamped to the note count
+PASS  parseSince: anything else (abc, -1, 1e3, 1.5, empty, spaces, +, hex, other digits) is null
+PASS  cache: one build per version; the version is "<height>-<last 8 hex of the hash>"
+PASS  cache: the same height with another block hash rebuilds, with another ETag
+PASS  cache: the ETag is strong, "<version>-<12 hex of sha256(key)>"
+PASS  cache: the answer is kept as the JSON bytes (a Buffer)
+PASS  cache: non-ASCII bodies are counted in bytes
+PASS  test data: one answer under 256 KB, one over
+PASS  encodings: gzip is level 9
+PASS  encodings: br is quality 11 up to 256 KB and quality 4 above (with the size hint)
+PASS  encodings: both round-trip to exactly the JSON bytes
+PASS  encodings: a failed job is not kept; the next request compresses again
+PASS  10 parallel br requests for one answer run exactly one compression job
+PASS  a later br request reuses the job
+PASS  identity, gzip and br each send content-length = the bytes sent
+PASS  identity is the JSON; gunzip and brotliDecompress give exactly the JSON bytes
+PASS  an answer of exactly 1,024 B stays identity; 1,025 B is compressed
+PASS  If-None-Match exact, W/, a list and * each give 304 with no body
+PASS  server: the state at the tip has 1,100 notes and is over 256 KB (brotli quality 4)
+PASS  server: identity sends content-length and no content-encoding
+PASS  server: 'gzip' gets gzip (1f8b), content-length, vary, no-cache, the ETag
+PASS  server: 'gzip, deflate, br' gets br, quality 4 for an answer over 256 KB
+PASS  server: br is quality 11 for an answer of 256 KB or less
+PASS  server: 'gzip;q=0' identity, 'br;q=0, gzip' gzip, '*' br, 'identity' identity
+PASS  server: /status (under 1 KB) is plain, with content-length
+PASS  server: an error answer has content-length too
+PASS  server: the ETag is "<height>-<last 8 hex of the block hash>-<12 hex of the key>"
+PASS  server: If-None-Match exact, W/, a list and * each give 304 at 1 unit (x-cost 1)
+PASS  server: an ETag that does not match gets the answer at its price (x-cost 20)
+PASS  server: since=abc, -1, 1e3, 1.5 or empty gives 400, before the gate, and charges nothing
+PASS  server: since=1 at 1100 notes costs 7 (x-cost = the charge) and returns 1099 notes
+PASS  server: since above the note count is the note count: one cache key and ETag, a poll's price
+PASS  server: since=0 is the full state (key /state, 20 units)
+PASS  gate: a call over the key's whole minute gives 403 with cost and limit, x-cost 0, and charges nothing
+PASS  gate: a call over the key's whole day gives 403 with cost and limit
+PASS  gate: the same key still gets what fits (a 5-unit poll)
+PASS  gate: without a key, a call over the per-address minute gives 403 with cost and limit
+PASS  gate: keyless calls that fit still pass, with x-cost
+PASS  gate: a wrong key is still 401 (x-cost 0)
+PASS  gate: x-cost is on every gated answer and equals the charge (1 for /registry)
+PASS  headers: OPTIONS has allow-headers, allow-methods GET and max-age 7200
+PASS  headers: a GET 200 has allow-origin and exposes x-cost, but no allow-headers, allow-methods or max-age
+PASS  headers: errors carry allow-origin too
+PASS  reorg: before, every answer is versioned by the tip block
+      (waiting for the indexer's next sync round, up to 20 s)
+PASS  reorg: same height, new block hash: /status is rebuilt (new blockHash) with another ETag
+PASS  reorg: the old /state ETag no longer gives a 304: the answer is sent again (rebuilt) with the new ETag
+PASS  reorg: /registry, /collections, the names and /collection change ETag too (no stale 304)
+      (SERVE_PAYLOADS not set: the size checks on captured answers are skipped)
+
+57 passed, 0 failed
+
+=== test/tree.test.mjs
+PASS  depth 20, seed 20251010: 30 batches of 0-300 to 5043 leaves, root() equals tree-v0 after every batch
+PASS    layers() equals tree-v0 after every batch
+PASS    path(pos) equals tree-v0 at 50 positions per batch (1500 paths)
+PASS    append() returns the same positions
+      (9.0 s, most of it the tree-v0 rebuilds)
+PASS  depth 10, seed 7: 7 batches to a full tree of 1024 leaves, roots, layers and paths equal tree-v0
+PASS  depth 6, seed 99: 26 batches of 0-5 to a full tree, roots, layers and paths equal tree-v0
+      (0.6 s)
+PASS  treeAt-style leaves assignment of 0 leaves on a fresh tree: root, layers and paths equal tree-v0
+PASS  treeAt-style leaves assignment of 1 leaves on a fresh tree: root, layers and paths equal tree-v0
+PASS  treeAt-style leaves assignment of 2 leaves on a fresh tree: root, layers and paths equal tree-v0
+PASS  treeAt-style leaves assignment of 3 leaves on a fresh tree: root, layers and paths equal tree-v0
+PASS  treeAt-style leaves assignment of 1000 leaves on a fresh tree: root, layers and paths equal tree-v0
+PASS  treeAt-style leaves assignment of 1001 leaves on a fresh tree: root, layers and paths equal tree-v0
+PASS  assigning leaves to a tree with layers rebuilds from the new leaves
+PASS    and later appends stay incremental and equal tree-v0
+PASS    assigning as many leaves as it had, but other ones, also rebuilds
+PASS  leaves pushed without append() are still hashed (full rebuild)
+PASS  a clone owns its arrays (no leaves or layer array is shared with the original)
+PASS  a clone does not change when the original gets new appends
+PASS    and the original has the new leaves
+PASS  the original does not change when the clone gets new appends
+PASS    and the clone equals tree-v0 on its own leaves
+PASS  a clone taken between an append and the next root() has the right root
+PASS  a clone of a tree whose layers were never built is independent
+PASS  an empty tree's root is zeros[20] and equals tree-v0
+PASS  an empty tree's layers and path(0) equal tree-v0
+PASS  the first append after an empty root() equals tree-v0
+PASS  an empty depth-3 tree's root is zeros[3]
+PASS  a depth-3 tree takes 8 leaves, then append() throws 'note tree full'
+PASS    and the full tree is unchanged by the refused append
+      (full build of 7,034 leaves 803 ms; append 1 + root(): 2.1, 2.0, 2.0, 2.9, 2.0, 2.0, 2.2, 2.0, 2.1 ms)
+PASS  at 7,034 leaves, appending 1 leaf and calling root() takes under 20 ms
+
+30 passed, 0 failed
+
+all 10 test files passed
+npm test exit 0

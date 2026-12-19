@@ -1,0 +1,21 @@
+S00-split                              runestone                      w=3780  | v0:K1(Alice)=0 v1:K1(Alice)=0 v2:K1(Alice)=0 v3:K1(Alice)=0 v4:K1(Alice)=0 v5:K1(Alice)=0 v6:K1(Alice)=0 v7:K1(Alice)=0 v8:K1(Alice)=0 v9:K1(Alice)=0 v10:K1(Alice)=0 v11:K1(Alice)=0 v12:K1(Alice)=0 v13:K1(Alice)=0 v14:K1(Alice)=0 v15:K1(Alice)=0 v16:OP_RETURN=-
+S01a-baseline-pointer                  runestone                      w=926   | v0:K2(Bob)=37 v1:K1(Alice)=63 v2:OP_RETURN=-
+S01b-baseline-no-pointer               runestone                      w=918   | v0:K2(Bob)=100 v1:K1(Alice)=0 v2:OP_RETURN=-
+S02-second-opreturn-appdata            runestone                      w=1242  | v0:OP_RETURN=- v1:K2(Bob)=37 v2:K1(Alice)=63 v3:OP_RETURN=-
+S03-unknown-odd-tag                    runestone                      w=1086  | v0:K2(Bob)=37 v1:K1(Alice)=63 v2:OP_RETURN=-
+S04-unknown-even-tag                   cenotaph:unrecognized-even-tag w=1086  | v0:K2(Bob)=0 v1:K1(Alice)=0 v2:OP_RETURN=-
+S05-trailing-ints-after-edicts         cenotaph:trailing-integers     w=1078  | v0:K2(Bob)=0 v1:K1(Alice)=0 v2:OP_RETURN=-
+S06-raw-bytes-appended                 cenotaph:edict-output          w=1186  | v0:K2(Bob)=0 v1:K1(Alice)=0 v2:OP_RETURN=-
+S07-opcode-in-runestone                cenotaph:opcode                w=930   | v0:K2(Bob)=0 v1:K1(Alice)=0 v2:OP_RETURN=-
+S08a-two-runestones-valid-first        runestone                      w=1054  | v0:K2(Bob)=37 v1:K1(Alice)=63 v2:OP_RETURN=- v3:OP_RETURN=-
+S08b-two-runestones-invalid-first      cenotaph:unrecognized-even-tag w=1054  | v0:K2(Bob)=0 v1:K1(Alice)=0 v2:OP_RETURN=- v3:OP_RETURN=-
+S09-edict-to-appdata-opreturn          runestone                      w=942   | v0:OP_RETURN=- v1:K1(Alice)=63 v2:OP_RETURN=-
+S10-pointer-to-opreturn                runestone                      w=1114  | v0:K2(Bob)=37 v1:OP_RETURN=- v2:K1(Alice)=0 v3:OP_RETURN=-
+S12-only-opreturn-outputs              none                           w=818   | v0:OP_RETURN=-
+S14a-naive-pool-deposit                none                           w=1034  | v0:K3(pool)=0 v1:OP_RETURN=- v2:K1(Alice)=0
+S14b-pool-key-spends-out-of-protocol   none                           w=846   | v0:K2(Bob)=100 v1:K1(Alice)=0
+S13a-mint-with-odd-appdata             runestone                      w=764   | v0:K1(Alice)=0 v1:K1(Alice)=0 v2:OP_RETURN=-
+S13b-mint-in-cenotaph                  cenotaph:unrecognized-even-tag w=764   | v0:K1(Alice)=0 v1:K1(Alice)=0 v2:OP_RETURN=-
+S11a-inscription-plus-runestone        runestone                      w=1113  | v0:K2(Bob)=37+INS v1:K1(Alice)=63 v2:OP_RETURN=-
+S11b-inscription-no-runestone          none                           w=1033  | v0:K2(Bob)=100+INS v1:K1(Alice)=0
+{"block": 128, "burned": 800, "divisibility": 0, "etching": "1329874a15e62bdeabd2c008580c8a73467e660d03b7f1dafeb50cc150e112cc", "mints": 7, "number": 0, "premine": 1000, "spaced_rune": "PRIVATE\u2022BIT\u2022RUNE", "symbol": "P", "terms": {"amount": 100, "cap": 10, "height": [null, null], "offset": [null, null]}, "timestamp": 1797425982, "turbo": false}

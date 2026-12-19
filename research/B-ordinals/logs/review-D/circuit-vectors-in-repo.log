@@ -1,0 +1,3 @@
+test vectors::primitive_vectors_match_files ... ok
+test vectors::groth16_vectors_verify ... ok
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 17 filtered out; finished in 0.39s

@@ -1,0 +1,13 @@
+mode: separate-outputs
+etching:
+  rune: PRIVATE•BIT•RUNE
+  divisibility: 0
+  premine: 1000
+  supply: 2000
+  symbol: P
+  terms:
+    amount: 100
+    cap: 10
+  turbo: false
+inscriptions:
+- file: etch.txt

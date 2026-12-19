@@ -1,0 +1,29 @@
+{"label": "S00-split", "txid": "88def08d1a31fa33aa54f7d0266706d8058d632f684e27bf83034888e310f350", "burned_before": 0, "burned_after": 0}
+{"label": "S01a-baseline-pointer", "txid": "030ade1348b8865bf3e86dd7d33ccad9f39e640c661f05f395457e8aed0f6af1", "burned_before": 0, "burned_after": 0}
+{"label": "S01b-baseline-no-pointer", "txid": "e54d4ec088143817e88d88e62c7a20f6f75c874010177ce3f7d970cd7fc3ba07", "burned_before": 0, "burned_after": 0}
+{"label": "S02-second-opreturn-appdata", "txid": "5b929a32b6218c406031e5cbd572ba9ecc613397c67fd156f96a129901266cd0", "burned_before": 0, "burned_after": 0}
+{"label": "S03-unknown-odd-tag", "txid": "0d788fb16127288a207da87fbba222d56e691c81d12cb92d6d09f966d113bfa5", "burned_before": 0, "burned_after": 0}
+{"label": "S04-unknown-even-tag", "txid": "3d3549191245a2033a38f06461bf7a5ae8300cb282bbbab03088d62d9ee01e13", "burned_before": 0, "burned_after": 0}
+{"label": "S05-trailing-ints-after-edicts", "txid": "b9be25480e485439c12caaece83c0a6356cc24289e9e6f330cad88cc2a703cb7", "burned_before": 0, "burned_after": 200}
+{"label": "S06-raw-bytes-appended", "txid": "63c1c96dbef72b497eb7d4b3aae25faecc12ee07ae4af4598615a54884eed9f8", "burned_before": 200, "burned_after": 200}
+{"label": "S07-opcode-in-runestone", "txid": "0571d413f0f466c1d6c877cbbe2eb6e0cfb1463cb17849791273ce1319f3f06a", "burned_before": 200, "burned_after": 400}
+{"label": "S08a-two-runestones-valid-first", "txid": "b1ab7e03b800082629999020bc06c5213d605695750791bbbf1b9a606530aa08", "burned_before": 400, "burned_after": 400}
+{"label": "S08b-two-runestones-invalid-first", "txid": "804735e839b6626aacde7aaf613d2ee10f0410b6b5f911203150780574775eb8", "burned_before": 400, "burned_after": 500}
+{"label": "S09-edict-to-appdata-opreturn", "txid": "54ac1247e2ddd7c49d5df9a04693415ce8eb7997d304bc560b8b0f83276e38d6", "burned_before": 500, "burned_after": 500}
+{"label": "S10-pointer-to-opreturn", "txid": "fc29a1c0b0dfe8c5de41d62ba55ed5e7b196d6ed0010658d324abd6d2fb41539", "burned_before": 500, "burned_after": 600}
+{"label": "S12-only-opreturn-outputs", "txid": "19a73d8e0a2e887dec0fcca5736da0d06e0b609f0b3cd17ac114abc77e43c88a", "burned_before": 600, "burned_after": 600}
+{"label": "S14a-naive-pool-deposit", "txid": "b7020b394ef776a00a13aa6a0d6e83b131a11f5366145f0defb476da1506cc35", "burned_before": 600, "burned_after": 700}
+{"label": "S14b-pool-key-spends-out-of-protocol", "txid": "46fd9ddffbc84c45560867dba2734996b28ed1555779664ecf48f9d13bbc2ff9", "burned_before": 700, "burned_after": 700}
+{"label": "S13a-mint-with-odd-appdata", "txid": "1d7271c2e840594734bb1f8ffec76f11cafa7acf6a0f18673d4f75388f94d62c", "burned_before": 700, "burned_after": 700}
+{"label": "S13b-mint-in-cenotaph", "txid": "63dff2c9a948006879c6453bc1b0cca342823c105d373b939415114caefd942e", "burned_before": 700, "burned_after": 700}
+{"label": "S11a-inscription-plus-runestone", "txid": "9b41d31c7273cfea77305a9ba8e2439807252dc0edc1d2d246e5df4dc86051bc", "burned_before": 800, "burned_after": 800}
+Traceback (most recent call last):
+  File "research/B-ordinals/scripts/runes_experiments.py", line 384, in <module>
+    run()
+  File "research/B-ordinals/scripts/runes_experiments.py", line 375, in run
+    inscribe_scenario("S11b-inscription-no-runestone",
+  File "research/B-ordinals/scripts/runes_experiments.py", line 343, in inscribe_scenario
+    r = take()
+  File "research/B-ordinals/scripts/runes_experiments.py", line 199, in take
+    r = state["rune_utxos"].pop(0)
+IndexError: pop from empty list

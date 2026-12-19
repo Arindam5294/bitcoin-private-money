@@ -1,0 +1,28 @@
+# chain=regtest start_height=289 core=/Satoshi:32.1.0/
+# utc=2026-12-16T13:35:24Z
+
+## E1 OP_CAT (0x7e) tapleaf
+[E1] testmempoolaccept allowed=False reason=mempool-script-verify-flag-failed (OP_SUCCESSx reserved for soft-fork upgrades)
+[E1] generateblock (consensus only) hash=7767dab89a292cacc02bda9ab5fc3384e3882228cb3a208efb0d4f2f71e4db75 txs_in_block=2 spend_included=True
+[E1] => a witness with NO signature and NO data spends an output whose only leaf is OP_CAT: consensus treats it as anyone-can-spend; only policy (non-mandatory flag) blocks relay.
+
+## E2 HTLC tr(NUMS,{and_v(v:pk(B),sha256(H)), and_v(v:pk(A),older(10))})
+[E2] htlc address=bcrt1p509ug9c3vuxxzdrl87sjvtzapjw7sn5m2ft0m0ku3c5w8p7nn47slw4vec
+[E2 claim(preimage,Bob)] txid=cd81ea80c92bb411b409e5285160e388d9970099b00049c66e74a0853dbc5937 vsize=143 weight=569 witness_items=4 witness_item_sizes=[32, 64, 73, 65]
+[E2] preimage visible in witness: True (sha256 = 6dd9123f606ad54f2287f134daafaec4ade6de95c26bb4fbfc0241935ca272d2)
+[E2 refund-too-early(Alice,seq=10,0 blocks)] testmempoolaccept REJECT: non-BIP68-final
+[E2 refund(Alice,CSV10)] txid=ca4859755c48b20dbe45dc7e8b492bff524217a8eaa8d0bf9aa58e23b28e77b9 vsize=125 weight=499 witness_items=3 witness_item_sizes=[64, 36, 65]
+
+## E2b key-path P2TR spend (cooperative / adaptor-signature case looks like this)
+[E2b keypath(Alice)] txid=dd7bfb6953a8f78681dad651324f854baafa7da5dc31fd3b2e9bc4b4a09ee2ff vsize=110 weight=437 witness_items=2 witness_item_sizes=[71, 33]
+
+## E3 tr(NUMS,{multi_a(11,F0..F14), and_v(v:multi_a(2,E0,E1,E2),older(4032))})
+[E3 federation 11-of-15 peg-out input] txid=d119ebd8303c5457015c492543b26e87d16bf14ebfeebfa106c5751bcf090a77 vsize=408 weight=1631 witness_items=17 witness_item_sizes=[64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 64, 0, 0, 0, 0, 512, 65]
+[E3 emergency 2-of-3 too early] testmempoolaccept REJECT: non-BIP68-final
+[E3 emergency 2-of-3 after 4032 blocks] txid=86d2b3df55b15229db4faf4c564f90e736e47f7493e8577e3d192b868b8ec0bf vsize=160 weight=637 witness_items=5 witness_item_sizes=[0, 64, 64, 108, 65]
+
+## E4 Arkade-shaped VTXO tr(NUMS,{and_v(v:pk(Owner),older(144)), and_v(v:pk(Owner),pk(Server))})
+[E4 owner-alone exit leaf before CSV] testmempoolaccept REJECT: non-BIP68-final
+[E4 owner-alone exit leaf after CSV144] txid=c322052afe729c0a4faead89b29d60767ce3f4314a470e42ab799c3ff1bc1cd3 vsize=126 weight=501 witness_items=3 witness_item_sizes=[64, 38, 65]
+
+# end_height=4599

@@ -1,0 +1,24 @@
+test tests::input_bits_field_helpers ... ok
+test tests::gadget_matches_native_poseidon ... ok
+test tests::review_b::r1a_asset_swap_in_witness_is_unsatisfiable ... ok
+test tests::review_b::r1b_output_asset_different_from_input_is_unsatisfiable ... ok
+test tests::review_b::r4_asset_pub_free_when_no_public_value ... ok
+test tests::same_note_twice_is_unsatisfiable_c13 ... ok
+test tests::vk_encoding_and_id ... ok
+test tests::mutation_without_output_range_check_is_detected ... ok
+test tests::pk_roundtrip ... ok
+test tests::wrap_to_r_minus_100_is_rejected ... ok
+test vectors::groth16_vectors_verify ... FAILED
+test vectors::primitive_vectors_match_files ... FAILED
+test tests::review_b::r5_public_value_range ... ok
+test tests::snarkjs_exports_are_well_formed ... ok
+test tests::malformed_proof_points_are_rejected ... ok
+test tests::wrong_relation_or_key_is_rejected ... ok
+test tests::review_b::r3_proof_malleability ... ok
+test tests::scenario_proves_and_verifies ... ok
+test tests::zero_value_record_is_unsatisfiable_c14 ... ok
+test tests::each_tampered_public_input_is_rejected ... ok
+test tests::review_b::r2_flipped_path_bits ... ok
+thread 'vectors::groth16_vectors_verify' (23305035) panicked at crates/pbit-circuit/src/vectors.rs:183:92:
+thread 'vectors::primitive_vectors_match_files' (23305036) panicked at crates/pbit-circuit/src/vectors.rs:31:69:
+test result: FAILED. 19 passed; 2 failed; 0 ignored; 0 measured; 0 filtered out; finished in 9.03s

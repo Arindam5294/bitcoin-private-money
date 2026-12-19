@@ -1,0 +1,17 @@
+{"label": "S00-split", "txid": "602f14f37e501991571851bfdb81131d4c33e3aa424f868cf4ef866a5b6b6c38", "burned_before": 0, "burned_after": null}
+Traceback (most recent call last):
+  File "research/B-ordinals/scripts/runes_experiments.py", line 383, in <module>
+    run()
+  File "research/B-ordinals/scripts/runes_experiments.py", line 227, in run
+    scenario("S01a-baseline-pointer",
+  File "research/B-ordinals/scripts/runes_experiments.py", line 210, in scenario
+    in_val = sum(btx.get_txout(t, v)[0] for (t, v) in ins)
+  File "research/B-ordinals/scripts/runes_experiments.py", line 210, in <genexpr>
+    in_val = sum(btx.get_txout(t, v)[0] for (t, v) in ins)
+  File "research/B-ordinals/scripts/btx.py", line 272, in get_txout
+    raw = bcli("getrawtransaction", txid_hex, 1)
+  File "research/B-ordinals/scripts/btx.py", line 39, in bcli
+    raise RuntimeError(f"bitcoin-cli {args[0]} failed: {out.stderr.strip()}")
+RuntimeError: bitcoin-cli getrawtransaction failed: error code: -5
+error message:
+No such mempool or blockchain transaction. Use gettransaction for wallet transactions.

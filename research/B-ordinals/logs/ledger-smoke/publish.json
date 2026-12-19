@@ -1,0 +1,20 @@
+{
+ "E1": {
+  "txid": "feeb8dac7d8f8dc32d0196ab0c11500a021990e33ef55c955dc352a771416c66",
+  "vsize": 300,
+  "fee_sat": 3000,
+  "feerate": 10.0,
+  "height": 4601
+ },
+ "E2_testmempoolaccept": {
+  "allowed": true,
+  "reject-reason": null
+ },
+ "E2": {
+  "txid": "58354fefdd2d69b987cf324c128082748fb9c1e392216845c326e853061bf2dd",
+  "vsize": 300,
+  "fee_sat": 100,
+  "feerate": 0.333,
+  "height": 4603
+ }
+}

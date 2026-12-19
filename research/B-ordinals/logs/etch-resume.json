@@ -1,0 +1,25 @@
+{
+  "etchings": [
+    {
+      "commit": "56df9b1de9a3a67bb2eb0aff934408a002d3f4a4dc9086bfb6a8f0affe3a4723",
+      "commit_psbt": null,
+      "inscriptions": [
+        {
+          "destination": "bcrt1pc092mstsza3tz8422kxx2g05lhvpayxdvmap6pykzt2z20r5ngvshe9g8d",
+          "id": "1329874a15e62bdeabd2c008580c8a73467e660d03b7f1dafeb50cc150e112cci0",
+          "location": "1329874a15e62bdeabd2c008580c8a73467e660d03b7f1dafeb50cc150e112cc:0:0"
+        }
+      ],
+      "parents": [],
+      "reveal": "1329874a15e62bdeabd2c008580c8a73467e660d03b7f1dafeb50cc150e112cc",
+      "reveal_broadcast": true,
+      "reveal_psbt": null,
+      "rune": {
+        "destination": "bcrt1p7dlk7m6t0456xy6lkjn4alrxdfvakyfq37870xe50qyekhwn0ucsc4q074",
+        "location": "1329874a15e62bdeabd2c008580c8a73467e660d03b7f1dafeb50cc150e112cc:1",
+        "rune": "PRIVATE•BIT•RUNE"
+      },
+      "total_fees": 776
+    }
+  ]
+}

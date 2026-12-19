@@ -1,0 +1,38 @@
+{
+  "rune": "PRIVATE•BIT•RUNE",
+  "pile": {
+    "amount": 100,
+    "divisibility": 0,
+    "symbol": "P"
+  },
+  "mint": "30a69122568852551c350b95ddc161225c00e14deba6665b2d78b30e6b10ce9b"
+}
+{
+  "rune": "PRIVATE•BIT•RUNE",
+  "pile": {
+    "amount": 100,
+    "divisibility": 0,
+    "symbol": "P"
+  },
+  "mint": "38949553d145ef7f759c665c64169dbba28faa2669f04b8220d1f6e7c2648b41"
+}
+error: `ord server` 1 blocks behind `bitcoind`, consider using `--no-sync` to ignore this error
+{
+  "rune": "PRIVATE•BIT•RUNE",
+  "pile": {
+    "amount": 100,
+    "divisibility": 0,
+    "symbol": "P"
+  },
+  "mint": "91d5623f655c10edcc5e0b11a937a46cf30d94d38961ccf28f9199f720a969ae"
+}
+{
+  "rune": "PRIVATE•BIT•RUNE",
+  "pile": {
+    "amount": 100,
+    "divisibility": 0,
+    "symbol": "P"
+  },
+  "mint": "762faf30180568a8356693e019ca7301faaf1ca4f7de9eb9fce9da98efdd3ff0"
+}
+error: `ord server` 1 blocks behind `bitcoind`, consider using `--no-sync` to ignore this error

@@ -1,0 +1,8 @@
+Listening on http://0.0.0.0:18522
+error serving request: JSON-RPC error: transport error: unexpected HTTP code: 401
+Shutting down gracefully. Press <CTRL-C> again to shutdown immediately.
+error: failed to open index: Database already open. Cannot acquire lock.
+Listening on http://127.0.0.1:18522
+Shutting down gracefully. Press <CTRL-C> again to shutdown immediately.
+Listening on http://127.0.0.1:18522
+Shutting down gracefully. Press <CTRL-C> again to shutdown immediately.
