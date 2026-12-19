@@ -1,11 +1,15 @@
 # Post X — Day 4 (2026-12-19)
 
 Post lungo unico, in inglese, tono informale (serve X Premium). Sotto c'è la variante da 280 caratteri.
-Prima di pubblicarlo il repository deve essere pubblico e contenere il codice: al posto di `[link]` va l'indirizzo del repo.
+Il link funziona solo quando il repository è pubblico.
 
 ## Post (unico, lungo)
 
-Day 4 of my experiment: private money that lives entirely on Bitcoin.
+Ordinals / Bitcoin ecosystem, I want your attention for a minute.
+
+This experiment is way more fun than you'd think. Ordinals people, read till the end.
+
+Day 4: private money that lives entirely on Bitcoin.
 
 Short version: it works. On a local test network, for now.
 
@@ -27,19 +31,19 @@ What's not solved:
 
 - no audit. Stuff will break
 
-It's all going on GitHub: code, spec, and the reports of the 7 AI agents doing the work (transport, Ordinals, wallet, crypto, Halo2, custody, attacker). They review and try to break each other's work. The mistakes are in there too.
+It's all on GitHub: code, spec, and the reports of the 7 AI agents doing the work (transport, Ordinals, wallet, crypto, Halo2, custody, attacker). They review and try to break each other's work. The mistakes are in there too.
 
 Side idea I want to try, still on regtest: an experimental Ordinals collection. Art inscribed in the open, provenance anyone can check, but who owns what stays private. A trade between two people settles in one Bitcoin tx, with both sides hidden. Shielded Ordinals and Tacit already cover parts of this, so first I'm checking what's actually new.
 
 It's an experiment. It could fail. Way too early for conclusions. Nothing to buy, no token, not financial advice.
 
-[link]
+https://github.com/RAF-BTC/bitcoin-private-money
 
 ## Variante breve (≤ 280 caratteri)
 
 Day 4: private transfers that live entirely on Bitcoin work, on regtest. 664-byte records in Taproot, Groth16 on BLS12-381, wallet restorable from seed by reading only the chain. No audit, dev setup, no token. Still an experiment.
 
-[link]
+https://github.com/RAF-BTC/bitcoin-private-money
 
 ## Fonti di ogni affermazione
 
@@ -63,4 +67,5 @@ Day 4: private transfers that live entirely on Bitcoin work, on regtest. 664-byt
 - "anonymous", "untraceable": usare "private".
 - "roadmap", "coming soon", "launch", "mint", date, prezzi, ticker, whitelist.
 - Qualunque frase che suoni come invito a comprare o a investire.
+- "Maybe mint" o simili in apertura: contraddice "Nothing to buy" e si legge come annuncio di una vendita.
 - Nomi di progetti terzi in tono critico.
