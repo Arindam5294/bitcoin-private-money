@@ -1,0 +1,23 @@
+[package]
+name = "pbit-wallet"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+pbit-core = { workspace = true }
+pbit-circuit = { workspace = true }
+pbit-btc = { workspace = true }
+pbit-ledger = { workspace = true }
+bitcoin = { workspace = true }
+bip39 = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+hex = { workspace = true }
+rand = { workspace = true }
+anyhow = { workspace = true }
+clap = { workspace = true }
+[[bin]]
+name = "pbit"
+path = "src/main.rs"
