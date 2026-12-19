@@ -1,0 +1,16 @@
+ark-groth16 0.6.0 2026-04-26
+ark-bls12-381 0.6.0 2026-04-26
+ark-crypto-primitives 0.6.1 2026-12-09
+ark-r1cs-std 0.6.0 2026-04-26
+ark-relations 0.6.0 2026-04-26
+ark-ff 0.6.0 2026-04-26
+ark-ec 0.6.0 2026-04-26
+ark-serialize 0.6.0 2026-04-26
+ark-std 0.6.0 2026-04-26
+ark-snark 0.6.0 2026-04-26
+orchard 0.17.0 2026-12-14
+halo2_proofs 0.4.2 2026-11-26
+halo2_gadgets 0.6.0 2026-09-29
+pasta_curves 0.6.4 2026-11-25
+zip32 0.3.0 2026-09-29
+incrementalmerkletree 0.9.2 2026-12-08

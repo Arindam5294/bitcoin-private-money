@@ -1,0 +1,10 @@
+record;strategia;vB_per_record;record_per_blocco;ms_per_record;s_per_blocco;s_per_BTC_a_1satvB;cede_sotto_satvB;FC_DOS_1_a_1satvB;ore_ripristino_anno_spam_pieno_1core;quota_spam_che_rompe_24h;BTC_anno_spam_pieno_a_1satvB
+F/A 592 B;S1 verifica individuale, spam impacchettato;149.9;6669;1.489;9.9;993;0.99;supera;145;17%;525.5
+F/A 592 B;S1 verifica individuale, 1 record per tx;258.0;3875;1.489;5.8;577;0.58;supera;84;28%;525.5
+F/A 592 B;S2 batch + tutto-o-niente per tx, spam impacchettato;149.9;6669;0.426;2.8;284;0.28;supera;42;58%;525.5
+F/A 592 B;S3 campione di 1 record + tutto-o-niente, spam impacchettato;149.9;6669;0.020;0.1;13;0.01;supera;2;100%;525.5
+D 541 B;S1 verifica individuale, spam impacchettato;137.2;7288;1.489;10.9;1086;1.09;fallisce;158;15%;525.5
+D 541 B;S1 verifica individuale, 1 record per tx;246.0;4065;1.489;6.1;605;0.61;supera;88;27%;525.6
+D 541 B;S2 batch + tutto-o-niente per tx, spam impacchettato;137.2;7288;0.426;3.1;311;0.31;supera;45;53%;525.5
+D 541 B;S3 campione di 1 record + tutto-o-niente, spam impacchettato;137.2;7288;0.019;0.1;14;0.01;supera;2;100%;525.5
+

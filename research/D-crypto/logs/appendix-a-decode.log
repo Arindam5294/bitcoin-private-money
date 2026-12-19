@@ -1,0 +1,12 @@
+== proof tx0 (192 B) ==
+A bytes a16ff9d7…ab475d21 {"first_byte": "0xa1", "flags": {"compressed": 1, "infinity": 0, "y_largest": 1}, "x": "0x16ff9d797d4df108595f60f216a7b9120854ef8342a833c38734973ac0292560c0f18f776173686517c0533ab475d21"}
+B bytes 8b78707b…a56f985c {"first_byte": "0x8b", "flags": {"compressed": 1, "infinity": 0, "y_largest": 0}, "x_c1": "0xb78707b8cc60846582e648f57c15f8e94f67078d41231b56fe0157f18853e524d5c2da4cec64b8abfe50969b00f9943", "x_c0": "0x8ddff9ee40f2a6d9396b09bdada1b5574ef6735f0d3901b2d3abc6bb0f7e2fbdecae4d25b1344003abefa12a56f985c"}
+C bytes a1851fd1…ca56c840 {"first_byte": "0xa1", "flags": {"compressed": 1, "infinity": 0, "y_largest": 1}, "x": "0x1851fd13f5e8f71625a4d92d345e3d00997856aeb904e7340e9aee0111e7fb0c91ae39b9450ab5f8a1b7e03ca56c840"}
+A check 1 B check 0 C check 1
+== public inputs tx0 (Fr, 32 B LE) ==
+x[6] v_pub_in le = 6400000000000000000000000000000000000000000000000000000000000000 = 100
+== VK ==
+vk length 872
+IC length prefix (u64 LE) bytes 0b00000000000000 = 11
+VK fully decoded: alpha(48) + 3 x G2(96) + u64 LE(8) + 11 x G1(48) = 872
+vk_id = SHA256(vk bytes) = 315ce2eda87a989bedf3fa23ae22cd63666c07db1a61df5ea82bb15f5a48208b (json: 315ce2eda87a989bedf3fa23ae22cd63666c07db1a61df5ea82bb15f5a48208b)

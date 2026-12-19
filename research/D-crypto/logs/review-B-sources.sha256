@@ -1,0 +1,7 @@
+122622993eed652d168603927eb57dad530a8b6d4f0e48c39b09595165e4a601  crates/pbit-ledger/src/chain.rs
+7aa8e6c10ab7b45fb24801f718d60a2f82b8c5f046906291478184431f05832d  crates/pbit-ledger/src/lib.rs
+4f7b5f3ff01e27aee106703b6a2cc6f2354da46f4f5f3958090c827d63feaf58  crates/pbit-ledger/src/main.rs
+6ee74b58529ccf810d5ca276fd3efbbe4d804bafd27c51831b57c1d0118de0c6  crates/pbit-ledger/src/tests.rs
+61717f976a7451f645448712ff15582763010ab46838d4a81b2e45e494f60a3c  crates/pbit-ledger/src/verify.rs
+91f1828b1cfe657a3d9f0208dcafbc9dea745db33406b8c9ea5e45d2ea248584  crates/pbit-core/src/record.rs
+24ab5ff2d21a113bd7fa809d67a2179d3633a22cb864020902cd9f9b1e6ff767  crates/pbit-core/src/manifest.rs

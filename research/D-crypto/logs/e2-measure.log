@@ -1,0 +1,46 @@
+== RAYON_NUM_THREADS=10
+{
+  "num_constraints": 33823,
+  "num_public_inputs": 18,
+  "pk_bytes_compressed": 11283360,
+  "prove_ms_median": 8229.964167,
+  "record_bytes_e2": 588,
+  "record_bytes_v01": 664,
+  "relation": "R_transfer v0.2-E2 (v0.1 + C1' + E2..E5), research crate",
+  "scan_one_record_non_recipient_us": 1296.4160000000002,
+  "scan_one_record_recipient_us": 1674.0,
+  "setup_insecure_ms": 3987.988167,
+  "threads": "10",
+  "vB_marginal_e2": 148.72,
+  "vB_marginal_v01": 167.72,
+  "vB_self_publish_e2": 435.0,
+  "vB_self_publish_v01": 454.0,
+  "verify_ms_median": 41.010875,
+  "vk_bytes_compressed": 1256
+}
+       54.16 real        38.23 user         3.95 sys
+           172490752  maximum resident set size
+           168952408  peak memory footprint
+== RAYON_NUM_THREADS=1
+{
+  "num_constraints": 33823,
+  "num_public_inputs": 18,
+  "pk_bytes_compressed": 11283360,
+  "prove_ms_median": 16727.759209,
+  "record_bytes_e2": 588,
+  "record_bytes_v01": 664,
+  "relation": "R_transfer v0.2-E2 (v0.1 + C1' + E2..E5), research crate",
+  "scan_one_record_non_recipient_us": 754.958,
+  "scan_one_record_recipient_us": 959.125,
+  "setup_insecure_ms": 23133.421625,
+  "threads": "1",
+  "vB_marginal_e2": 148.72,
+  "vB_marginal_v01": 167.72,
+  "vB_self_publish_e2": 435.0,
+  "vB_self_publish_v01": 454.0,
+  "verify_ms_median": 6.521084,
+  "vk_bytes_compressed": 1256
+}
+      117.66 real        31.90 user         1.96 sys
+           214417408  maximum resident set size
+           224707136  peak memory footprint

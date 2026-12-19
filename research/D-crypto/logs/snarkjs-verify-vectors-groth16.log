@@ -1,0 +1,8 @@
+tx0:
+[32;22m[INFO]  [39;1msnarkJS[0m: OK!
+tx1:
+[32;22m[INFO]  [39;1msnarkJS[0m: OK!
+tx2:
+[32;22m[INFO]  [39;1msnarkJS[0m: OK!
+tx1 tampered cm_0:
+[31;22m[ERROR] [39;1msnarkJS[0m: Invalid proof

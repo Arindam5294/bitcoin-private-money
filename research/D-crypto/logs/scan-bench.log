@@ -1,0 +1,2 @@
+{"samples": 20000, "secp256k1_ecdh_us": 16.81, "jubjub_varbase_mul_us": 51.60, "sha256_kdf_us": 0.243, "chacha20poly1305_decrypt_89B_us": 0.328, "sink": 100}
+{"samples": 20000, "secp256k1_ecdh_us": 16.14, "jubjub_varbase_mul_us": 61.71, "sha256_kdf_us": 0.223, "chacha20poly1305_decrypt_89B_us": 0.320, "sink": 96}

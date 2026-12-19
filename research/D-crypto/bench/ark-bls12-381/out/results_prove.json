@@ -1,0 +1,18 @@
+{
+  "pk_load_ms": 10.828042,
+  "poseidon_param_gen_ms": 4.750166999999999,
+  "proof_bytes_compressed": 192,
+  "proof_bytes_uncompressed": 384,
+  "prove_ms_all": [
+    928.9925420000001,
+    951.437125,
+    1090.623125
+  ],
+  "prove_ms_median": 951.437125,
+  "rayon_threads": 1,
+  "scenario_final_values": {
+    "alice_change": 63,
+    "bob_change": 25,
+    "carla": 12
+  }
+}

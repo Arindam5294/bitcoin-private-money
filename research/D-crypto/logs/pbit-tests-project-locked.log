@@ -1,0 +1,64 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.06s
+     Running unittests src/lib.rs (target/debug/build/pbit-circuit/7e5cb82d3f154f49/out/pbit_circuit-7e5cb82d3f154f49)
+
+running 15 tests
+test tests::input_bits_field_helpers ... ok
+test tests::gadget_matches_native_poseidon ... ok
+test tests::wrap_to_r_minus_100_is_rejected ... ok
+test tests::same_note_twice_is_unsatisfiable_c13 ... ok
+test vectors::groth16_vectors_verify ... ok
+test vectors::primitive_vectors_match_files ... ok
+test tests::vk_encoding_and_id ... ok
+test tests::zero_value_record_is_unsatisfiable_c14 ... ok
+test tests::pk_roundtrip ... ok
+test tests::mutation_without_output_range_check_is_detected ... ok
+test tests::each_tampered_public_input_is_rejected has been running for over 60 seconds
+test tests::malformed_proof_points_are_rejected has been running for over 60 seconds
+test tests::scenario_proves_and_verifies has been running for over 60 seconds
+test tests::snarkjs_exports_are_well_formed has been running for over 60 seconds
+test tests::wrong_relation_or_key_is_rejected has been running for over 60 seconds
+test tests::snarkjs_exports_are_well_formed ... ok
+test tests::malformed_proof_points_are_rejected ... ok
+test tests::wrong_relation_or_key_is_rejected ... ok
+test tests::scenario_proves_and_verifies ... ok
+test tests::each_tampered_public_input_is_rejected ... ok
+
+test result: ok. 15 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 80.40s
+
+     Running unittests src/lib.rs (target/debug/build/pbit-core/ce8dc95d9b9fc64a/out/pbit_core-ce8dc95d9b9fc64a)
+
+running 30 tests
+test encryption::tests::invalid_epk_is_rejected ... ok
+test address::tests::roundtrip_and_length ... ok
+test address::tests::malformed_addresses_are_rejected ... ok
+test encryption::tests::layout_matches_spec ... ok
+test encryption::tests::sender_shared_secret_equals_recipient_shared_secret ... ok
+test encryption::tests::roundtrip_each_recipient_opens_only_its_outputs ... ok
+test address::tests::non_zero_padding_is_rejected ... ok
+test encryption::tests::any_altered_byte_is_rejected ... ok
+test address::tests::canonical_vectors ... ok
+test field::tests::canonical_roundtrip_and_rejection ... ok
+test encryption::tests::unknown_version_and_non_canonical_asset_are_rejected ... ok
+test field::tests::sha256_253_bits ... ok
+test manifest::tests::canonical_matches_spec_shape ... ok
+test note::tests::secp_reduction ... ok
+test poseidon::tests::wrong_arity_panics - should panic ... ok
+test encryption::tests::canonical_vectors ... ok
+test record::tests::message_m_layout ... ok
+test record::tests::mint_sighash_excludes_signature_and_memo ... ok
+test record::tests::payload_framing ... ok
+test record::tests::rejects ... ok
+test record::tests::sizes_match_spec ... ok
+test record::tests::roundtrip_all_kinds ... ok
+test record::tests::canonical_vectors ... ok
+test poseidon::tests::arity_and_domain_separation ... ok
+test poseidon::tests::manual_permutation_matches_sponge ... ok
+test poseidon::tests::params_json_modulus ... ok
+test note::tests::keys_deterministic_and_distinct ... ok
+test note::tests::note_nullifier_binds_key_and_note ... ok
+test merkle::tests::wrong_path_fails ... ok
+test merkle::tests::append_root_path_truncate ... ok
+
+test result: ok. 30 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.16s
+
+PATH=$HOME/.cargo/bin:$PATH cargo test -p pbit-core -p pbit-circuit --lib  2>  474.07s user 23.44s system 609% cpu 1:21.68 total

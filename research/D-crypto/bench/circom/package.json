@@ -1,0 +1,1 @@
+{"name":"d-crypto-bench-circom","private":true,"version":"0.0.0","dependencies":{"@noble/ciphers":"^2.5.0","@noble/curves":"^2.5.0","@noble/hashes":"^2.5.0","circom2":"^0.2.23","circomlib":"^2.0.5","circomlibjs":"^0.1.7","snarkjs":"^0.8.0"}}

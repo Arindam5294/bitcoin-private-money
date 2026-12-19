@@ -1,0 +1,4 @@
+op,iterations_per_run,runs,us_per_op_median,us_per_op_min,us_per_op_max
+x25519_ecdh_incl_parse,3000,5,18.55,18.09,20.24
+secp256k1_ecdh_openssl,3000,5,304.17,293.04,317.72
+sha256_kdf_plus_chacha20poly1305_reject_100B,20000,5,4.19,3.80,4.46

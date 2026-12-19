@@ -1,0 +1,9 @@
+  "num_constraints": 35081,
+  "pk_bytes_compressed": 11584800,
+  "prove_ms_median": 3803.4037500000004,
+  "record_bytes_e2": 588,
+  "scan_one_record_non_recipient_us": 480.334,
+  "scan_one_record_recipient_us": 609.9169999999999,
+  "vB_self_publish_e2": 435.0,
+  "verify_ms_median": 3.2577499999999997,
+  "vk_bytes_compressed": 1256

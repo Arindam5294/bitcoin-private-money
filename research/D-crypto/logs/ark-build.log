@@ -1,0 +1,108 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling autocfg v1.5.2
+   Compiling version_check v0.9.5
+   Compiling libc v0.2.191
+   Compiling cfg-if v1.0.5
+   Compiling crossbeam-utils v0.8.23
+   Compiling zerocopy v0.8.66
+   Compiling typenum v1.20.1
+   Compiling crossbeam-epoch v0.9.21
+   Compiling crossbeam-deque v0.8.8
+   Compiling generic-array v0.14.7
+   Compiling num-traits v0.2.19
+   Compiling rayon-core v1.13.0
+   Compiling block-buffer v0.10.4
+   Compiling crypto-common v0.1.7
+   Compiling subtle v2.6.1
+   Compiling either v1.19.0
+   Compiling digest v0.10.7
+   Compiling once_cell v1.21.4
+   Compiling ahash v0.8.17
+   Compiling allocator-api2 v0.2.22
+   Compiling hashbrown v0.17.2
+   Compiling getrandom v0.2.17
+   Compiling tracing-core v0.1.37
+   Compiling rand_core v0.6.4
+   Compiling log v0.4.35
+   Compiling lazy_static v1.5.1
+   Compiling thread_local v1.1.10
+   Compiling sharded-slab v0.1.7
+   Compiling num-integer v0.1.47
+   Compiling tracing-log v0.2.0
+   Compiling num-bigint v0.4.8
+   Compiling nu-ansi-term v0.50.3
+   Compiling smallvec v1.16.6
+   Compiling pin-project-lite v0.2.19
+   Compiling equivalent v1.0.3
+   Compiling indexmap v2.15.0
+   Compiling tracing-subscriber v0.3.24
+   Compiling cpufeatures v0.2.17
+   Compiling itertools v0.14.0
+   Compiling syn v2.0.119
+   Compiling syn v3.0.10
+   Compiling syn v1.0.109
+   Compiling foldhash v0.1.5
+   Compiling keccak v0.1.6
+   Compiling rayon v1.12.0
+   Compiling zmij v1.0.23
+   Compiling serde_core v1.0.230
+   Compiling byteorder v1.5.1
+   Compiling sha2 v0.10.9
+   Compiling ppv-lite86 v0.2.21
+   Compiling rand_chacha v0.3.1
+   Compiling rand v0.8.8
+   Compiling blake2 v0.10.6
+   Compiling serde_json v1.0.157
+   Compiling ark-std v0.6.0
+   Compiling itoa v1.0.19
+   Compiling memchr v2.8.4
+   Compiling zeroize_derive v1.5.0
+   Compiling ark-serialize-derive v0.6.0
+   Compiling ark-ff-macros v0.6.0
+   Compiling ark-ff-asm v0.6.0
+   Compiling enum-ordinalize-derive v4.4.2
+   Compiling tracing-attributes v0.1.32
+   Compiling derivative v2.2.0
+   Compiling ark-serialize v0.6.0
+   Compiling zeroize v1.9.2
+   Compiling ark-crypto-primitives-macros v0.5.0
+   Compiling enum-ordinalize v4.4.2
+   Compiling tracing v0.1.45
+   Compiling merlin v3.0.0
+   Compiling educe v0.6.0
+   Compiling ark-ff v0.6.0
+   Compiling ark-poly v0.6.0
+   Compiling ark-ec v0.6.0
+   Compiling ark-relations v0.6.0
+   Compiling ark-snark v0.6.0
+   Compiling ark-r1cs-std v0.6.0
+   Compiling ark-bls12-381 v0.6.0
+   Compiling ark-crypto-primitives v0.6.1
+   Compiling ark-groth16 v0.6.0
+   Compiling d-ark-bench v0.0.0 (research/D-crypto/bench/ark-bls12-381)
+warning: unused dependency `ark-bls12-381`
+ --> Cargo.toml:8:1
+  |
+8 | ark-bls12-381 = { version = "=0.6.0", features = ["curve"] }
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `ark-bls12-381`
+warning: unused dependency `ark-groth16`
+ --> Cargo.toml:9:1
+  |
+9 | ark-groth16 = { version = "=0.6.0", features = ["parallel", "std"] }
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+help: consider removing the dependency on `ark-groth16`
+warning: unused dependency `serde_json`
+  --> Cargo.toml:19:1
+   |
+19 | serde_json = "1"
+   | ^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `serde_json`
+warning: `d-ark-bench` (manifest) generated 3 warnings
+    Finished `release` profile [optimized] target(s) in 20.11s

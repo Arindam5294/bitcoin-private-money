@@ -1,0 +1,42 @@
+== poseidon2
+non-linear constraints: 243
+linear constraints: 274
+public inputs: 0
+private inputs: 2
+public outputs: 1
+wires: 520
+== poseidon3
+non-linear constraints: 264
+linear constraints: 341
+public inputs: 0
+private inputs: 3
+public outputs: 1
+wires: 609
+== poseidon4
+non-linear constraints: 300
+linear constraints: 436
+public inputs: 0
+private inputs: 4
+public outputs: 1
+wires: 741
+== poseidon6
+non-linear constraints: 357
+linear constraints: 610
+public inputs: 0
+private inputs: 6
+public outputs: 1
+wires: 974
+== merkle32_only
+non-linear constraints: 7840
+linear constraints: 8800
+public inputs: 1
+private inputs: 64
+public outputs: 1
+wires: 16674
+== transfer2x2
+non-linear constraints: 19378
+linear constraints: 22490
+public inputs: 9
+private inputs: 143
+public outputs: 0
+wires: 41943

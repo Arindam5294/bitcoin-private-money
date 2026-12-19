@@ -1,0 +1,30 @@
+== v2 round 1 load { 15.72 17.75 17.49 }
+-- v0.1 1 thread
+  "prove_ms_median": 1128.277791,
+  "verify_ms_median": 2.841709,
+-- E2 (fixed) 1 thread
+  "num_constraints": 35081,
+  "prove_ms_median": 2088.380125,
+  "scan_one_record_non_recipient_us": 347.0,
+  "scan_one_record_recipient_us": 444.583,
+  "verify_ms_median": 2.1757500000000003,
+== v2 round 2 load { 12.76 17.00 17.23 }
+-- v0.1 1 thread
+  "prove_ms_median": 1022.0067909999999,
+  "verify_ms_median": 1.466083,
+-- E2 (fixed) 1 thread
+  "num_constraints": 35081,
+  "prove_ms_median": 1745.908917,
+  "scan_one_record_non_recipient_us": 338.16700000000003,
+  "scan_one_record_recipient_us": 431.75,
+  "verify_ms_median": 2.1290839999999998,
+== v2 round 3 load { 10.37 16.26 16.96 }
+-- v0.1 1 thread
+  "prove_ms_median": 2054.721417,
+  "verify_ms_median": 8.968958,
+-- E2 (fixed) 1 thread
+  "num_constraints": 35081,
+  "prove_ms_median": 6731.759,
+  "scan_one_record_non_recipient_us": 482.70799999999997,
+  "scan_one_record_recipient_us": 595.2909999999999,
+  "verify_ms_median": 2.792459,

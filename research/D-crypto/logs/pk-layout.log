@@ -1,0 +1,5 @@
+pk layout: a 19556 b_g1 19556 b_g2 19556 h 32767 l 19545 total 6266736 sha256 cb3b5f03d4add4893e33cc638d7b184ac3511b1675324cd52b82220e02f0be95
+test tests::pk_sha256_is_sha256_of_compressed_bytes ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 2.44s
+

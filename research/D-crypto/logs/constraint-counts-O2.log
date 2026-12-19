@@ -1,0 +1,63 @@
+== poseidon2
+non-linear constraints: 240
+linear constraints: 0
+public inputs: 0
+private inputs: 2
+public outputs: 1
+wires: 243
+        0.43 real         0.34 user         0.06 sys
+           307445760  maximum resident set size
+== poseidon3
+non-linear constraints: 261
+linear constraints: 0
+public inputs: 0
+private inputs: 3
+public outputs: 1
+wires: 265
+        0.54 real         0.39 user         0.06 sys
+           313589760  maximum resident set size
+== poseidon4
+non-linear constraints: 297
+linear constraints: 0
+public inputs: 0
+private inputs: 4
+public outputs: 1
+wires: 302
+        0.43 real         0.37 user         0.05 sys
+           363003904  maximum resident set size
+== poseidon6
+non-linear constraints: 354
+linear constraints: 0
+public inputs: 0
+private inputs: 6
+public outputs: 1
+wires: 361
+        0.52 real         0.45 user         0.06 sys
+           445267968  maximum resident set size
+== merkle32_only
+non-linear constraints: 7744
+linear constraints: 0
+public inputs: 1
+private inputs: 64
+public outputs: 1
+wires: 7778
+        0.72 real         1.37 user         0.07 sys
+           290766848  maximum resident set size
+== transfer2x2
+non-linear constraints: 19114
+linear constraints: 0
+public inputs: 9
+private inputs: 143 (142 belong to witness)
+public outputs: 0
+wires: 19189
+        1.73 real         3.25 user         0.15 sys
+           769540096  maximum resident set size
+== transfer2x2_ve
+non-linear constraints: 27486
+linear constraints: 0
+public inputs: 17
+private inputs: 150 (149 belong to witness)
+public outputs: 0
+wires: 27567
+        2.33 real         4.07 user         0.45 sys
+           805240832  maximum resident set size

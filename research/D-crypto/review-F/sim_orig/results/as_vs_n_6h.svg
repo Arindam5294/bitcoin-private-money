@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" font-family="sans-serif" font-size="12">
+<rect width="100%" height="100%" fill="white"/>
+<text x="70" y="22" font-size="14">Anonymity set effettivo (mediana) vs N</text>
+<line x1="70" x2="490" y1="330" y2="330" stroke="#ddd"/><text x="62" y="334" text-anchor="end">1</text>
+<line x1="70" x2="490" y1="257.5" y2="257.5" stroke="#ddd"/><text x="62" y="261.5" text-anchor="end">10</text>
+<line x1="70" x2="490" y1="185" y2="185" stroke="#ddd"/><text x="62" y="189" text-anchor="end">100</text>
+<line x1="70" x2="490" y1="112.5" y2="112.5" stroke="#ddd"/><text x="62" y="116.5" text-anchor="end">1000</text>
+<line x1="70" x2="490" y1="40" y2="40" stroke="#ddd"/><text x="62" y="44" text-anchor="end">10000</text>
+<text x="70" y="348" text-anchor="middle">10</text>
+<text x="210" y="348" text-anchor="middle">100</text>
+<text x="350" y="348" text-anchor="middle">1000</text>
+<text x="490" y="348" text-anchor="middle">10000</text>
+<text x="280" y="368" text-anchor="middle">numero di utenti N (scala log)</text>
+<text x="16" y="185" transform="rotate(-90 16 185)" text-anchor="middle">AS effettivo</text>
+<polyline fill="none" stroke="#555" stroke-width="2" stroke-dasharray="5,4" points="70,265.5256265682925 210,198.12284528487126 350,124.383718243388 490,51.873387134472985"/><circle cx="70" cy="265.5256265682925" r="3" fill="#555"/><circle cx="210" cy="198.12284528487126" r="3" fill="#555"/><circle cx="350" cy="124.383718243388" r="3" fill="#555"/><circle cx="490" cy="51.873387134472985" r="3" fill="#555"/>
+<text x="498" y="55.873387134472985" fill="#555">pool ideale</text>
+<polyline fill="none" stroke="#000" stroke-width="2" stroke-dasharray="5,4" points="70,330 210,330 350,330 490,330"/><circle cx="70" cy="330" r="3" fill="#000"/><circle cx="210" cy="330" r="3" fill="#000"/><circle cx="350" cy="330" r="3" fill="#000"/><circle cx="490" cy="330" r="3" fill="#000"/>
+<text x="498" y="326">BTC trasparente</text>
+<polyline fill="none" stroke="#b2182b" stroke-width="2"  points="70,306.0484347104743 210,278.2640193569154 350,232.19428922135242 490,213.96815627262916"/><circle cx="70" cy="306.0484347104743" r="3" fill="#b2182b"/><circle cx="210" cy="278.2640193569154" r="3" fill="#b2182b"/><circle cx="350" cy="232.19428922135242" r="3" fill="#b2182b"/><circle cx="490" cy="213.96815627262916" r="3" fill="#b2182b"/>
+<text x="498" y="80" fill="#b2182b">relayer 0%</text>
+<polyline fill="none" stroke="#ef8a62" stroke-width="2"  points="70,318.50633129861194 210,243.22522654606672 350,184.68508975408636 490,117.07800434168956"/><circle cx="70" cy="318.50633129861194" r="3" fill="#ef8a62"/><circle cx="210" cy="243.22522654606672" r="3" fill="#ef8a62"/><circle cx="350" cy="184.68508975408636" r="3" fill="#ef8a62"/><circle cx="490" cy="117.07800434168956" r="3" fill="#ef8a62"/>
+<text x="498" y="96" fill="#ef8a62">relayer 50%</text>
+<polyline fill="none" stroke="#67a9cf" stroke-width="2"  points="70,299.31110984888414 210,234.7348458755106 350,171.24557221845956 490,102.68070021102278"/><circle cx="70" cy="299.31110984888414" r="3" fill="#67a9cf"/><circle cx="210" cy="234.7348458755106" r="3" fill="#67a9cf"/><circle cx="350" cy="171.24557221845956" r="3" fill="#67a9cf"/><circle cx="490" cy="102.68070021102278" r="3" fill="#67a9cf"/>
+<text x="498" y="112" fill="#67a9cf">relayer 90%</text>
+<polyline fill="none" stroke="#2166ac" stroke-width="2"  points="70,294.17278277195265 210,232.57499662671887 350,168.42777060849306 490,98.48575152732987"/><circle cx="70" cy="294.17278277195265" r="3" fill="#2166ac"/><circle cx="210" cy="232.57499662671887" r="3" fill="#2166ac"/><circle cx="350" cy="168.42777060849306" r="3" fill="#2166ac"/><circle cx="490" cy="98.48575152732987" r="3" fill="#2166ac"/>
+<text x="498" y="128" fill="#2166ac">relayer 100%</text>
+<text x="70" y="34" fill="#555" font-size="11">ritardo medio fra azioni 6 h; tutte le euristiche; dati sintetici</text>
+</svg>

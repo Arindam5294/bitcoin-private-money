@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    
+
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link href="/css/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Twisted Towers: Fully Costed Special Tower NFS Attacks on BLS12-381 and BN254</title>
+    <link rel="stylesheet" href="/css/eprint.css?v=10">
+
+    <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/img/apple-touch-icon-180x180.png" />
+    <meta name="tdm-reservation" content="1">
+    
+<style>
+  a.toggle-open:after {
+  content:' -';
+  font-weight: 800;
+  }
+  a.toggle-closed:after {
+  content: " ›";
+  font-weight: 800;
+  }
+  .paper-abstract {
+     white-space: pre-wrap;
+  }
+  #metadata dt {
+    margin-top: 1rem;
+  }
+  #metadata dt + dd { /* gap between dt and first dd */
+    margin-top: .75rem;
+  }
+  #metadata dd {
+    margin-left: 2rem;
+  }
+  #metadata dd.keywords {
+    padding-bottom: .5rem;
+  }
+  span.authorName {
+    margin-top: .5rem;
+    font-style: italic;
+  }
+</style>
+
+<script>
+MathJax = {
+    tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [ ['$$','$$'], ["\\[","\\]"] ],
+        processEnvironments: false
+    },
+    loader: {
+        load: [
+            "ui/safe",
+            "ui/lazy",
+        ],
+    },
+    options: {
+        safeOptions: {
+        allow: {
+            URLs: "none",
+            classes: "safe",
+            cssIDs: "safe",
+            styles: "safe",
+        },
+        },
+    }
+    };
+</script>
+
+<script id="MathJax-script" async src="/js/mathjax/tex-chtml.js"></script>
+
+
+  <meta name="citation_title" content="Twisted Towers: Fully Costed Special Tower NFS Attacks on BLS12-381 and BN254">
+  
+  <meta name="citation_author" content="Gautam Botrel">
+  
+  <meta name="citation_journal_title" content="Cryptology ePrint Archive">
+  <meta name="citation_publication_date" content="2026">
+  
+  <meta name="citation_pdf_url" content="https://eprint.iacr.org/2026/2831.pdf">
+  
+
+
+  
+  <meta property="og:image" content="https://eprint.iacr.org/img/iacrlogo.png"/>
+  <meta property="og:image:alt" content="IACR logo"/>
+  <meta property="og:url" content="https://eprint.iacr.org/2026/2831">
+  <meta property="og:site_name" content="IACR Cryptology ePrint Archive" />
+  <meta property="og:type" content="article" />
+  
+  <meta property="og:title" content="Twisted Towers: Fully Costed Special Tower NFS Attacks on BLS12-381 and BN254" />
+  <meta property="og:description" content="Standard security estimates for the pairing-friendly curves BLS12-381 ($\approx 126$ bits) and Ethereum&#39;s BN254 ($\approx 100$ bits) rely on
+    abstract operation counts of the special tower number field sieve (STNFS) in $\mathbb{F}_{p^{12}}^*$ that omit remainder factoring, duplicate
+    elimination, individual-logarithm descent, and failure probabilities. We build complete end-to-end scalar 64-bit ARM instruction ledgers (with
+    no vector/NEON instructions) that bill every stage of the attack, incorporate de Bruijn&#39;s local smoothness density, and formally verify core
+    algebraic, filtering, and run-gating bounds in Lean 4.
+
+    Conditional on explicit number-theoretic, scaling, and architectural hypotheses (Appendix A), our complete-run expected cost is about
+    $2^{120.4}$ scalar instructions for BLS12-381 and $2^{95.4}$ scalar instructions for BN254—roughly $16.8$ and $39.0$ bits below generic
+    Pollard&#39;s rho, and below $80$ bits on BN254 under $0.39$-threshold benchmark normalisation. Under stricter communication or older scalar
+    instruction-set baselines, these bounds sit $1.5$–$4.7$ bits higher.
+
+    The reductions combine higher-order special towers over $\mathbb{Q}(\zeta_{15})$ and $\mathbb{Q}(\sqrt{-2})$, exact unit fundamental domains,
+    bivariate fast-transform cofactorisation, near-percolation filtering, and single-try descent. We also audit 60,000 exact BN254 norm pairs,
+    exposing a $\approx 4\%$ scalar-$\alpha$ smoothness overestimate left open for future work. Because no full-size run was executed, filtering is
+    extrapolated across 29–40 doublings, and uncharged aggregate RAM reaches $2^{97.1}$ bytes on BN254 and $&lt; 2^{120}$ bytes on BLS12-381, neither
+    curve faces a practical break today; rather, their conservative security margins are tighter than commonly assumed." />
+  <meta property="article:section" content="ATTACKS" />
+  
+  <meta property="article:modified_time" content="2026-12-02T21:25:20+00:00" />
+  <meta property="article:published_time" content="2026-11-08T19:57:53+00:00" />
+  
+  
+  
+      <meta property="article:tag" content="discrete logarithm" />
+  
+      <meta property="article:tag" content="tower number field sieve" />
+  
+      <meta property="article:tag" content="STNFS" />
+  
+      <meta property="article:tag" content="pairing-based cryptography" />
+  
+      <meta property="article:tag" content="BLS12-381" />
+  
+      <meta property="article:tag" content="BN254" />
+  
+      <meta property="article:tag" content="Lean 4" />
+  
+  
+
+  </head>
+
+  <body><a href="https://eprint.iacr.org/cdn-cgi/content?id=mZAYyudbL4nT1DiSRSX1s7_MDfr4KgHkXjL6sgCui8g-1797427698.931772-1.2.1.1-fBRNKIZXIhqfEBgW9mKorNmCFDVUF2j8j1Srqb6HwdqVtBIOa.4gSwv_P5fRhNOv" aria-hidden="true" rel="nofollow noopener" style="display: none !important; visibility: hidden !important"></a>
+    <noscript>
+      <h1 class="text-center">What a lovely hat</h1>
+      <h4 class="text-center">Is it made out of <a href="https://iacr.org/tinfoil.html">tin foil</a>?</h4>
+    </noscript>
+    <div class="fixed-top" id="topNavbar">
+      <nav class="navbar navbar-custom navbar-expand-lg">
+        <div class="container px-0 justify-content-between justify-content-lg-evenly">
+          <div class="order-0 align-items-center d-flex">
+            <button class="navbar-toggler btnNoOutline" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false">
+              <span class="icon-bar top-bar"></span>
+              <span class="icon-bar middle-bar"></span>
+              <span class="icon-bar bottom-bar"></span>
+            </button>
+            <a class="d-none me-5 d-lg-inline" href="https://iacr.org/"><img class="iacrlogo" src="/img/iacrlogo_small.png" alt="IACR Logo" style="max-width:6rem;"></a>
+          </div>
+          <a class="ePrintname order-1" href="/">
+            <span class="longNavName">Cryptology ePrint Archive</span>
+          </a>
+          <div class="collapse navbar-collapse order-3" id="navbarContent">
+            <ul class="navbar-nav me-auto ms-2 mb-2 mb-lg-0 justify-content-end w-100">
+              <li class="ps-md-3 nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Papers
+                </a>
+                <ul class="dropdown-menu me-3" aria-labelledby="navbarDropdown">
+                  <span class="text-dark mx-3" style="white-space:nowrap;">Updates from the last:</span>
+                  <li><a class="dropdown-item ps-custom" href="/days/7">7 days</a></li>
+                  <li><a class="dropdown-item ps-custom" href="/days/31">31 days</a></li>
+                  <li><a class="dropdown-item ps-custom" href="/days/183">6 months</a></li>
+                  <li><a class="dropdown-item ps-custom" href="/days/365">365 days</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="/byyear">Listing by year</a></li>
+                  <li><a class="dropdown-item" href="/complete">All papers</a></li>
+                  <li><a class="dropdown-item" href="/complete/compact">Compact view</a></li>
+                  <li><a class="dropdown-item" href="https://www.iacr.org/news/subscribe">Subscribe</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="/citation.html">How to cite</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="/rss">Harvesting metadata</a></li>
+                </ul>
+              </li>
+              <li class="ps-md-3 nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="submissionsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  Submissions
+                </a>
+                <ul class="dropdown-menu me-3" aria-labelledby="submissionsDropdown">
+                  <li><a class="dropdown-item" href="/submit">Submit a paper</a></li>
+                  <li><a class="dropdown-item" href="/revise">Revise or withdraw a paper</a></li>
+                  <li><a class="dropdown-item" href="/operations.html">Acceptance and publishing conditions</a></li>
+                </ul>
+              </li>
+              <li class="ps-md-3 nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  About
+                </a>
+                <ul class="dropdown-menu me-3" aria-labelledby="aboutDropdown">
+                  <li><a class="dropdown-item" href="/about.html">Goals and history</a></li>
+                  <li><a class="dropdown-item" href="/news.html">News</a></li>
+                  <li><a class="dropdown-item" href="/stats">Statistics</a></li>
+                  <li><a class="dropdown-item" href="/contact.html">Contact</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+          <div class="dropdown ps-md-2 text-right order-2 order-lg-last">
+            <button class="btn btnNoOutline" type="button" id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+              <img src="/img/search.svg" class="searchIcon" alt="Search Button"/>
+            </button>
+            <div id="searchDd" class="dropdown-menu dropdown-menu-end p-0" aria-labelledby="dropdownMenuButton1">
+              <form action="/search" method="GET">
+                <div class="input-group">
+                  <input id="searchbox" name="q" type="search" class="form-control" autocomplete="off">
+                  <button class="btn btn-secondary border input-group-append ml-2">
+                    Search
+                  </button>
+                </div>
+              </form>
+              <div class="ms-2 p-1 d-none"><a rel="nofollow" href="/search">Advanced search</a></div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <main id="eprintContent" class="container px-3 py-4 p-md-4">
+
+<div class="row mt-4">
+  <div class="col-md-7 col-lg-8 pe-md-5">
+    
+    <h4>Paper 2026/2831</h4>
+    <h3 class="mb-3"><a href="/2026/2831.pdf">Twisted Towers: Fully Costed Special Tower NFS Attacks on BLS12-381 and BN254</a></h3>
+    
+    
+    
+    <div class="author"><span class="authorName">Gautam Botrel</span></div>
+    
+    
+    <h5 class="mt-3">Abstract</h5>
+    <p style="white-space: pre-wrap;">Standard security estimates for the pairing-friendly curves BLS12-381 ($\approx 126$ bits) and Ethereum&#39;s BN254 ($\approx 100$ bits) rely on
+    abstract operation counts of the special tower number field sieve (STNFS) in $\mathbb{F}_{p^{12}}^*$ that omit remainder factoring, duplicate
+    elimination, individual-logarithm descent, and failure probabilities. We build complete end-to-end scalar 64-bit ARM instruction ledgers (with
+    no vector/NEON instructions) that bill every stage of the attack, incorporate de Bruijn&#39;s local smoothness density, and formally verify core
+    algebraic, filtering, and run-gating bounds in Lean 4.
+
+    Conditional on explicit number-theoretic, scaling, and architectural hypotheses (Appendix A), our complete-run expected cost is about
+    $2^{120.4}$ scalar instructions for BLS12-381 and $2^{95.4}$ scalar instructions for BN254—roughly $16.8$ and $39.0$ bits below generic
+    Pollard&#39;s rho, and below $80$ bits on BN254 under $0.39$-threshold benchmark normalisation. Under stricter communication or older scalar
+    instruction-set baselines, these bounds sit $1.5$–$4.7$ bits higher.
+
+    The reductions combine higher-order special towers over $\mathbb{Q}(\zeta_{15})$ and $\mathbb{Q}(\sqrt{-2})$, exact unit fundamental domains,
+    bivariate fast-transform cofactorisation, near-percolation filtering, and single-try descent. We also audit 60,000 exact BN254 norm pairs,
+    exposing a $\approx 4\%$ scalar-$\alpha$ smoothness overestimate left open for future work. Because no full-size run was executed, filtering is
+    extrapolated across 29–40 doublings, and uncharged aggregate RAM reaches $2^{97.1}$ bytes on BN254 and $&lt; 2^{120}$ bytes on BLS12-381, neither
+    curve faces a practical break today; rather, their conservative security margins are tighter than commonly assumed.</p>
+  
+    <p><strong>Note:</strong> Major revision (47 pages): updates complete-run scalar ARM ledgers to 2^{120.4} instructions for BLS12-381 and 2^{95.4} instructions for BN254
+    (below 80 bits under 0.39-threshold normalisation); adds complex-place L_{3/4} shaping, bivariate 56-bit-limb NTT cofactorisation,
+    Sturm-certified 2-stage lattice reduction, near-percolation zero-loss filtering, Lean 4 formal proofs of CM splitting, signed SGE rank
+    invariance, and run-gating bounds, a 60,000-pair BN254 empirical small-prime smoothness audit, and matched-scale reconciliation with Bezerra &amp;
+    El Housni (Nov 2026). Moves architecture/benchmark details to Appendix A for readability.
+
+
+Major revision. (1) Adds BN254 (Ethereum parameters) alongside BLS12-381 and presents the techniques as a general method for special pairs of tower shape (6,2). (2) New techniques since the first version: two-stage detector, coset replay lists, product-form block Wiedemann, subset-sum tables; the BLS12-381 cost of a complete run goes from 2^115.7 to 2^113.2 units (2^127.5 instructions). (3) Corrects two errors of the first version: the filtering simulation doubled the density of small-prime orbit columns (the corrected matrices are smaller), and the block Wiedemann success argument wrongly identified Krylov rank increments with invariant-factor degrees (replaced by explicit finite-length hypotheses). (4) Revises the comparison with earlier work: the published design priced with our techniques is no longer presented as the prior state of the art; the baseline is the published design with standard components. (5) Costs are now reported as the expected work of a complete run with success probability above 0.998.</p>
+  
+  </div>
+  <div id="metadata" class="col-md-5 col-lg-4 ps-md-5 mt-4 mt-md-0">
+    <h5>Metadata</h5>
+    <dl>
+      <dt>
+        Available format(s)
+      </dt>
+      <dd>
+        
+        
+        <a class="btn btn-sm btn-outline-dark"
+           href="/2026/2831.pdf">
+          <img class="icon" src="/img/file-pdf.svg">PDF</a>
+        
+        
+        
+      </dd>
+  
+      <dt>Category</dt>
+        <dd><a rel="nofollow" href="/search?category=ATTACKS"><small class="badge category category-ATTACKS">Attacks and cryptanalysis</small></a></dd>
+  
+      <dt>Publication info</dt>
+      <dd>Preprint. </dd>
+  
+  
+      <dt>Keywords</dt>
+      <dd class="keywords"><a rel="nofollow" href="/search?q=discrete%20logarithm" class="me-2 badge bg-secondary keyword">discrete logarithm</a><a rel="nofollow" href="/search?q=tower%20number%20field%20sieve" class="me-2 badge bg-secondary keyword">tower number field sieve</a><a rel="nofollow" href="/search?q=STNFS" class="me-2 badge bg-secondary keyword">STNFS</a><a rel="nofollow" href="/search?q=pairing-based%20cryptography" class="me-2 badge bg-secondary keyword">pairing-based cryptography</a><a rel="nofollow" href="/search?q=BLS12-381" class="me-2 badge bg-secondary keyword">BLS12-381</a><a rel="nofollow" href="/search?q=BN254" class="me-2 badge bg-secondary keyword">BN254</a><a rel="nofollow" href="/search?q=Lean%204" class="me-2 badge bg-secondary keyword">Lean 4</a></dd>
+  
+      <dt>Contact author(s)</dt>
+      <dd><span class="font-monospace">
+        gautam botrel<span class="obfuscate"> &#64; </span>zclair io
+        </span>
+      </dd>
+      <dt>History</dt>
+      
+      
+      <dd>2026-12-02: last of 2 revisions</dd>
+      
+      
+      
+      <dd>2026-11-08: received</dd>
+      
+      
+      
+      <dd><a rel="nofollow noindex" href="/archive/versions/2026/2831">See all versions</a></dd>
+      
+      <dt>Short URL</dt>
+      <dd><a rel="nofollow" href="https://ia.cr/2026/2831">https://ia.cr/2026/2831</a></dd>
+      <dt>License</dt>
+      <dd><a rel="license" target="_blank" href="https://creativecommons.org/licenses/by/4.0/">
+        <img class="licenseImg" src="/img/license/CC_BY.svg" alt="Creative Commons Attribution" title="Creative Commons Attribution"><br>
+        <small>CC BY</small>
+        </a>
+      </dd>
+    </dl>
+  </div>
+  </div>
+  
+  
+  <p class="mt-4"><strong>BibTeX</strong> <button id="bibcopy" class="ms-2 btn btn-sm btn-outline-dark"
+ aria-label="Copy to clipboard"
+                                     onclick="copyBibtex()">
+    <img src="/img/copy-outline.svg" class="icon">Copy to clipboard</button></p>
+  <pre id="bibtex">
+@misc{cryptoeprint:2026/2831,
+      author = {Gautam Botrel},
+      title = {Twisted Towers: Fully Costed Special Tower {NFS} Attacks on {BLS12}-381 and {BN254}},
+      howpublished = {Cryptology {ePrint} Archive, Paper 2026/2831},
+      year = {2026},
+      url = {https://eprint.iacr.org/2026/2831}
+}
+</pre>
+  
+
+<script>
+ var bibcopy;
+ function triggerTooltip() {
+   console.log('setting tooltip');
+ }
+ window.onload = triggerTooltip;
+ function copyBibtex() {
+   let range = document.createRange();
+   range.selectNode(document.getElementById('bibtex'));
+   window.getSelection().removeAllRanges();
+   window.getSelection().addRange(range);
+   document.execCommand('copy');
+   window.getSelection().removeAllRanges();
+   let bibcopy = document.getElementById('bibcopy');
+   let copyTooltip = new bootstrap.Tooltip(bibcopy, {trigger: 'manual',
+                                                     title: 'Copied!'});
+   copyTooltip.show();
+   setTimeout(function() {
+     copyTooltip.dispose();
+   }, 2000);
+ }
+</script>
+
+</main>
+<div class="container-fluid mt-auto" id="eprintFooter">
+  <a href="https://iacr.org/">
+    <img id="iacrlogo" src="/img/iacrlogo_small.png" class="img-fluid d-block mx-auto" alt="IACR Logo">
+  </a>
+  <div class="colorDiv"></div>
+  <div class="alert alert-success w-75 mx-auto">
+    Note: In order to protect the privacy of readers, eprint.iacr.org
+    does not use cookies or embedded third party content.
+  </div>
+</div>
+<script src="/css/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script>
+   var topNavbar = document.getElementById('topNavbar');
+   if (topNavbar) {
+     document.addEventListener('scroll', function(e) {
+       if (window.scrollY > 100) {
+         topNavbar.classList.add('scrolled');
+       } else {
+         topNavbar.classList.remove('scrolled');
+       }
+     })
+   }
+  </script>
+
+
+</body>
+</html>

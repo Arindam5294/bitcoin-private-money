@@ -1,0 +1,16 @@
+sistema,modalita,byte_dati_record,byte_prova,byte_totali,vB_per_pagamento,sat_a_1_sat_vB,sat_a_5_sat_vB,sat_a_10_sat_vB,sat_a_25_sat_vB,sat_a_50_sat_vB,sat_a_100_sat_vB
+groth16_bls12_381 (misurato 192 B),single_reveal_overhead110,349,192,541,246,246,1230,2460,6150,12300,24600
+groth16_bls12_381 (misurato 192 B),single_reveal_overhead160,349,192,541,296,296,1480,2960,7400,14800,29600
+groth16_bls12_381 (misurato 192 B),batch_framing10,349,192,541,146,146,730,1460,3650,7300,14600
+halo2_ipa_pasta orchard-2-action (misurato 7264 B),single_reveal_overhead110,349,7264,7613,2014,2014,10070,20140,50350,100700,201400
+halo2_ipa_pasta orchard-2-action (misurato 7264 B),single_reveal_overhead160,349,7264,7613,2064,2064,10320,20640,51600,103200,206400
+halo2_ipa_pasta orchard-2-action (misurato 7264 B),batch_framing10,349,7264,7613,1914,1914,9570,19140,47850,95700,191400
+"hash-based Gloam transfer (~152 KB, fonte C)",single_reveal_overhead110,349,152000,152349,38198,38198,190990,381980,954950,1909900,3819800
+"hash-based Gloam transfer (~152 KB, fonte C)",single_reveal_overhead160,349,152000,152349,38248,38248,191240,382480,956200,1912400,3824800
+"hash-based Gloam transfer (~152 KB, fonte C)",batch_framing10,349,152000,152349,38098,38098,190490,380980,952450,1904900,3809800
+"stark risc0 succinct (~200 KB, TEAM)",single_reveal_overhead110,349,200000,200349,50198,50198,250990,501980,1254950,2509900,5019800
+"stark risc0 succinct (~200 KB, TEAM)",single_reveal_overhead160,349,200000,200349,50248,50248,251240,502480,1256200,2512400,5024800
+"stark risc0 succinct (~200 KB, TEAM)",batch_framing10,349,200000,200349,50098,50098,250490,500980,1252450,2504900,5009800
+"stark aggregato N=32, prova 200000 B (ipotesi)",batch_framing10+quota_prova,349,6250,6599,1661,1661,8305,16610,41525,83050,166100
+"stark aggregato N=128, prova 200000 B (ipotesi)",batch_framing10+quota_prova,349,1562,1911,489,489,2445,4890,12225,24450,48900
+"stark aggregato N=1024, prova 200000 B (ipotesi)",batch_framing10+quota_prova,349,195,544,147,147,735,1470,3675,7350,14700

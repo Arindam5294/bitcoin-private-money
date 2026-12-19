@@ -1,0 +1,10 @@
+== prove-only RAYON_NUM_THREADS=10
+  "prove_ms_median": 287.39720800000003,
+  "rayon_threads": 10,
+        0.91 real         5.15 user         0.27 sys
+           141475840  maximum resident set size
+== prove-only RAYON_NUM_THREADS=1
+  "prove_ms_median": 951.437125,
+  "rayon_threads": 1,
+        2.99 real         2.84 user         0.06 sys
+           143065088  maximum resident set size

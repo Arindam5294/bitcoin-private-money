@@ -1,0 +1,31 @@
+   Compiling pbit-ledger v0.0.1 (<scratchpad>/D-reviewB-ws/crates/pbit-ledger)
+warning: unused import: `asset_from_manifest_id`
+   --> crates/pbit-ledger/src/tests.rs:554:27
+    |
+554 |     use pbit_core::note::{asset_from_manifest_id, rcm_from_rseed, rho_out, Note, SpendingKey};
+    |                           ^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `pbit-ledger` (lib test) generated 1 warning (run `cargo fix --lib -p pbit-ledger --tests` to apply 1 suggestion)
+    Finished `release` profile [optimized] target(s) in 3.01s
+     Running unittests src/lib.rs (target/release/build/pbit-ledger/e66d8d6b82944a05/out/pbit_ledger-e66d8d6b82944a05)
+
+running 5 tests
+AT1 Record::decode(A = infinity) -> Ok("Ok")
+AT1 report: accepted 0 rejected [BatchProof, BatchProof]
+test tests::d_review::at1_infinity_point_in_a_batch ... ok
+AT2 report: accepted 1 rejected [Decode("non-canonical field element encoding")]
+AT5 report: accepted [(true, 0)] rejected [BatchProof, BatchProof]
+test tests::d_review::at5_copy_with_invalid_companion_does_not_burn_the_honest_record ... ok
+test tests::d_review::at2_non_canonical_nullifier_in_a_batch ... ok
+AT4 digest over 100000 nullifiers: 7.8 ms per block
+AT4 digest over 1000000 nullifiers: 94.3 ms per block
+test tests::d_review::at4_digest_cost ... ok
+AT3 branch A: accepted 1 rejected []
+AT3 branch B (replayed record): accepted 0 rejected [BatchProof]
+test tests::d_review::at3_real_proof_and_reorg_removing_the_anchor_block ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 18 filtered out; finished in 5.09s
+
+PATH=$HOME/.cargo/bin:$PATH CARGO_TARGET_DIR=target      13.76s user 1.14s system 175% cpu 8.484 total

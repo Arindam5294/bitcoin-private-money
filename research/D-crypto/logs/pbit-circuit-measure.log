@@ -1,0 +1,50 @@
+== RAYON_NUM_THREADS=10
+{
+  "batch_verify": {
+    "n64_ms_per_proof": 0.336021484375,
+    "n668_ms_per_proof": 0.3079030688622754,
+    "n8_ms_per_proof": 0.54763025
+  },
+  "num_constraints": 19479,
+  "pk_bytes_compressed": 6266736,
+  "pk_bytes_uncompressed": 12533424,
+  "proof_bytes": 192,
+  "prove_includes": "native check + constraint satisfaction check + Groth16 prove",
+  "prove_ms_median": 560.3329580000001,
+  "relation": "R_transfer v0.1 (2 in, 3 out, C1-C14)",
+  "setup_insecure_ms": 320.673542,
+  "synthesis_ms": 79.90237499999999,
+  "threads": "10",
+  "verify_includes": "strict decoding with subgroup checks + 4-pairing check",
+  "verify_ms_median": 1.721041,
+  "vk_bytes": 872,
+  "vk_id": "315ce2eda87a989bedf3fa23ae22cd63666c07db1a61df5ea82bb15f5a48208b"
+}
+        7.14 real        25.18 user        15.20 sys
+           183812096  maximum resident set size
+           157336128  peak memory footprint
+== RAYON_NUM_THREADS=1
+{
+  "batch_verify": {
+    "n64_ms_per_proof": 0.426583328125,
+    "n668_ms_per_proof": 0.40350742215568863,
+    "n8_ms_per_proof": 0.5891197499999999
+  },
+  "num_constraints": 19479,
+  "pk_bytes_compressed": 6266736,
+  "pk_bytes_uncompressed": 12533424,
+  "proof_bytes": 192,
+  "prove_includes": "native check + constraint satisfaction check + Groth16 prove",
+  "prove_ms_median": 1061.838208,
+  "relation": "R_transfer v0.1 (2 in, 3 out, C1-C14)",
+  "setup_insecure_ms": 1159.55575,
+  "synthesis_ms": 80.20075,
+  "threads": "1",
+  "verify_includes": "strict decoding with subgroup checks + 4-pairing check",
+  "verify_ms_median": 1.46525,
+  "vk_bytes": 872,
+  "vk_id": "315ce2eda87a989bedf3fa23ae22cd63666c07db1a61df5ea82bb15f5a48208b"
+}
+       13.13 real        12.51 user         0.66 sys
+           172326912  maximum resident set size
+           172179984  peak memory footprint

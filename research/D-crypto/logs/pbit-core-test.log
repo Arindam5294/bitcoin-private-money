@@ -1,0 +1,61 @@
+   Compiling pbit-core v0.0.1 (crates/pbit-core)
+warning: unused import: `BigInteger`
+  --> crates/pbit-core/src/poseidon.rs:13:14
+   |
+13 | use ark_ff::{BigInteger, PrimeField};
+   |              ^^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: `pbit-core` (lib) generated 1 warning (1 duplicate)
+warning: `pbit-core` (lib test) generated 1 warning (run `cargo fix --lib -p pbit-core --tests` to apply 1 suggestion)
+warning: unused dependency `bip39`
+  --> crates/pbit-core/Cargo.toml:18:1
+   |
+18 | bip39 = { workspace = true }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `bip39`
+warning: unused dependency `chacha20poly1305`
+  --> crates/pbit-core/Cargo.toml:16:1
+   |
+16 | chacha20poly1305 = { workspace = true }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `chacha20poly1305`
+warning: unused dependency `hex`
+  --> crates/pbit-core/Cargo.toml:20:1
+   |
+20 | hex = { workspace = true }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `hex`
+warning: `pbit-core` (manifest) generated 3 warnings
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.98s
+     Running unittests src/lib.rs (target/debug/build/pbit-core/ffd491af4c45eb1e/out/pbit_core-ffd491af4c45eb1e)
+
+running 11 tests
+test note::tests::secp_reduction ... ok
+test field::tests::sha256_253_bits ... ok
+test field::tests::canonical_roundtrip_and_rejection ... ok
+test poseidon::tests::wrong_arity_panics - should panic ... ok
+test poseidon::tests::manual_permutation_matches_sponge ... ok
+test poseidon::tests::arity_and_domain_separation ... ok
+test note::tests::keys_deterministic_and_distinct ... ok
+test poseidon::tests::params_json_modulus ... ok
+test note::tests::note_nullifier_binds_key_and_note ... ok
+test merkle::tests::wrong_path_fails ... ok
+test merkle::tests::append_root_path_truncate ... ok
+
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.82s
+
+   Doc-tests pbit_core
+error: doctest failed, to rerun pass `-p pbit-core --doc`
+
+Caused by:
+  could not execute process `rustdoc --edition=2021 --crate-type lib --color auto --crate-name pbit_core --test crates/pbit-core/src/lib.rs --test-run-directory crates/pbit-core -L native=target/debug/build/secp256k1-sys/ad2eff8b7dff4f06/out --extern ark_bls12_381=target/debug/build/ark-bls12-381/475ad58cb26d2ea8/out/libark_bls12_381-475ad58cb26d2ea8.rlib --extern ark_crypto_primitives=target/debug/build/ark-crypto-primitives/8dae1c00e840d93c/out/libark_crypto_primitives-8dae1c00e840d93c.rlib --extern ark_ff=target/debug/build/ark-ff/bcd273b3b09d3b5a/out/libark_ff-bcd273b3b09d3b5a.rlib --extern ark_serialize=target/debug/build/ark-serialize/8dd876867adb23fe/out/libark_serialize-8dd876867adb23fe.rlib --extern ark_std=target/debug/build/ark-std/53c846131a47be7a/out/libark_std-53c846131a47be7a.rlib --extern bech32=target/debug/build/bech32/93228434f6d66467/out/libbech32-93228434f6d66467.rlib --extern bip39=target/debug/build/bip39/eddc7e5d55ced90e/out/libbip39-eddc7e5d55ced90e.rlib --extern bitcoin=target/debug/build/bitcoin/b8d7355c55208146/out/libbitcoin-b8d7355c55208146.rlib --extern chacha20poly1305=target/debug/build/chacha20poly1305/110aa6f51ee65bb2/out/libchacha20poly1305-110aa6f51ee65bb2.rlib --extern hex=target/debug/build/hex/81bb06ad37c887ac/out/libhex-81bb06ad37c887ac.rlib --extern hmac=target/debug/build/hmac/42153f4706fe9367/out/libhmac-42153f4706fe9367.rlib --extern pbit_core=target/debug/build/pbit-core/2c9e94a4f36d1261/out/libpbit_core-2c9e94a4f36d1261.rlib --extern rand=target/debug/build/rand/37fd430eacbd003a/out/librand-37fd430eacbd003a.rlib --extern serde=target/debug/build/serde/6cd16cf4fa29c317/out/libserde-6cd16cf4fa29c317.rlib --extern serde_json=target/debug/build/serde_json/b15c835a4f7ff293/out/libserde_json-b15c835a4f7ff293.rlib --extern sha2=target/debug/build/sha2/fb0fc1dfc24d581f/out/libsha2-fb0fc1dfc24d581f.rlib --extern thiserror=target/debug/build/thiserror/e7c45c68027fbf75/out/libthiserror-e7c45c68027fbf75.rlib -L dependency=target/debug/build/aead/7054d4aa019f2b1d/out -L dependency=target/debug/build/ahash/81917bbfe02190c1/out -L dependency=target/debug/build/allocator-api2/0c469a994d5b7ba8/out -L dependency=target/debug/build/ark-bls12-381/475ad58cb26d2ea8/out -L dependency=target/debug/build/ark-crypto-primitives-macros/9b9482a666f85034/out -L dependency=target/debug/build/ark-crypto-primitives/8dae1c00e840d93c/out -L dependency=target/debug/build/ark-ec/946c678ebf8cfd38/out -L dependency=target/debug/build/ark-ff-asm/0b5552509e1a4d1c/out -L dependency=target/debug/build/ark-ff-macros/db6bfb4a4276c28c/out -L dependency=target/debug/build/ark-ff/bcd273b3b09d3b5a/out -L dependency=target/debug/build/ark-poly/aa22eaea6116e9fe/out -L dependency=target/debug/build/ark-r1cs-std/822afba5c70b50ed/out -L dependency=target/debug/build/ark-relations/14bd43b6cd9410b5/out -L dependency=target/debug/build/ark-serialize-derive/ca79141f68afc58a/out -L dependency=target/debug/build/ark-serialize/8dd876867adb23fe/out -L dependency=target/debug/build/ark-snark/dca9c541843b7505/out -L dependency=target/debug/build/ark-std/53c846131a47be7a/out -L dependency=target/debug/build/arrayvec/3512684c5710f792/out -L dependency=target/debug/build/base58ck/25fdaa4ff231efdb/out -L dependency=target/debug/build/bech32/93228434f6d66467/out -L dependency=target/debug/build/bip39/eddc7e5d55ced90e/out -L dependency=target/debug/build/bitcoin-io/9229a3cf4203c26c/out -L dependency=target/debug/build/bitcoin-units/d2d7e9559ed14944/out -L dependency=target/debug/build/bitcoin/b8d7355c55208146/out -L dependency=target/debug/build/bitcoin_hashes/62c909769b5a270c/out -L dependency=target/debug/build/blake2/f418c33f5652aaf0/out -L dependency=target/debug/build/block-buffer/b13398c7238d72ba/out -L dependency=target/debug/build/byteorder/cbc9a4a7ab9f707b/out -L dependency=target/debug/build/cfg-if/052eee6f13c1f167/out -L dependency=target/debug/build/chacha20/7fda410fecdb62b6/out -L dependency=target/debug/build/chacha20poly1305/110aa6f51ee65bb2/out -L dependency=target/debug/build/cipher/8a9958ab504b1351/out -L dependency=target/debug/build/cpufeatures/483da7291e9930b0/out -L dependency=target/debug/build/crossbeam-deque/4ce6b54aafc721de/out -L dependency=target/debug/build/crossbeam-epoch/108ab7ee42b75943/out -L dependency=target/debug/build/crossbeam-utils/b3fc962ae97bc186/out -L dependency=target/debug/build/crypto-common/99ccab895312e39d/out -L dependency=target/debug/build/derivative/d7973a33b3ce4292/out -L dependency=target/debug/build/digest/94c43aba10700e5d/out -L dependency=target/debug/build/educe/ab4491cf9e80ea24/out -L dependency=target/debug/build/either/69c59a7e8ba717b6/out -L dependency=target/debug/build/equivalent/49a8cb7116df4734/out -L dependency=target/debug/build/foldhash/cfa1fbff48a100f2/out -L dependency=target/debug/build/generic-array/2e01109583d79fec/out -L dependency=target/debug/build/getrandom/af39a47d357ad73e/out -L dependency=target/debug/build/hashbrown/5df00713d041afda/out -L dependency=target/debug/build/hex-conservative/171b38ae03e158bb/out -L dependency=target/debug/build/hex/81bb06ad37c887ac/out -L dependency=target/debug/build/hex_lit/d5d4868c00fa5787/out -L dependency=target/debug/build/hmac/42153f4706fe9367/out -L dependency=target/debug/build/indexmap/3c7e88b43faef79b/out -L dependency=target/debug/build/inout/046c6c1b042855e3/out -L dependency=target/debug/build/itertools/19e68562afb851f2/out -L dependency=target/debug/build/itoa/be90ddd73ec3cb66/out -L dependency=target/debug/build/keccak/f580aa0fd6140568/out -L dependency=target/debug/build/lazy_static/3d51f7d8000f27b9/out -L dependency=target/debug/build/libc/ee96012f8055fb8c/out -L dependency=target/debug/build/log/2f08ec565f73437e/out -L dependency=target/debug/build/memchr/a4781233775167bb/out -L dependency=target/debug/build/merlin/930014de949349ed/out -L dependency=target/debug/build/nu-ansi-term/0ac1d9d23c07d622/out -L dependency=target/debug/build/num-bigint/a80adadca6405913/out -L dependency=target/debug/build/num-integer/86847636b9101ea6/out -L dependency=target/debug/build/num-traits/7eb6ad45362ec529/out -L dependency=target/debug/build/once_cell/323770f994e14a06/out -L dependency=target/debug/build/opaque-debug/27333885e1d94792/out -L dependency=target/debug/build/pin-project-lite/c83bdb81e02df9ff/out -L dependency=target/debug/build/poly1305/2966b2d14638947b/out -L dependency=target/debug/build/ppv-lite86/f97f954d1d19d649/out -L dependency=target/debug/build/rand/37fd430eacbd003a/out -L dependency=target/debug/build/rand_chacha/85864af37efac30e/out -L dependency=target/debug/build/rand_core/aad904f1b05b742a/out -L dependency=target/debug/build/rayon-core/da812b9de944a71e/out -L dependency=target/debug/build/rayon/6090644b868e4c5f/out -L dependency=target/debug/build/secp256k1-sys/7f750c8d29bd6b97/out -L dependency=target/debug/build/secp256k1/1e75975a98b814d7/out -L dependency=target/debug/build/serde/6cd16cf4fa29c317/out -L dependency=target/debug/build/serde_core/0d6309ac80b5da6d/out -L dependency=target/debug/build/serde_derive/68cb9326a2ffaed7/out -L dependency=target/debug/build/serde_json/b15c835a4f7ff293/out -L dependency=target/debug/build/sha2/fb0fc1dfc24d581f/out -L dependency=target/debug/build/sharded-slab/c434aec7542152fb/out -L dependency=target/debug/build/smallvec/1c86b91c9ad2ad1f/out -L dependency=target/debug/build/subtle/043955862cf1fbf6/out -L dependency=target/debug/build/thiserror-impl/84ea83f28ce4d5de/out -L dependency=target/debug/build/thiserror/e7c45c68027fbf75/out -L dependency=target/debug/build/thread_local/1dadca109062b715/out -L dependency=target/debug/build/tinyvec/5ac013ec19dfaad4/out -L dependency=target/debug/build/tracing-attributes/781c596c94f3061c/out -L dependency=target/debug/build/tracing-core/28a9f7f0b3b0cc12/out -L dependency=target/debug/build/tracing-log/04d54e63a5114a09/out -L dependency=target/debug/build/tracing-subscriber/74bd78f2e8e2090f/out -L dependency=target/debug/build/tracing/e23bf5840d93764a/out -L dependency=target/debug/build/typenum/84cecbbe8e8a09e7/out -L dependency=target/debug/build/unicode-normalization/fa3a7afab1ff0f0d/out -L dependency=target/debug/build/universal-hash/db119b157b1d69c4/out -L dependency=target/debug/build/zerocopy/a59b83d11ac8acad/out -L dependency=target/debug/build/zeroize/d337986615383d5e/out -L dependency=target/debug/build/zeroize_derive/400520ec7b0abec0/out -L dependency=target/debug/build/zmij/ec1a6af34ddc3ab2/out -C embed-bitcode=no --check-cfg 'cfg(docsrs,test)' --check-cfg 'cfg(feature, values())' --error-format human` (never executed)
+
+Caused by:
+  No such file or directory (os error 2)
+~/.cargo/bin/cargo test -p pbit-core --locked 2>&1  2.40s user 0.85s system 95% cpu 3.389 total

@@ -1,0 +1,49 @@
+== actions=2 threads=10
+{
+  "actions_in_bundle": 2,
+  "circuit_version": "FixedPostNu6_2",
+  "k": 11,
+  "orchard_crate": "0.17.0",
+  "pk_build_ms": 609.601042,
+  "proof_bytes": 7264,
+  "prove_ms_all": [
+    701.818042,
+    713.812625,
+    549.7602499999999,
+    640.665292,
+    748.08025
+  ],
+  "prove_ms_median": 701.818042,
+  "verify_ms_median": 3.3988329999999998,
+  "vk_build_ms": 402.689
+}
+        4.75 real        21.73 user         1.60 sys
+           126992384  maximum resident set size
+           124092896  peak memory footprint
+== actions=4 threads=10
+{
+  "actions_in_bundle": 4,
+  "circuit_version": "FixedPostNu6_2",
+  "k": 11,
+  "orchard_crate": "0.17.0",
+  "pk_build_ms": 799.794041,
+  "proof_bytes": 11808,
+  "prove_ms_all": [
+    1547.687292,
+    1227.3024169999999,
+    1154.0784580000002,
+    1128.206875,
+    1137.215042
+  ],
+  "prove_ms_median": 1154.0784580000002,
+  "verify_ms_median": 2.930125,
+  "vk_build_ms": 401.90225000000004
+}
+        7.43 real        38.94 user         2.65 sys
+           176996352  maximum resident set size
+           175981048  peak memory footprint
+  "proof_bytes": 7264,
+  "prove_ms_median": 2250.6982089999997,
+  "verify_ms_median": 7.460042,
+        8.93 real         8.71 user         0.08 sys
+           118636544  maximum resident set size

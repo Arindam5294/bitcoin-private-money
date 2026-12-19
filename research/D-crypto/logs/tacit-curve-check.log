@@ -1,0 +1,6 @@
+# Tacit KZG curve check (D), 2026-12-16
+repo: https://github.com/z0r0z/tacit  commit 8c3647f59560e260929e4e97644e0109af25a872 (2026-12-16T08:34:41+08:00), git clone --depth 1
+SPEC.md:91-99  "### 2.1 Curves and generators" ... "**BabyJubJub** over BN254's scalar field is used by the swap-batch circuit (§2.8) and the Bitcoin-native shielded pool (§3.10)."
+SPEC.md:213-214 "**Bitcoin shielded pool.** Needs no ceremony. Its circuit is Halo2 with KZG commitments over the pinned Hermez `pot18` powers of tau, with keys derived deterministically from those params and the circuit."
+SPEC.md:462 "**Proof.** One Halo2-KZG circuit over Hermez `pot18` (§2.8), specified by `spend.circom`, a join-split with two input and three output slots over the depth-32 Poseidon tree."
+=> Hermez powersOfTau28_hez is a BN254 ceremony, so Tacit's Halo2-KZG runs on BN254 (bn256) [CODE/TEAM]; inside-circuit keys on BabyJubJub over BN254 Fr.

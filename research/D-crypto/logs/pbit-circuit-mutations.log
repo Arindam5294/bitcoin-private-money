@@ -1,0 +1,29 @@
+   Compiling pbit-core v0.0.1 (crates/pbit-core)
+   Compiling pbit-circuit v0.0.1 (crates/pbit-circuit)
+    Finished `release` profile [optimized] target(s) in 18.63s
+     Running unittests src/lib.rs (target/release/build/pbit-circuit/cb2c279dac3dfde5/out/pbit_circuit-cb2c279dac3dfde5)
+
+running 19 tests
+test tests::input_bits_field_helpers ... ok
+test tests::gadget_matches_native_poseidon ... ok
+test tests::same_note_twice_is_unsatisfiable_c13 ... ok
+test tests::mutation_c4_membership_is_detected ... ok
+test tests::vk_encoding_and_id ... ok
+test tests::mutation_c13_distinct_nullifiers_is_detected ... ok
+test tests::mutation_c14_non_vacuity_is_detected ... ok
+test tests::mutation_c11_asset_reveal_is_detected ... ok
+test vectors::groth16_vectors_verify ... ok
+test tests::mutation_without_output_range_check_is_detected ... ok
+test vectors::primitive_vectors_match_files ... ok
+test tests::pk_roundtrip ... ok
+test tests::wrap_to_r_minus_100_is_rejected ... ok
+test tests::zero_value_record_is_unsatisfiable_c14 ... ok
+test tests::snarkjs_exports_are_well_formed ... ok
+test tests::malformed_proof_points_are_rejected ... ok
+test tests::wrong_relation_or_key_is_rejected ... ok
+test tests::scenario_proves_and_verifies ... ok
+test tests::each_tampered_public_input_is_rejected ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 8.09s
+
+PATH=$HOME/.cargo/bin:$PATH cargo test --release -p pbit-circuit --lib  2>&1  70.14s user 6.47s system 283% cpu 27.065 total

@@ -1,0 +1,49 @@
+id,sistema,curva_campo,circuito,metrica,valore,unita,condizioni,fonte_log,tipo
+m01,arkworks ark-groth16 0.6.0,BLS12-381 Fr,R_transfer v0 base (relation-draft C1-C12),vincoli_R1CS,18833,vincoli,"Poseidon tag-in-capacity, depth 32, 2x2",logs/ark-bls12-381-all.log,REPL
+m02,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0 base,setup_single_party,294,ms,"M4 10 core, rayon 10 thread, NON e' una cerimonia",logs/ark-bls12-381-all.log,REPL
+m03,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0 base,proving_key_compresso,6111216,byte,CanonicalSerialize Compress::Yes,logs/ark-bls12-381-all.log,REPL
+m04,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0 base,proving_key_non_compresso,12222384,byte,Compress::No,logs/ark-bls12-381-all.log,REPL
+m05,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0 base,vk_compressa,824,byte,9 input pubblici (344+48*10),logs/ark-bls12-381-all.log,REPL
+m06,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0 base,prova_compressa,192,byte,A(48)+B(96)+C(48),logs/ark-bls12-381-all.log,REPL
+m07,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0 base,prova_mediana_10thread,287-298,ms,"mediana; 3-7 campioni per run; include sintesi testimone",logs/ark-bls12-381-prove-threads.log,REPL
+m08,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0 base,prova_mediana_1thread,951,ms,RAYON_NUM_THREADS=1 (3 campioni),logs/ark-bls12-381-prove-threads.log,REPL
+m09,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0 base,RSS_picco_prova,141,MB,processo prove-only (caricamento pk incluso),logs/ark-bls12-381-prove-threads.log,REPL
+m10,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0 base,verifica_mediana,1.39,ms,"VK preparata, 60 campioni",logs/ark-bls12-381-verify.log,REPL
+m11,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0 base,RSS_picco_verifica,17,MB,processo verify-only,logs/ark-bls12-381-verify.log,REPL
+m12,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0 base,input_pubblico_alterato_rifiutato,27/27,casi,"9 input x 3 tx",logs/ark-bls12-381-verify.log,REPL
+m13,snarkjs 0.8.0 (JS),BLS12-381,prove arkworks di R_transfer v0,verifica_indipendente,3/3 OK; alterato e nf+r rifiutati,esito,conversione JSON scritta da D,logs/snarkjs-verify-ark-bls12-381.log,REPL
+m14,orchard 0.17.0 / halo2_proofs 0.4.2,Pasta (IPA),Orchard Action FixedPostNu6_2 x2,prova,7264,byte,2 azioni = 2 spese + 2 output,logs/orchard-halo2-bench.log,REPL
+m15,orchard 0.17.0 / halo2_proofs 0.4.2,Pasta (IPA),Orchard Action x2,prova_mediana_10thread,702,ms,5 campioni,logs/orchard-halo2-bench.log,REPL
+m16,orchard 0.17.0 / halo2_proofs 0.4.2,Pasta (IPA),Orchard Action x2,prova_mediana_1thread,2251,ms,3 campioni,logs/orchard-halo2-bench.log,REPL
+m17,orchard 0.17.0 / halo2_proofs 0.4.2,Pasta (IPA),Orchard Action x2,verifica_mediana,3.4,ms,10 campioni,logs/orchard-halo2-bench.log,REPL
+m18,orchard 0.17.0 / halo2_proofs 0.4.2,Pasta (IPA),Orchard Action x2,keygen_pk_deterministico,610,ms,nessun setup,logs/orchard-halo2-bench.log,REPL
+m19,orchard 0.17.0 / halo2_proofs 0.4.2,Pasta (IPA),Orchard Action x2,RSS_picco,127,MB,processo intero,logs/orchard-halo2-bench.log,REPL
+m20,orchard 0.17.0 / halo2_proofs 0.4.2,Pasta (IPA),Orchard Action x4,prova,11808,byte,4 azioni,logs/orchard-halo2-bench.log,REPL
+m21,circom 2.2.3 --O2,BN254 (ESCLUSA),transfer2x2 (tag come input),vincoli_R1CS,19114,vincoli,solo misura strutturale,logs/constraint-counts-O2.log,REPL
+m22,circom 2.2.3 --O2,BN254 (ESCLUSA),transfer2x2_ve (cifratura verificata BabyJubJub),vincoli_R1CS,27486,vincoli,+8372 (+43.8%) rispetto a base,logs/constraint-counts-O2.log,REPL
+m23,circom 2.2.3 --O2,BN254 (ESCLUSA),merkle32 Poseidon(2),vincoli_R1CS,7744,vincoli,242 per livello,logs/constraint-counts-O2.log,REPL
+m24,circom 2.2.3 --O2,BN254 (ESCLUSA),Poseidon(2/3/4/6),vincoli_R1CS,240/261/297/354,vincoli,circomlib 2.0.5,logs/constraint-counts-O2.log,REPL
+m25,snarkjs 0.8.0,BN254 (ESCLUSA),transfer2x2,zkey_groth16,13360012,byte,formato snarkjs,logs/bn254-groth16-setup.log,REPL
+m26,libsecp256k1 (crate secp256k1 0.31),secp256k1,scansione,ECDH_per_output,16.1-16.8,us,1 thread M4 20000 campioni,logs/scan-bench.log,REPL
+m27,ark-ed-on-bls12-381 0.6.0,Jubjub,scansione,moltiplicazione_base_variabile,51.6-61.7,us,1 thread M4 20000 campioni,logs/scan-bench.log,REPL
+m28,chacha20poly1305 0.10,-,scansione,decifratura_89B,0.32-0.33,us,1 thread M4,logs/scan-bench.log,REPL
+m29,arkworks ark-ff 0.6.0,BLS12-381 Fr,codifica x+r,from_le_bytes_mod_order / deserialize_compressed,"riduce a x / Err(InvalidData)",esito,test examples/canon.rs,logs/ark-canonical-encoding.log,REPL
+m30,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0,deserializzazione_prova_con_validazione,0.165,ms,"on-curve+sottogruppo, 1 thread, 300 campioni",logs/groth16-batch-verify.log,REPL
+m31,arkworks ark-groth16 0.6.0,BLS12-381,R_transfer v0,verifica_singola_scomposta,"0.54 prepare_inputs + 0.77 pairing = 1.31",ms,1 thread,logs/groth16-batch-verify.log,REPL
+m32,arkworks 0.6 (codice D: combinazione lineare casuale),BLS12-381,R_transfer v0,verifica_batch_per_prova,"n=8 0.43; n=64 0.27; n=668 0.244 (1 thread); n=668 0.140 (10 thread)",ms,"input pubblici aggregati prima della MSM; 1 prova alterata nel batch -> rifiuto in tutti i casi",logs/groth16-batch-verify.log,REPL
+m33,pbit-circuit (arkworks 0.6) R_transfer v0.1,BLS12-381,2 in / 3 out C1-C14,vincoli_R1CS,19479,vincoli,"seconda ondata; +646 rispetto a v0 (terzo output, C13, C14)",logs/pbit-circuit-measure.log,REPL
+m34,pbit-circuit R_transfer v0.1,BLS12-381,2 in / 3 out,setup_insecure_single_party,"321 (10 thread) / 1160 (1 thread)",ms,deterministico dal seed; NON e' una cerimonia,logs/pbit-circuit-measure.log,REPL
+m35,pbit-circuit R_transfer v0.1,BLS12-381,2 in / 3 out,proving_key,"6266736 compresso / 12533424 non compresso",byte,,logs/pbit-circuit-measure.log,REPL
+m36,pbit-circuit R_transfer v0.1,BLS12-381,2 in / 3 out,vk,872,byte,"344 + 48*11; vk_id 315ce2ed...208b",logs/pbit-circuit-measure.log,REPL
+m37,pbit-circuit R_transfer v0.1,BLS12-381,2 in / 3 out,prove_mediana,"560 (10 thread) / 1062 (1 thread)",ms,"10 campioni; include controllo nativo + verifica di soddisfacibilita' dei vincoli + prova",logs/pbit-circuit-measure.log,REPL
+m38,pbit-circuit R_transfer v0.1,BLS12-381,2 in / 3 out,verify_mediana,"1.72 (10 thread) / 1.47 (1 thread)",ms,"100 campioni; include decodifica con controllo di sottogruppo e punto all'infinito",logs/pbit-circuit-measure.log,REPL
+m39,pbit-circuit R_transfer v0.1,BLS12-381,2 in / 3 out,batch_verify_per_prova,"n=8 0.55/0.59; n=64 0.34/0.43; n=668 0.31/0.40 (10/1 thread)",ms,include decodifica stretta di ogni prova,logs/pbit-circuit-measure.log,REPL
+m40,pbit-circuit R_transfer v0.1,BLS12-381,2 in / 3 out,RSS_picco_processo_misure,184,MB,"setup + 10 prove + verifiche, 10 thread",logs/pbit-circuit-measure.log,REPL
+m41,snarkjs 0.8.0 (JS),BLS12-381,vectors/crypto/groth16.json,verifica_indipendente,"3/3 OK; cm_0+1 rifiutato",esito,,logs/snarkjs-verify-vectors-groth16.log,REPL
+m42,pbit-e2 (crate di ricerca) R_transfer v0.2-E2,BLS12-381 + Jubjub,2 in / 3 out + cifratura verificata,vincoli_R1CS,33823,vincoli,"+14344 (+73.6%) rispetto a v0.1 (19479)",logs/e2-vs-v01-interleaved.log,REPL
+m43,pbit-e2 R_transfer v0.2-E2,BLS12-381 + Jubjub,idem,input_pubblici / vk / pk,"18 / 1256 B / 11283360 B",-,"v0.1: 10 / 872 B / 6266736 B",logs/e2-vs-v01-interleaved.log,REPL
+m44,pbit-e2 R_transfer v0.2-E2,BLS12-381 + Jubjub,idem,prove_mediana_con_controlli,"1716 (1 thread, loadavg 7.7) / 1240-1258 (10 thread, loadavg 18)",ms,"misure interlacciate con v0.1: v0.1 = 1023 (1 thr) / 534-771 (10 thr); rapporto 1.7x (1 thr)",logs/e2-vs-v01-interleaved.log,REPL
+m45,pbit-e2 R_transfer v0.2-E2,BLS12-381 + Jubjub,idem,verify_mediana,"2.12 (1 thread)",ms,"VK preparata una volta + decodifica stretta; v0.1 1.42 ms nello stesso round (loadavg 7.7)",logs/e2-vs-v01-interleaved.log,REPL
+m46,pbit-e2 R_transfer v0.2-E2,BLS12-381 + Jubjub,idem,scansione_per_record,"destinatario 427 / non destinatario 332 (1 thread)",us,"1 moltiplicazione Jubjub + Poseidon nativo arkworks; E1 = ~17.5 us; carico alto",logs/e2-vs-v01-interleaved.log,REPL
+m47,pbit-e2 R_transfer v0.2-E2,-,record TRANSFER,byte_e_vB,"588 B; 148.7 vB marginali; 435.0 vB autopubblicazione","B/vB","v0.1: 664 B, 167.7, 454.0 (modello misurato di E: 167.72 marginali + 286.28 fissi; witness 1 WU/B)",logs/e2-measure.log,INF
+m48,pbit-e2 dopo REVIEW-of-E2 (E2-1..E2-3),BLS12-381 + Jubjub,2 in / 3 out + cifratura verificata,vincoli / pk / prove / verify / scansione,"35081 / 11584800 B / 1746 ms (1 thr) / 2.13 ms / 338-432 us",-,"interlacciato con v0.1 (1022 ms, 1.47 ms) a loadavg 12.8; sostituisce m42-m46",logs/e2-v2-vs-v01-interleaved.log,REPL

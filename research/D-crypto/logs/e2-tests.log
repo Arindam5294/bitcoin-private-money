@@ -1,0 +1,31 @@
+    Finished `release` profile [optimized] target(s) in 0.20s
+     Running unittests src/lib.rs (target/release/build/pbit-e2/2af30cb7c313e33d/out/pbit_e2-2af30cb7c313e33d)
+
+running 5 tests
+test tests::tags_match_pbit_core_and_base_has_prime_order ... ok
+test tests::non_recipient_never_decrypts ... ok
+Constraint trace requires `ConstraintLayer`
+test tests::mismatched_auth_and_key_is_unspendable ... ok
+Constraint trace requires `ConstraintLayer`
+Constraint trace requires `ConstraintLayer`
+rejected: ct of Bob's output encrypts 38 instead of 37
+Constraint trace requires `ConstraintLayer`
+Constraint trace requires `ConstraintLayer`
+rejected: ct of Bob's output encrypted to Eve's key (owner still binds Bob's key)
+Constraint trace requires `ConstraintLayer`
+test tests::scenario_and_restore_from_seed ... ok
+Constraint trace requires `ConstraintLayer`
+rejected: ct with a wrong rcm (note unopenable)
+Constraint trace requires `ConstraintLayer`
+Constraint trace requires `ConstraintLayer`
+rejected: random ciphertext
+Constraint trace requires `ConstraintLayer`
+Constraint trace requires `ConstraintLayer`
+rejected: epk not equal to [esk]B
+Constraint trace requires `ConstraintLayer`
+Constraint trace requires `ConstraintLayer`
+rejected: Eve's key in the witness for output 0 (prover swaps the recipient key)
+test tests::inconsistent_ciphertext_cannot_be_proven ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 19.71s
+

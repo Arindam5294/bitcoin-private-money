@@ -1,0 +1,59 @@
+Constraint trace requires `ConstraintLayer`
+{
+  "inflation_witness_unsatisfied": true,
+  "ledger_nullifier_present_for_replay_check": true,
+  "num_constraints": 18833,
+  "num_instance_vars": 10,
+  "num_witness_vars": 18898,
+  "pk_bytes_compressed": 6111216,
+  "pk_bytes_uncompressed": 12222384,
+  "pk_load_ms": 10.727791999999999,
+  "poseidon_param_gen_ms": 9.6415,
+  "proof_bytes_compressed": 192,
+  "proof_bytes_uncompressed": 384,
+  "prove_ms_all": [
+    289.605166,
+    314.52599999999995,
+    308.225167,
+    297.454167,
+    290.391167,
+    297.848292,
+    325.735333
+  ],
+  "prove_ms_median": 297.848292,
+  "rayon_threads": 10,
+  "scenario_final_values": {
+    "alice_change": 63,
+    "bob_change": 25,
+    "carla": 12
+  },
+  "setup_ms": 293.951625,
+  "tx0_foreign_proof_rejected": true,
+  "tx0_tampered_public_rejected": "9/9",
+  "tx1_foreign_proof_rejected": true,
+  "tx1_tampered_public_rejected": "9/9",
+  "tx2_foreign_proof_rejected": true,
+  "tx2_tampered_public_rejected": "9/9",
+  "verify_ms_median": 1.3934170000000001,
+  "verify_ok_all_txs": true,
+  "vk_bytes_compressed": 824,
+  "vk_bytes_uncompressed": 1640
+}
+        3.59 real        14.79 user         3.26 sys
+           199311360  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               38298  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+              379771  involuntary context switches
+        204453646850  instructions retired
+         59583783303  cycles elapsed
+           174244488  peak memory footprint

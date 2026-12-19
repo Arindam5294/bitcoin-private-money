@@ -1,0 +1,10 @@
+  "inflation_witness_unsatisfied": true,
+  "tx0_foreign_proof_rejected": true,
+  "tx0_tampered_public_rejected": "9/9",
+  "tx1_foreign_proof_rejected": true,
+  "tx1_tampered_public_rejected": "9/9",
+  "tx2_foreign_proof_rejected": true,
+  "tx2_tampered_public_rejected": "9/9",
+  "verify_ms_median": 1.3850419999999999,
+        0.39 real         0.36 user         1.45 sys
+            17088512  maximum resident set size
