@@ -1,0 +1,27 @@
+regtest node 'scenario-self' up: datadir=acceptance/results/scenario/self/regtest-node rpc=18506 p2p=18516
+[ok] Alice riceve 100 
+[ok] lettori Python e Rust concordi: dopo MINT altezze 9, diverse []
+[ok] Alice 63 / Bob 37 (63, 37, 0)
+[ok] lettori Python e Rust concordi: dopo Alice -> Bob altezze 13, diverse []
+[ok] saldi 63 / 25 / 12 (63, 25, 12)
+[ok] lettori Python e Rust concordi: dopo Bob -> Carla altezze 17, diverse []
+[ok] ripristino di Bob da zero: 25 
+[ok] record invalidi non alterano lo stato esiti ['V7_BATCH_FAILED', 'V1_FORMAT']
+[ok] lettori Python e Rust concordi: dopo record invalidi altezze 18, diverse []
+[ok] lettori Python e Rust concordi: dopo reorg di 2 blocchi altezze 19, diverse []
+[ok] saldi dopo la reorg (63, 25, 12)
+Traceback (most recent call last):
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "acceptance/scenario/run_scenario.py", line 281, in <module>
+    Scenario(ap.parse_args()).main()
+  File "acceptance/scenario/run_scenario.py", line 269, in main
+    self.once(m)
+  File "acceptance/scenario/run_scenario.py", line 181, in once
+    self.start(mode)
+  File "acceptance/scenario/run_scenario.py", line 88, in start
+    raise Fail("port %d busy: stop the node using it first" % self.a.rpcport)
+__main__.Fail: port 18506 busy: stop the node using it first
+python3 -m acceptance.scenario.run_scenario --mode both  23.31s user 7.29s system 257% cpu 11.877 total

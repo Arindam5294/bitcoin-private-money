@@ -1,0 +1,11 @@
+{
+ "network": "regtest",
+ "manifest_path": "acceptance/results/scenario/self/deploy/manifest.json",
+ "manifest_id": "6217711982eedf784e6232598d5b9c1756040dfaff9eb018a416f58ea7defb0d00000000",
+ "vk_path": "acceptance/results/scenario/self/deploy/vk.bin",
+ "pk_path": "acceptance/results/scenario/self/deploy/pk.bin",
+ "rpc_url": "http://127.0.0.1:18536",
+ "cookie_file": "acceptance/results/scenario/self/regtest-node/regtest/.cookie",
+ "core_wallet": "scenario",
+ "feerate_sat_vb": 2.0
+}

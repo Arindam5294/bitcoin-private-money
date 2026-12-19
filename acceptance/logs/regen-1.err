@@ -1,0 +1,6 @@
+t=2 done (0.1s): alg1=(True, 0) alg2=(True, None) alg3=(True, None) ref_rounds=(8,56)
+t=3 done (0.4s): alg1=(True, 0) alg2=(True, None) alg3=(True, None) ref_rounds=(8,56)
+t=4 done (0.9s): alg1=(True, 0) alg2=(True, None) alg3=(True, None) ref_rounds=(8,56)
+t=5 done (1.6s): alg1=(True, 0) alg2=(True, None) alg3=(True, None) ref_rounds=(8,56)
+t=6 done (2.8s): alg1=(True, 0) alg2=(True, None) alg3=(True, None) ref_rounds=(8,57)
+python3 -m acceptance.reader.regen_params --compare   2.81s user 0.04s system 99% cpu 2.874 total

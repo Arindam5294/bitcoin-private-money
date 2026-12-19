@@ -1,0 +1,42 @@
+{
+ "birth": 119,
+ "activation": 112,
+ "tip_before_fill": 133,
+ "tip": 1133,
+ "pruneblockchain_returned": 751,
+ "pruneheight": 752,
+ "record_heights": [
+  120,
+  127
+ ],
+ "envelope_leaf_bytes_with_records": 1506,
+ "missing_heights": [
+  119,
+  751
+ ],
+ "n_missing_blocks_from_birth": 633,
+ "bytes_missing_from_birth": 159948,
+ "bytes_of_blocks_with_records": 2836,
+ "getblock_on_pruned": "error code: -1\nerror message:\nBlock not available (pruned data)",
+ "already_synced_alice_balance": 63,
+ "bob_restore": {
+  "rc": 0,
+  "out": "Wallet restored in acceptance/results/extra/t23-pruned/home-bob. Run `pbit sync` to find your funds (scanning from block 119)."
+ },
+ "bob_sync_after_restore": {
+  "rc": 1,
+  "out": "Error: the ledger has no blocks yet (chain below the activation height?)"
+ },
+ "bob_balance_after_restore": {
+  "rc": 0,
+  "out": "Not synced yet. Run `pbit sync`."
+ },
+ "b_ledger_fresh": {
+  "rc": 1,
+  "out": "Error: chain below the start height"
+ },
+ "f_reader_fresh": {
+  "rc": 3,
+  "out": "HALT at height 111: height 112 (3cb8458cde56180bfcef58c41c290e9ccb68a032eb7cbad1d881141cbd26fe07): block unavailable: getblock: {'code': -1, 'message': 'Block not available (pruned data)'}"
+ }
+}

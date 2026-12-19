@@ -1,0 +1,227 @@
+{
+ "mode": "self",
+ "rows": [
+  {
+   "step": "MINT 100 -> Alice (emittente, autopubblicato)",
+   "height": 125,
+   "results": [
+    "ACCEPTED"
+   ],
+   "reveal": "864b1ed3274ed2bcd6a5c9a2c9362780342f9b8f896e8b0a51a1e8e52c0a8916",
+   "commit": "32df9808ba19e35a061c5b95ab780fc844ceed927347361a7f9b978fa84a651d",
+   "commit_inputs": [
+    {
+     "outpoint": "7b94d80b08be3c7ce83cb859dd7062dfb3a613c285705c1eb7b613ae15d989e9:0",
+     "value": "1.0",
+     "owner": "issuer-btc",
+     "created_by_carrier_of": null
+    }
+   ],
+   "commit_outputs": [
+    {
+     "n": 0,
+     "value": "0.9999909",
+     "type": "witness_v1_taproot",
+     "owner": "issuer-btc"
+    },
+    {
+     "n": 1,
+     "value": "5.8e-06",
+     "type": "witness_v1_taproot",
+     "owner": "nobody-in-test"
+    }
+   ],
+   "reveal_outputs": [
+    {
+     "n": 0,
+     "value": "0.0",
+     "type": "nulldata",
+     "owner": "OP_RETURN"
+    }
+   ],
+   "reveal_n_inputs": 1
+  },
+  {
+   "step": "Alice -> Bob 37 (autopubblicato)",
+   "height": 132,
+   "results": [
+    "ACCEPTED"
+   ],
+   "reveal": "de6a990bc96b755e7fb0c55d7085615f23582fbe9c1baaf3b6ef55d01ba3a204",
+   "commit": "55cb7f6306ba3af5e644d6ae4d67d385e1278f468cd88fa0449823f77da9705b",
+   "commit_inputs": [
+    {
+     "outpoint": "48474d70355e3450b4f00282705bf250069e6edb1fd450385e8912f084c4d2b4:0",
+     "value": "1.0",
+     "owner": "alice-btc",
+     "created_by_carrier_of": null
+    }
+   ],
+   "commit_outputs": [
+    {
+     "n": 0,
+     "value": "0.99999126",
+     "type": "witness_v1_taproot",
+     "owner": "alice-btc"
+    },
+    {
+     "n": 1,
+     "value": "5.44e-06",
+     "type": "witness_v1_taproot",
+     "owner": "nobody-in-test"
+    }
+   ],
+   "reveal_outputs": [
+    {
+     "n": 0,
+     "value": "0.0",
+     "type": "nulldata",
+     "owner": "OP_RETURN"
+    }
+   ],
+   "reveal_n_inputs": 1
+  },
+  {
+   "step": "Bob -> Carla 12 (autopubblicato)",
+   "height": 139,
+   "results": [
+    "ACCEPTED"
+   ],
+   "reveal": "9fd54689fbe4c3e9af8ebd97145e4894cfc0956fc7bb086191c7c8c522049492",
+   "commit": "c2f4f720b9299f363d73d550ff1be39dd4f4021d9dda42628b19839d585b84d5",
+   "commit_inputs": [
+    {
+     "outpoint": "e502478188cf6ad3a144ca04cd7ac21b5307676e2990df7c949cb9c6d247731f:1",
+     "value": "1.0",
+     "owner": "bob-btc",
+     "created_by_carrier_of": null
+    }
+   ],
+   "commit_outputs": [
+    {
+     "n": 0,
+     "value": "0.99999126",
+     "type": "witness_v1_taproot",
+     "owner": "bob-btc"
+    },
+    {
+     "n": 1,
+     "value": "5.44e-06",
+     "type": "witness_v1_taproot",
+     "owner": "nobody-in-test"
+    }
+   ],
+   "reveal_outputs": [
+    {
+     "n": 0,
+     "value": "0.0",
+     "type": "nulldata",
+     "owner": "OP_RETURN"
+    }
+   ],
+   "reveal_n_inputs": 1
+  },
+  {
+   "step": "Bob ripubblica lo stesso record dal wallet dopo 1 conferma",
+   "height": 140,
+   "results": [
+    "V4_NF_SPENT"
+   ],
+   "reveal": "c5e3164d723d3b83da0d3c56cc105f4c20dbfcbc2b3684a37f7acb9bd4ec6f43",
+   "commit": "77e22879489c8de96c3e876250794abbe6b189567821e47e98e50a0b98e131bd",
+   "commit_inputs": [
+    {
+     "outpoint": "c2f4f720b9299f363d73d550ff1be39dd4f4021d9dda42628b19839d585b84d5:0",
+     "value": "0.99999126",
+     "owner": "bob-btc",
+     "created_by_carrier_of": "Bob -> Carla 12 (autopubblicato)"
+    }
+   ],
+   "commit_outputs": [
+    {
+     "n": 0,
+     "value": "0.99998272",
+     "type": "witness_v1_taproot",
+     "owner": "bob-btc"
+    },
+    {
+     "n": 1,
+     "value": "5.44e-06",
+     "type": "witness_v1_taproot",
+     "owner": "nobody-in-test"
+    }
+   ],
+   "reveal_outputs": [
+    {
+     "n": 0,
+     "value": "0.0",
+     "type": "nulldata",
+     "owner": "OP_RETURN"
+    }
+   ],
+   "reveal_n_inputs": 1
+  }
+ ],
+ "observer_links": [
+  {
+   "from": "Bob -> Carla 12 (autopubblicato)",
+   "to": "Bob ripubblica lo stesso record dal wallet dopo 1 conferma",
+   "via": "c2f4f720b9299f363d73d550ff1be39dd4f4021d9dda42628b19839d585b84d5:0",
+   "owner": "bob-btc"
+  }
+ ],
+ "summary": [
+  {
+   "step": "MINT 100 -> Alice (emittente, autopubblicato)",
+   "results": [
+    "ACCEPTED"
+   ],
+   "funded_by": [
+    "issuer-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "issuer-btc"
+   ]
+  },
+  {
+   "step": "Alice -> Bob 37 (autopubblicato)",
+   "results": [
+    "ACCEPTED"
+   ],
+   "funded_by": [
+    "alice-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "alice-btc"
+   ]
+  },
+  {
+   "step": "Bob -> Carla 12 (autopubblicato)",
+   "results": [
+    "ACCEPTED"
+   ],
+   "funded_by": [
+    "bob-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "bob-btc"
+   ]
+  },
+  {
+   "step": "Bob ripubblica lo stesso record dal wallet dopo 1 conferma",
+   "results": [
+    "V4_NF_SPENT"
+   ],
+   "funded_by": [
+    "bob-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "bob-btc"
+   ]
+  }
+ ]
+}

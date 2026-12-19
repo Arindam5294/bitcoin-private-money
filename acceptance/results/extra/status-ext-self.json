@@ -1,0 +1,175 @@
+{
+ "mode": "self",
+ "steps": [
+  {
+   "step": "T21 vk ricostruito dalla catena (872 B, application/octet-stream)",
+   "result": "ok",
+   "detail": ""
+  },
+  {
+   "step": "T21 params ricostruito dalla catena (137279 B, application/json)",
+   "result": "ok",
+   "detail": ""
+  },
+  {
+   "step": "T21 spec ricostruito dalla catena (28266 B, text/markdown;charset=utf-8)",
+   "result": "ok",
+   "detail": ""
+  },
+  {
+   "step": "T21 manifest ricostruito dalla catena (791 B, application/json)",
+   "result": "ok",
+   "detail": ""
+  },
+  {
+   "step": "T21 pin vk_sha256 del manifest = SHA256 della VK inscritta",
+   "result": "ok",
+   "detail": ""
+  },
+  {
+   "step": "T21 vk_inscription del manifest = id reale della VK",
+   "result": "ok",
+   "detail": ""
+  },
+  {
+   "step": "T21 pin poseidon_params_sha256 = SHA256 dei parametri inscritti",
+   "result": "ok",
+   "detail": ""
+  },
+  {
+   "step": "T21 pin spec_sha256 = SHA256 della spec inscritta",
+   "result": "ok",
+   "detail": ""
+  },
+  {
+   "step": "Alice riceve 100 (manifest inscritto, id reale)",
+   "result": "ok",
+   "detail": ""
+  },
+  {
+   "step": "lettori Python e Rust concordi: dopo MINT",
+   "result": "ok",
+   "detail": "altezze 15, diverse []"
+  },
+  {
+   "step": "Alice 63 / Bob 37",
+   "result": "ok",
+   "detail": "(63, 37, 0)"
+  },
+  {
+   "step": "lettori Python e Rust concordi: dopo Alice -> Bob",
+   "result": "ok",
+   "detail": "altezze 22, diverse []"
+  },
+  {
+   "step": "Bob ripubblica lo stesso record dal wallet dopo 1 conferma: saldi invariati",
+   "result": "ok",
+   "detail": "rc=0 esiti=['V4_NF_SPENT'] saldi=(63, 25, 12)"
+  },
+  {
+   "step": "lettori Python e Rust concordi: dopo Bob ripubblica lo stesso record dal wallet dopo 1 conferma",
+   "result": "ok",
+   "detail": "altezze 30, diverse []"
+  },
+  {
+   "step": "T15 analisi delle portanti (4 portanti, 1 collegamenti)",
+   "result": "ok",
+   "detail": ""
+  }
+ ],
+ "deployment": {
+  "manifest_sha256": "b6a38bbc381202b0bc57a8120c57e7d88582674ade23a913e6dc947d50203391",
+  "vk_id": "ab18e617c69f757331745da3f3f45c1f6e11e78ef5af1081576a5bf545bc23c8",
+  "activation": 117,
+  "manifest_id_hex": "258427eac417ee5c226d815b939f0f4376cbb92b5b54def296de0afa0206d47e00000000",
+  "inscriptions": {
+   "vk": "50090c6116d2f700d2981f1102bfcf631c8afc5bf206ecb4bff969d7ef185bcdi0",
+   "params": "52bff3af36deedb77282763bc073969345156eb2d21a813ca7110dcb57fc7618i0",
+   "spec": "d2cbdac434b1c1219ede701042d73deff5f48ee5f58bbdbf01d7df1dfa538debi0",
+   "manifest": "7ed40602fa0ade96f2de545b2bb9cb76430f9f935b816d225cee17c4ea278425i0"
+  }
+ },
+ "wallet_republish": [
+  {
+   "label": "Bob ripubblica lo stesso record dal wallet dopo 1 conferma",
+   "history_before": [
+    "block     132  received                   37   tx de6a990bc96b755e7fb0c55d7085615f23582fbe9c1baaf3b6ef55d01ba3a204",
+    "waiting #0    sent                       12   to pbrt1qp6g2nk\u2026mhhg5r  [published; valid until block 282]"
+   ],
+   "rc": 0,
+   "stdout": " yourself pays the Bitcoin fee from your own Bitcoin wallet. Anyone can see that this payment came from that wallet. Use a relayer to avoid this.\nPublished payment #0. Bitcoin transactions: commit 77e22879489c8de96c3e876250794abbe6b189567821e47e98e50a0b98e131bd, reveal c5e3164d723d3b83da0d3c56cc105f4c20dbfcbc2b3684a37f7acb9bd4ec6f43.\nIt counts as confirmed after 6 blocks; run `pbit sync` to check.",
+   "stderr": "",
+   "f_results": [
+    "V4_NF_SPENT"
+   ],
+   "balances": [
+    63,
+    25,
+    12
+   ]
+  }
+ ],
+ "t15_summary": [
+  {
+   "step": "MINT 100 -> Alice (emittente, autopubblicato)",
+   "results": [
+    "ACCEPTED"
+   ],
+   "funded_by": [
+    "issuer-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "issuer-btc"
+   ]
+  },
+  {
+   "step": "Alice -> Bob 37 (autopubblicato)",
+   "results": [
+    "ACCEPTED"
+   ],
+   "funded_by": [
+    "alice-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "alice-btc"
+   ]
+  },
+  {
+   "step": "Bob -> Carla 12 (autopubblicato)",
+   "results": [
+    "ACCEPTED"
+   ],
+   "funded_by": [
+    "bob-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "bob-btc"
+   ]
+  },
+  {
+   "step": "Bob ripubblica lo stesso record dal wallet dopo 1 conferma",
+   "results": [
+    "V4_NF_SPENT"
+   ],
+   "funded_by": [
+    "bob-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "bob-btc"
+   ]
+  }
+ ],
+ "t15_links": [
+  {
+   "from": "Bob -> Carla 12 (autopubblicato)",
+   "to": "Bob ripubblica lo stesso record dal wallet dopo 1 conferma",
+   "via": "c2f4f720b9299f363d73d550ff1be39dd4f4021d9dda42628b19839d585b84d5:0",
+   "owner": "bob-btc"
+  }
+ ],
+ "result": "ok"
+}

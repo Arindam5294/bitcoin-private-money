@@ -1,0 +1,13 @@
+regtest node 'scenario-self' up: datadir=acceptance/results/scenario/self/regtest-node rpc=18506 p2p=18516
+[ok] Alice riceve 100 
+[ok] lettori Python e Rust concordi: dopo MINT altezze 9, diverse []
+[ok] Alice 63 / Bob 37 (63, 37, 0)
+[ok] lettori Python e Rust concordi: dopo Alice -> Bob altezze 13, diverse []
+[ok] saldi 63 / 25 / 12 (63, 25, 12)
+[ok] lettori Python e Rust concordi: dopo Bob -> Carla altezze 17, diverse []
+[ok] ripristino di Bob da zero: 25 
+[ok] record invalidi non alterano lo stato esiti ['V7_BATCH_FAILED', 'V1_FORMAT']
+[ok] lettori Python e Rust concordi: dopo record invalidi altezze 18, diverse []
+[ok] lettori Python e Rust concordi: dopo reorg di 2 blocchi altezze 19, diverse []
+[ok] saldi dopo la reorg (63, 25, 12)
+python3 -m acceptance.scenario.run_scenario --mode self  23.01s user 6.65s system 210% cpu 14.070 total

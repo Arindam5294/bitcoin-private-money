@@ -1,0 +1,18 @@
+.regtest-F/
+tools/target/
+results/scenario/*/regtest-node/
+results/scenario/*/deploy/pk.bin
+__pycache__/
+tools/target-ws/
+tools/ws07/
+# wallet and relayer state directories hold test seeds: never commit them
+results/scenario/*/home-*/
+results/scenario/*/relayer-state/
+results/extra/*/home-*/
+results/extra/*/relayer*-state/
+results/extra/*/regtest-node/
+results/extra/*/ord-data/
+results/extra/*/deploy/pk.bin
+results/T19-T34/*.state*
+tools/ws08/
+tools/target-ws08/

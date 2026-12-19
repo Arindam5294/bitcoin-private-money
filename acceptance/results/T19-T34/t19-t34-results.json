@@ -1,0 +1,175 @@
+{
+ "manifest": {
+  "activation_height": 362,
+  "anchor_window": 2016,
+  "min_carrier_feerate": 1,
+  "asset": {
+   "decimals": 0,
+   "issuer_xonly": "c11bc379e7422f9533b4c720d957aa569a38c6fe92710a839a52056afc664928",
+   "name": "PBIT-TEST",
+   "supply_cap": 21000000
+  },
+  "network": "regtest",
+  "poseidon_params_sha256": "91c01eee2d3f1df5e8707c90eba17a0a952a9a39df3d49889ad1413f8cd6e4bb",
+  "protocol": "PBIT",
+  "spec_sha256": "",
+  "version": 0,
+  "vks": [
+   {
+    "index": 0,
+    "system": "TEST-ONLY trapdoor VK (F)",
+    "vk_sha256": "cb49458357a739d9f94c82b462e377667cf29b01f0d389a8c856289cd91982fc",
+    "vk_inscription": "",
+    "pk_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   }
+  ]
+ },
+ "manifest_id": "2bed00ae4c1de4be399b993caf23a7fa9a579fcb89dc40f4699fe753533febdci0",
+ "n_records": 100,
+ "reps": 3,
+ "load_avg_at_start": [
+  17.16357421875,
+  30.3125,
+  32.4892578125
+ ],
+ "t19": {
+  "empty_block": {
+   "height": 364,
+   "b_cpu_s": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "b_cpu_median_s": 0.01,
+   "b_wall_s": [
+    0.01,
+    0.01,
+    0.01
+   ],
+   "b_verbose_last_line": [
+    "{\"applied\":1,\"digest\":\"040da70458bd9fed1c367f0e4d2d86a882561cd97fea96f6f027aab35d6c2313\",\"halted\":null,\"hash\":\"0c0abbae3948c315121d683a32c753d4b577276d354bce2015bafdf84ee00f0a\",\"rolled_back\":0,\"tip\":364}"
+   ],
+   "f_python_wall_s": 0.0,
+   "f_results": {},
+   "load_avg": [
+    17.16357421875,
+    30.3125,
+    32.4892578125
+   ],
+   "reveal_vsize_total": 0,
+   "n_records": 0,
+   "block": "0c0abbae3948c315121d683a32c753d4b577276d354bce2015bafdf84ee00f0a"
+  },
+  "batch_one_envelope": {
+   "height": 366,
+   "b_cpu_s": [
+    0.09,
+    0.1,
+    0.09
+   ],
+   "b_cpu_median_s": 0.09,
+   "b_wall_s": [
+    0.08,
+    0.08,
+    0.08
+   ],
+   "b_verbose_last_line": [
+    "{\"applied\":2,\"digest\":\"d9c805fee76252d1aee42006fb32e0a6b84129371784dff4456fe0d19eaaa0ca\",\"halted\":null,\"hash\":\"5bb2aa32599e4f43747ed7f1adaa62ef702da8f7c4bd6951e326e778fe350dc3\",\"rolled_back\":0,\"tip\":366}"
+   ],
+   "f_python_wall_s": 2.71,
+   "f_results": {
+    "V7_BATCH_FAILED": 100
+   },
+   "load_avg": [
+    16.109375,
+    29.87548828125,
+    32.322265625
+   ],
+   "layout": "1 carrier, 1 envelope, 100 records (one batch)",
+   "n_records": 100,
+   "carriers": 1,
+   "reveal_vsize_total": 16892,
+   "reveal_weight_total": 67566,
+   "fee_sat": 16892,
+   "block": "5bb2aa32599e4f43747ed7f1adaa62ef702da8f7c4bd6951e326e778fe350dc3",
+   "b_cpu_minus_empty_s": 0.08,
+   "b_us_per_record": 800.0,
+   "b_us_per_vB": 4.74,
+   "threshold_us_per_vB": 10,
+   "verdict": "entro la soglia"
+  },
+  "individual_many_carriers": {
+   "height": 368,
+   "b_cpu_s": [
+    0.75,
+    0.89,
+    0.8300000000000001
+   ],
+   "b_cpu_median_s": 0.8300000000000001,
+   "b_wall_s": [
+    1.18,
+    1.44,
+    1.36
+   ],
+   "b_verbose_last_line": [
+    "{\"applied\":2,\"digest\":\"021f44f105f7350f20278adefec33fa3d9c109453005e752a1b9f9e6927bdb70\",\"halted\":null,\"hash\":\"7912ac31507be627c483a84c8c4804496742975f0bdabc1c5707569cbd354f71\",\"rolled_back\":0,\"tip\":368}"
+   ],
+   "f_python_wall_s": 15.44,
+   "f_results": {
+    "V7_BATCH_FAILED": 100
+   },
+   "load_avg": [
+    15.8017578125,
+    28.74755859375,
+    31.84716796875
+   ],
+   "layout": "100 carriers, 1 record each (n batches of 1)",
+   "n_records": 100,
+   "carriers": 100,
+   "reveal_vsize_total": 28800,
+   "reveal_weight_total": 115000,
+   "reveal_vsize_each": 288,
+   "block": "7912ac31507be627c483a84c8c4804496742975f0bdabc1c5707569cbd354f71",
+   "b_cpu_minus_empty_s": 0.82,
+   "b_us_per_record": 8200.0,
+   "b_us_per_vB": 28.47,
+   "threshold_us_per_vB": 10,
+   "verdict": "oltre la soglia"
+  }
+ },
+ "t34": {
+  "W": 2016,
+  "inclusion_height": 2384,
+  "edge": {
+   "anchor_height": 368,
+   "age": 2016,
+   "f_python": [
+    "ACCEPTED"
+   ],
+   "expected": [
+    "ACCEPTED"
+   ]
+  },
+  "too_old": {
+   "anchor_height": 367,
+   "age": 2017,
+   "f_python": [
+    "V3_ANCHOR_WINDOW"
+   ],
+   "expected": [
+    "V3_ANCHOR_WINDOW"
+   ]
+  },
+  "b_verbose_block_line": [
+   "2384 3eb8cc19f454f42bdf92ae87066ea40416633149954021f7523468ba663a7888 5a2c71d8ad732cbd81b2c66fdd992531c4b08f22ad04b826244a0cd8fe528e3c accepted=1 rejected=1"
+  ],
+  "readers_compared_heights": 2023,
+  "readers_differ_at": [],
+  "pass": true
+ },
+ "load_avg_at_end": [
+  12.7314453125,
+  27.43603515625,
+  31.32421875
+ ]
+}

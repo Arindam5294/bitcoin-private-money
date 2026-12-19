@@ -1,0 +1,42 @@
+Traceback (most recent call last):
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "acceptance/tests/run_live.py", line 365, in <module>
+    main()
+  File "acceptance/tests/run_live.py", line 352, in main
+    spec07_tests(H)
+  File "acceptance/tests/run_live.py", line 270, in spec07_tests
+    rpc.call("generateblock", H.addr, [ctxid, raw])
+  File "acceptance/reader/rpc.py", line 30, in call
+    raise RPCError("%s: %s" % (method, data["error"]))
+acceptance.reader.rpc.RPCError: generateblock: {'code': -25, 'message': 'TestBlockValidity failed: block-script-verify-flag-failed (Push value size limit exceeded), input 0 of fe6929f8049adff6667501d956e47f1c25941e649d45ca231a42e20623abf71d (wtxid e5d1c1c18a3047cd6ebd8ca05ca1b78238417549f1b9e09ccba868998ffe434c), spending 2a1503ca4eec6628a9e1a7bde2460fb6c3499e67aaab62fc15cac5ff93c0c14f:1'}
+L01    T24/T28    PASS core=(True, True, None) client=['ACCEPTED']
+L02    T24        PASS core=(True, True, None) client=['ACCEPTED']
+L03a   T01        PASS core=(True, True, None) client=['V2_PROOF_POINT']
+L03b   T01        PASS core=(True, True, None) client=['V7_BATCH_FAILED']
+L04    T04c       PASS core=(True, True, None) client=['V4_NF_EQUAL']
+L05    T04d       PASS core=(True, True, None) client=['V2_NONCANONICAL']
+L06    T04a/T10   PASS core=(True, True, None) client=['V4_NF_SPENT']
+L07    T04b/T31   PASS core=(True, True, None) client=['ACCEPTED', 'V4_NF_SPENT']
+L08    T31        PASS core=(True, True, None) client=['V7_BATCH_FAILED_BY_OTHER', 'V7_BATCH_FAILED']
+L09    T04b/T04e  PASS core=(True, True, None) client=['ACCEPTED', 'V4_NF_SPENT']
+L10    T30        PASS core=(True, True, None) client=['V-1_FEE_FLOOR']
+L11    T33        PASS core=(True, True, None) client=['V3_EXPIRED']
+L12    T34        PASS core=(True, True, None) client=['V3_ANCHOR_WINDOW']
+L13    T28        PASS core=(True, True, None) client=['V5_MINT_SIG']
+L14    T35        PASS core=(True, True, None) client=['V5_SUPPLY_CAP']
+L15a   T35        PASS core=(True, True, None) client=['V5_TURNSTILE']
+L15b   T35/T17    PASS core=(True, True, None) client=['ACCEPTED']
+L16a   T18        PASS core=(True, True, None) client=['ACCEPTED', 'ACCEPTED']
+L16b   T18        PASS core=(True, True, None) client=['ACCEPTED']
+L16c   T18        PASS core=(True, True, None) client=['V5_TURNSTILE']
+L17    T08        PASS core=(True, True, None) client=['V1_FORMAT', 'V1_UNKNOWN_KIND', 'V1_UNKNOWN_VK', 'V1_FORMAT']
+L17b   T08        PASS core=(True, True, None) client=['ENVELOPE_PAYLOAD:ENVELOPE_PAYLOAD: trailing bytes']
+L18    T26        PASS core=(False, True, 'mempool-script-verify-flag-failed (OP_SUCCESSx reserved for soft-fork upgrades)') client=['ENVELOPE:ENVELOPE: non-push opcode 0x50']
+L19    T08b       PASS core=(False, False, 'mempool-script-verify-flag-failed (Push value size limit exceeded)') client=[]
+L20    T08        PASS core=(True, True, None) client=['ENVELOPE:ENVELOPE: non-minimal PUSHDATA1']
+L21    T32/T07b   PASS core=(True, True, None) client=['V7_BATCH_FAILED']
+L22    T09b       PASS core=(True, True, None) client=['V7_BATCH_FAILED']
+L24    T01/AT1    PASS core=(True, True, None) client=['ACCEPTED', 'V2_PROOF_POINT']

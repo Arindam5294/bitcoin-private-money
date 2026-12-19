@@ -1,0 +1,202 @@
+{
+  "F_constants_bytes": 45344,
+  "F_constants_sha256_le32": "266428b8906e9b28080190b993ca42546fd56aead166a4e61977139f53eea33e",
+  "comparison_with": {
+    "path": "params/poseidon-bls12-381-v0.json",
+    "status": "file not found"
+  },
+  "generated_utc": "2026-12-17T10:55:01Z",
+  "reference_script_sha256": "a451c8b8d8f1ba051c6825ace499591c29635241ef0da8e40a5e3de634ba8577",
+  "widths": {
+    "2": {
+      "algorithm_1": [
+        true,
+        0
+      ],
+      "algorithm_2": [
+        true,
+        null
+      ],
+      "algorithm_3": [
+        true,
+        null
+      ],
+      "charpoly_of_M^i_irreducible_i_1_to_2t": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "first_candidate_checks": {
+        "distinct": true,
+        "no_zero_sum": true
+      },
+      "first_candidate_passes_reference_tests": true,
+      "reference_round_numbers_M128_with_margin": {
+        "R_F": 8,
+        "R_P": 56
+      },
+      "spec_round_numbers": {
+        "R_F": 8,
+        "R_P": 56
+      },
+      "spec_vs_reference_rounds": "equal"
+    },
+    "3": {
+      "algorithm_1": [
+        true,
+        0
+      ],
+      "algorithm_2": [
+        true,
+        null
+      ],
+      "algorithm_3": [
+        true,
+        null
+      ],
+      "charpoly_of_M^i_irreducible_i_1_to_2t": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "first_candidate_checks": {
+        "distinct": true,
+        "no_zero_sum": true
+      },
+      "first_candidate_passes_reference_tests": true,
+      "reference_round_numbers_M128_with_margin": {
+        "R_F": 8,
+        "R_P": 56
+      },
+      "spec_round_numbers": {
+        "R_F": 8,
+        "R_P": 57
+      },
+      "spec_vs_reference_rounds": "DIFFERENT"
+    },
+    "4": {
+      "algorithm_1": [
+        true,
+        0
+      ],
+      "algorithm_2": [
+        true,
+        null
+      ],
+      "algorithm_3": [
+        true,
+        null
+      ],
+      "charpoly_of_M^i_irreducible_i_1_to_2t": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "first_candidate_checks": {
+        "distinct": true,
+        "no_zero_sum": true
+      },
+      "first_candidate_passes_reference_tests": true,
+      "reference_round_numbers_M128_with_margin": {
+        "R_F": 8,
+        "R_P": 56
+      },
+      "spec_round_numbers": {
+        "R_F": 8,
+        "R_P": 56
+      },
+      "spec_vs_reference_rounds": "equal"
+    },
+    "5": {
+      "algorithm_1": [
+        true,
+        0
+      ],
+      "algorithm_2": [
+        true,
+        null
+      ],
+      "algorithm_3": [
+        true,
+        null
+      ],
+      "charpoly_of_M^i_irreducible_i_1_to_2t": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "first_candidate_checks": {
+        "distinct": true,
+        "no_zero_sum": true
+      },
+      "first_candidate_passes_reference_tests": true,
+      "reference_round_numbers_M128_with_margin": {
+        "R_F": 8,
+        "R_P": 56
+      },
+      "spec_round_numbers": {
+        "R_F": 8,
+        "R_P": 60
+      },
+      "spec_vs_reference_rounds": "DIFFERENT"
+    },
+    "6": {
+      "algorithm_1": [
+        true,
+        0
+      ],
+      "algorithm_2": [
+        true,
+        null
+      ],
+      "algorithm_3": [
+        true,
+        null
+      ],
+      "charpoly_of_M^i_irreducible_i_1_to_2t": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "first_candidate_checks": {
+        "distinct": true,
+        "no_zero_sum": true
+      },
+      "first_candidate_passes_reference_tests": true,
+      "reference_round_numbers_M128_with_margin": {
+        "R_F": 8,
+        "R_P": 57
+      },
+      "spec_round_numbers": {
+        "R_F": 8,
+        "R_P": 60
+      },
+      "spec_vs_reference_rounds": "DIFFERENT"
+    }
+  }
+}

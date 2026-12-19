@@ -1,0 +1,13 @@
+regtest node 'extra-ext-relayer' up: datadir=acceptance/results/extra/ext-relayer/regtest-node rpc=18536 p2p=18546
+[ok] T21 vk ricostruito dalla catena (872 B, application/octet-stream) 
+[ok] T21 params ricostruito dalla catena (137279 B, application/json) 
+[ok] T21 spec ricostruito dalla catena (28266 B, text/markdown;charset=utf-8) 
+[ok] T21 manifest ricostruito dalla catena (791 B, application/json) 
+[ok] T21 pin vk_sha256 del manifest = SHA256 della VK inscritta 
+[ok] T21 vk_inscription del manifest = id reale della VK 
+[ok] T21 pin poseidon_params_sha256 = SHA256 dei parametri inscritti 
+[ok] T21 pin spec_sha256 = SHA256 della spec inscritta 
+[ok] Alice riceve 100 (manifest inscritto, id reale) 
+[ok] lettori Python e Rust concordi: dopo MINT altezze 15, diverse []
+[ok] Alice 63 / Bob 37 (63, 37, 0)
+[ok] lettori Python e Rust concordi: dopo Alice -> Bob altezze 22, diverse []

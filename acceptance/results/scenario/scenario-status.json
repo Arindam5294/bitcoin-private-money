@@ -1,0 +1,138 @@
+{
+ "utc": "2026-12-19T16:35:41Z",
+ "runs": {
+  "self": {
+   "mode": "self",
+   "steps": [
+    {
+     "step": "Alice riceve 100",
+     "result": "ok",
+     "detail": ""
+    },
+    {
+     "step": "lettori Python e Rust concordi: dopo MINT",
+     "result": "ok",
+     "detail": "altezze 15, diverse []"
+    },
+    {
+     "step": "Alice 63 / Bob 37",
+     "result": "ok",
+     "detail": "(63, 37, 0)"
+    },
+    {
+     "step": "lettori Python e Rust concordi: dopo Alice -> Bob",
+     "result": "ok",
+     "detail": "altezze 22, diverse []"
+    },
+    {
+     "step": "saldi 63 / 25 / 12",
+     "result": "ok",
+     "detail": "(63, 25, 12)"
+    },
+    {
+     "step": "lettori Python e Rust concordi: dopo Bob -> Carla",
+     "result": "ok",
+     "detail": "altezze 29, diverse []"
+    },
+    {
+     "step": "ripristino di Bob da zero: 25",
+     "result": "ok",
+     "detail": ""
+    },
+    {
+     "step": "record invalidi non alterano lo stato",
+     "result": "ok",
+     "detail": "esiti ['V7_BATCH_FAILED', 'V1_FORMAT']"
+    },
+    {
+     "step": "lettori Python e Rust concordi: dopo record invalidi",
+     "result": "ok",
+     "detail": "altezze 30, diverse []"
+    },
+    {
+     "step": "lettori Python e Rust concordi: dopo reorg di 2 blocchi",
+     "result": "ok",
+     "detail": "altezze 31, diverse []"
+    },
+    {
+     "step": "saldi dopo la reorg",
+     "result": "ok",
+     "detail": "(63, 25, 12)"
+    }
+   ],
+   "deployment": {
+    "manifest_sha256": "6217711982eedf784e6232598d5b9c1756040dfaff9eb018a416f58ea7defb0d",
+    "vk_id": "ab18e617c69f757331745da3f3f45c1f6e11e78ef5af1081576a5bf545bc23c8",
+    "activation": 111
+   },
+   "result": "ok"
+  },
+  "relayer": {
+   "mode": "relayer",
+   "steps": [
+    {
+     "step": "Alice riceve 100",
+     "result": "ok",
+     "detail": ""
+    },
+    {
+     "step": "lettori Python e Rust concordi: dopo MINT",
+     "result": "ok",
+     "detail": "altezze 15, diverse []"
+    },
+    {
+     "step": "Alice 63 / Bob 37",
+     "result": "ok",
+     "detail": "(63, 37, 0)"
+    },
+    {
+     "step": "lettori Python e Rust concordi: dopo Alice -> Bob",
+     "result": "ok",
+     "detail": "altezze 22, diverse []"
+    },
+    {
+     "step": "saldi 63 / 25 / 12",
+     "result": "ok",
+     "detail": "(63, 25, 12)"
+    },
+    {
+     "step": "lettori Python e Rust concordi: dopo Bob -> Carla",
+     "result": "ok",
+     "detail": "altezze 29, diverse []"
+    },
+    {
+     "step": "ripristino di Bob da zero: 25",
+     "result": "ok",
+     "detail": ""
+    },
+    {
+     "step": "record invalidi non alterano lo stato",
+     "result": "ok",
+     "detail": "esiti ['V7_BATCH_FAILED', 'V1_FORMAT']"
+    },
+    {
+     "step": "lettori Python e Rust concordi: dopo record invalidi",
+     "result": "ok",
+     "detail": "altezze 30, diverse []"
+    },
+    {
+     "step": "lettori Python e Rust concordi: dopo reorg di 2 blocchi",
+     "result": "ok",
+     "detail": "altezze 31, diverse []"
+    },
+    {
+     "step": "saldi dopo la reorg",
+     "result": "ok",
+     "detail": "(63, 25, 12)"
+    }
+   ],
+   "deployment": {
+    "manifest_sha256": "6217711982eedf784e6232598d5b9c1756040dfaff9eb018a416f58ea7defb0d",
+    "vk_id": "ab18e617c69f757331745da3f3f45c1f6e11e78ef5af1081576a5bf545bc23c8",
+    "activation": 111
+   },
+   "result": "ok"
+  }
+ },
+ "result": "ESEGUITO"
+}

@@ -1,0 +1,15 @@
+{
+ "heights": 36,
+ "tip": 290,
+ "B_vs_F_fresh_differences": [],
+ "F_follower_vs_F_fresh_differences": [],
+ "B_rolled_back_last_sync": [
+  "2"
+ ],
+ "orphaned_txids": [
+  "c1182de378d64e5f80960ffe27cc140ad990718e278ba40e6c973d83addea571",
+  "a59511d66b3b7ef0366c500851ccd90c23b766ebd5c995e58cf502fb3e2b1212"
+ ],
+ "new_branch_txid": "b263aea93730879d02d3a9c8442d6d7f1a0d5e5734d9991b901ccd14e1025afc",
+ "pass": true
+}

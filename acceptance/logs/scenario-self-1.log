@@ -1,0 +1,2 @@
+regtest node 'scenario-self' up: datadir=acceptance/results/scenario/self/regtest-node rpc=18506 p2p=18516
+python3 -m acceptance.scenario.run_scenario --mode self  2.96s user 0.15s system 80% cpu 3.883 total

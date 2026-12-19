@@ -1,0 +1,1 @@
+# HALT at height 111: height 112 (3cb8458cde56180bfcef58c41c290e9ccb68a032eb7cbad1d881141cbd26fe07): block unavailable: getblock: {'code': -1, 'message': 'Block not available (pruned data)'}

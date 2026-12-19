@@ -1,0 +1,10 @@
+{"k":1,"individual_us_per_proof":4105.3,"batch_us_per_proof":4364.0,"individual_rejected":1,"batch_accepted":false,"threads":"default"}
+{"k":8,"individual_us_per_proof":3769.0,"batch_us_per_proof":1195.1,"individual_rejected":8,"batch_accepted":false,"threads":"default"}
+{"k":32,"individual_us_per_proof":3672.5,"batch_us_per_proof":848.0,"individual_rejected":32,"batch_accepted":false,"threads":"default"}
+{"k":128,"individual_us_per_proof":3926.8,"batch_us_per_proof":1699.0,"individual_rejected":128,"batch_accepted":false,"threads":"default"}
+{"k":512,"individual_us_per_proof":15349.4,"batch_us_per_proof":884.7,"individual_rejected":512,"batch_accepted":false,"threads":"default"}
+{"k":1,"individual_us_per_proof":5434.6,"batch_us_per_proof":5507.1,"individual_rejected":1,"batch_accepted":false,"threads":"1"}
+{"k":8,"individual_us_per_proof":4718.4,"batch_us_per_proof":1779.9,"individual_rejected":8,"batch_accepted":false,"threads":"1"}
+{"k":32,"individual_us_per_proof":4960.8,"batch_us_per_proof":1337.1,"individual_rejected":32,"batch_accepted":false,"threads":"1"}
+{"k":128,"individual_us_per_proof":5722.3,"batch_us_per_proof":1428.0,"individual_rejected":128,"batch_accepted":false,"threads":"1"}
+{"k":512,"individual_us_per_proof":5272.2,"batch_us_per_proof":1529.3,"individual_rejected":512,"batch_accepted":false,"threads":"1"}

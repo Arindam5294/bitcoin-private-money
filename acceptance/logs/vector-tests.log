@@ -1,0 +1,19 @@
+test_field (acceptance.tests.test_vectors.TestCrypto) ... ok
+test_groth16_snarkjs (acceptance.tests.test_vectors.TestCrypto) ... ok
+test_keys_and_notes (acceptance.tests.test_vectors.TestCrypto) ... ok
+test_merkle (acceptance.tests.test_vectors.TestCrypto) ... ok
+test_poseidon (acceptance.tests.test_vectors.TestCrypto) ... ok
+test_all_record_vectors (acceptance.tests.test_vectors.TestRecords) ... FAIL
+
+======================================================================
+FAIL: test_all_record_vectors (acceptance.tests.test_vectors.TestRecords)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "acceptance/tests/test_vectors.py", line 158, in test_all_record_vectors
+    self.assertTrue(rejected, name)
+AssertionError: False is not true : neg_proof_point_infinity.json
+
+----------------------------------------------------------------------
+Ran 6 tests in 1.008s
+
+FAILED (failures=1)

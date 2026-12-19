@@ -1,0 +1,22 @@
+  318,
+  319,
+  320,
+  321,
+  322,
+  323,
+  324,
+  325,
+  326,
+  327
+ ],
+ "F_follower_vs_F_fresh_differences": [],
+ "B_rolled_back_last_sync": [
+  "2"
+ ],
+ "orphaned_txids": [
+  "91216244c4f01783b3f5cd80a6c8ae4eb5e42feb5896120a7ca14205696a2f9e",
+  "a89fce643ed9e8cc132157c8226986448fe03999ee50a17f7a829df8e1777703"
+ ],
+ "new_branch_txid": "ea34f23e01a51f5d5fad404e895ba20b42beaf241a04e654f8cbbf731a49ab91",
+ "pass": true
+}

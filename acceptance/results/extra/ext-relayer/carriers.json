@@ -1,0 +1,105 @@
+[
+ {
+  "step": "MINT 100 -> Alice (emittente, autopubblicato)",
+  "carriers": [
+   {
+    "height": 125,
+    "reveal": "1c2191af08c8a8054bc417d277f2bfd4e5b221494c1b40601e3fa6fea5f0114a",
+    "input": 0,
+    "results": [
+     "ACCEPTED"
+    ]
+   }
+  ]
+ },
+ {
+  "step": "Alice -> Bob 37 (autopubblicato)",
+  "carriers": [
+   {
+    "height": 132,
+    "reveal": "66092d1ae54e96258e3f2ddc8f7c32ae55a36741a255dbe4a4bdbbe7c4383eba",
+    "input": 0,
+    "results": [
+     "ACCEPTED"
+    ]
+   }
+  ]
+ },
+ {
+  "step": "T14b Bob ripubblica da s\u00e9 il record X dato al relayer 1",
+  "carriers": [
+   {
+    "height": 142,
+    "reveal": "ee7ffa3fa479356cfa3b31f976e161308cc1a6c5ee022df85407b12fa505de0e",
+    "input": 0,
+    "results": [
+     "ACCEPTED"
+    ]
+   }
+  ]
+ },
+ {
+  "step": "T14c relayer 1 torna e pubblica la coda",
+  "carriers": []
+ },
+ {
+  "step": "T14d Bob ripubblica da s\u00e9 Y (relayer 1 indisponibile, relayer 2 rifiuta)",
+  "carriers": [
+   {
+    "height": 150,
+    "reveal": "9a1bfe02c46526dee6c5a606b5b139962ba609864826eade66868e14f8efa630",
+    "input": 0,
+    "results": [
+     "ACCEPTED"
+    ]
+   }
+  ]
+ },
+ {
+  "step": "T14e Z pubblicato da Bob e dal relayer 1 nello stesso blocco",
+  "carriers": [
+   {
+    "height": 157,
+    "reveal": "d8d81de3ce4c9fb84fa03f4915a0d8d5cdc73cd49d7d0e30535765673ba58b42",
+    "input": 0,
+    "results": [
+     "ACCEPTED"
+    ]
+   },
+   {
+    "height": 157,
+    "reveal": "46ca34be78863332ee81747f857057f6ea029fe8581af177757a50f4e6b59c65",
+    "input": 0,
+    "results": [
+     "V4_NF_SPENT"
+    ]
+   }
+  ]
+ },
+ {
+  "step": "T14f Bob ripubblica Z dal wallet dopo 1 conferma",
+  "carriers": [
+   {
+    "height": 158,
+    "reveal": "3bfc7ad7f0dba34c4afd0eb7487a47fce7b8dca98504d89d258111c56d1934c5",
+    "input": 0,
+    "results": [
+     "V4_NF_SPENT"
+    ]
+   }
+  ]
+ },
+ {
+  "step": "Bob -> Carla 1 pubblicato dal relayer 2",
+  "carriers": [
+   {
+    "height": 165,
+    "reveal": "60ebfdae100869fb7e43f4752f2738d7dd669f5dab77728e16bb5fa603e38478",
+    "input": 0,
+    "results": [
+     "ACCEPTED"
+    ]
+   }
+  ]
+ }
+]

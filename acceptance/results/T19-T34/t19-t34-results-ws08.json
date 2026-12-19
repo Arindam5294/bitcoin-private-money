@@ -1,0 +1,162 @@
+{
+ "manifest": {
+  "activation_height": 2488,
+  "anchor_window": 2016,
+  "min_carrier_feerate": 1,
+  "asset": {
+   "decimals": 0,
+   "issuer_xonly": "c11bc379e7422f9533b4c720d957aa569a38c6fe92710a839a52056afc664928",
+   "name": "PBIT-TEST",
+   "supply_cap": 21000000
+  },
+  "network": "regtest",
+  "poseidon_params_sha256": "91c01eee2d3f1df5e8707c90eba17a0a952a9a39df3d49889ad1413f8cd6e4bb",
+  "protocol": "PBIT",
+  "spec_sha256": "",
+  "version": 0,
+  "vks": [
+   {
+    "index": 0,
+    "system": "TEST-ONLY trapdoor VK (F)",
+    "vk_sha256": "cb49458357a739d9f94c82b462e377667cf29b01f0d389a8c856289cd91982fc",
+    "vk_inscription": "",
+    "pk_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+   }
+  ]
+ },
+ "manifest_id": "2bed00ae4c1de4be399b993caf23a7fa9a579fcb89dc40f4699fe753533febdci0",
+ "n_records": 100,
+ "reps": 5,
+ "load_avg_at_start": [
+  5.271484375,
+  12.0927734375,
+  15.404296875
+ ],
+ "t19": {
+  "empty_block": {
+   "height": 2490,
+   "b_cpu_s": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "b_cpu_median_s": 0.0,
+   "b_wall_s": [
+    0.01,
+    0.01,
+    0.01,
+    0.01,
+    0.01
+   ],
+   "b_verbose_last_line": [
+    "{\"applied\":1,\"digest\":\"ab23630e97c242855a991ee66ef311333b3b02c506e8deb61b91c1e6dd2fa950\",\"halted\":null,\"hash\":\"03bab790c4f8dbe1e82809ae48df7594fc001beae2b32bcbb249296fb5525cd8\",\"rolled_back\":0,\"tip\":2490}"
+   ],
+   "f_python_wall_s": 0.0,
+   "f_results": {},
+   "load_avg": [
+    5.271484375,
+    12.0927734375,
+    15.404296875
+   ],
+   "reveal_vsize_total": 0,
+   "n_records": 0,
+   "block": "03bab790c4f8dbe1e82809ae48df7594fc001beae2b32bcbb249296fb5525cd8"
+  },
+  "batch_one_envelope": {
+   "height": 2492,
+   "b_cpu_s": [
+    0.09,
+    0.08,
+    0.09,
+    0.09,
+    0.08
+   ],
+   "b_cpu_median_s": 0.09,
+   "b_wall_s": [
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.07
+   ],
+   "b_verbose_last_line": [
+    "{\"applied\":2,\"digest\":\"158149cb1dcdb716ac682f22d531394effb164bf8adb9bada313d295148d3190\",\"halted\":null,\"hash\":\"35285c3e897fe158554d28def816ef6bad60a5c9f284dc5eaf8d12eb2beb1a8e\",\"rolled_back\":0,\"tip\":2492}"
+   ],
+   "f_python_wall_s": 2.59,
+   "f_results": {
+    "V7_BATCH_FAILED": 100
+   },
+   "load_avg": [
+    7.41162109375,
+    12.4228515625,
+    15.50146484375
+   ],
+   "layout": "1 carrier, 1 envelope, 100 records (one batch)",
+   "n_records": 100,
+   "carriers": 1,
+   "reveal_vsize_total": 16892,
+   "reveal_weight_total": 67566,
+   "fee_sat": 16892,
+   "block": "35285c3e897fe158554d28def816ef6bad60a5c9f284dc5eaf8d12eb2beb1a8e",
+   "b_cpu_minus_empty_s": 0.09,
+   "b_us_per_record": 900.0,
+   "b_us_per_vB": 5.33,
+   "threshold_us_per_vB": 10,
+   "verdict": "entro la soglia"
+  },
+  "individual_many_carriers": {
+   "height": 2494,
+   "b_cpu_s": [
+    0.9299999999999999,
+    0.97,
+    1.1300000000000001,
+    1.35,
+    1.33
+   ],
+   "b_cpu_median_s": 1.1300000000000001,
+   "b_wall_s": [
+    0.42,
+    0.43,
+    0.62,
+    2.08,
+    1.44
+   ],
+   "b_verbose_last_line": [
+    "{\"applied\":2,\"digest\":\"c3c4fdedb6d03e30534d9342ce1ea8f5bd9b7213040a70e90f4e0b89869cf166\",\"halted\":null,\"hash\":\"5e3b785964cc4c9ebc034423b88451333389b0b5225f619b954654a725fe7c5b\",\"rolled_back\":0,\"tip\":2494}"
+   ],
+   "f_python_wall_s": 54.86,
+   "f_results": {
+    "V7_BATCH_FAILED": 100
+   },
+   "load_avg": [
+    20.9189453125,
+    15.74365234375,
+    16.52294921875
+   ],
+   "layout": "100 carriers, 1 record each (n batches of 1)",
+   "n_records": 100,
+   "carriers": 100,
+   "reveal_vsize_total": 28800,
+   "reveal_weight_total": 115000,
+   "reveal_vsize_each": 288,
+   "block": "5e3b785964cc4c9ebc034423b88451333389b0b5225f619b954654a725fe7c5b",
+   "b_cpu_minus_empty_s": 1.13,
+   "b_us_per_record": 11300.0,
+   "b_us_per_vB": 39.24,
+   "threshold_us_per_vB": 10,
+   "verdict": "oltre la soglia"
+  }
+ },
+ "t34": {},
+ "ledger_binary": {
+  "path": "acceptance/tools/target-ws08/release/pbit-ledger",
+  "mtime": "Sat Dec 19 17:30:04 2026"
+ },
+ "load_avg_at_end": [
+  20.9189453125,
+  15.74365234375,
+  16.52294921875
+ ]
+}

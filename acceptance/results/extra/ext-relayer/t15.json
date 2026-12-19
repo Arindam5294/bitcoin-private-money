@@ -1,0 +1,451 @@
+{
+ "mode": "relayer",
+ "rows": [
+  {
+   "step": "MINT 100 -> Alice (emittente, autopubblicato)",
+   "height": 125,
+   "results": [
+    "ACCEPTED"
+   ],
+   "reveal": "1c2191af08c8a8054bc417d277f2bfd4e5b221494c1b40601e3fa6fea5f0114a",
+   "commit": "b0e9d9186771dab05758c023d2f975d1833e8807b13973780b883d962a13782d",
+   "commit_inputs": [
+    {
+     "outpoint": "be75268bd62cf1d312f0ba43de5279ea8c2b12eb8abb3ac4cdb98f10cc5de889:1",
+     "value": "1.0",
+     "owner": "issuer-btc",
+     "created_by_carrier_of": null
+    }
+   ],
+   "commit_outputs": [
+    {
+     "n": 0,
+     "value": "5.8e-06",
+     "type": "witness_v1_taproot",
+     "owner": "nobody-in-test"
+    },
+    {
+     "n": 1,
+     "value": "0.9999909",
+     "type": "witness_v1_taproot",
+     "owner": "issuer-btc"
+    }
+   ],
+   "reveal_outputs": [
+    {
+     "n": 0,
+     "value": "0.0",
+     "type": "nulldata",
+     "owner": "OP_RETURN"
+    }
+   ],
+   "reveal_n_inputs": 1
+  },
+  {
+   "step": "Alice -> Bob 37 (autopubblicato)",
+   "height": 132,
+   "results": [
+    "ACCEPTED"
+   ],
+   "reveal": "66092d1ae54e96258e3f2ddc8f7c32ae55a36741a255dbe4a4bdbbe7c4383eba",
+   "commit": "3b0f6512227e0b66919205ff8b941efbf675499a9f7c8fc237db8a76bd8d79d5",
+   "commit_inputs": [
+    {
+     "outpoint": "61d837a8af1f067d21391ae0b51d7c294336849ca84210a380af3ea3e6c62568:0",
+     "value": "1.0",
+     "owner": "alice-btc",
+     "created_by_carrier_of": null
+    }
+   ],
+   "commit_outputs": [
+    {
+     "n": 0,
+     "value": "5.44e-06",
+     "type": "witness_v1_taproot",
+     "owner": "nobody-in-test"
+    },
+    {
+     "n": 1,
+     "value": "0.99999126",
+     "type": "witness_v1_taproot",
+     "owner": "alice-btc"
+    }
+   ],
+   "reveal_outputs": [
+    {
+     "n": 0,
+     "value": "0.0",
+     "type": "nulldata",
+     "owner": "OP_RETURN"
+    }
+   ],
+   "reveal_n_inputs": 1
+  },
+  {
+   "step": "T14b Bob ripubblica da s\u00e9 il record X dato al relayer 1",
+   "height": 142,
+   "results": [
+    "ACCEPTED"
+   ],
+   "reveal": "ee7ffa3fa479356cfa3b31f976e161308cc1a6c5ee022df85407b12fa505de0e",
+   "commit": "1859e7e1c2cfd17814e824171e5d4eff8ca5ac2ecfeb26fe46fb76b071bc546e",
+   "commit_inputs": [
+    {
+     "outpoint": "271c92b21de9bfa5711e67c1f608a6b352bc7d5ed0dc8a9fd5c400555774c977:0",
+     "value": "1.0",
+     "owner": "bob-btc",
+     "created_by_carrier_of": null
+    }
+   ],
+   "commit_outputs": [
+    {
+     "n": 0,
+     "value": "0.99999126",
+     "type": "witness_v1_taproot",
+     "owner": "bob-btc"
+    },
+    {
+     "n": 1,
+     "value": "5.44e-06",
+     "type": "witness_v1_taproot",
+     "owner": "nobody-in-test"
+    }
+   ],
+   "reveal_outputs": [
+    {
+     "n": 0,
+     "value": "0.0",
+     "type": "nulldata",
+     "owner": "OP_RETURN"
+    }
+   ],
+   "reveal_n_inputs": 1
+  },
+  {
+   "step": "T14d Bob ripubblica da s\u00e9 Y (relayer 1 indisponibile, relayer 2 rifiuta)",
+   "height": 150,
+   "results": [
+    "ACCEPTED"
+   ],
+   "reveal": "9a1bfe02c46526dee6c5a606b5b139962ba609864826eade66868e14f8efa630",
+   "commit": "898f283ba240555e5e76deb68056b38a4f63ab0c28aaf59af64242fd07dc5e1e",
+   "commit_inputs": [
+    {
+     "outpoint": "1859e7e1c2cfd17814e824171e5d4eff8ca5ac2ecfeb26fe46fb76b071bc546e:0",
+     "value": "0.99999126",
+     "owner": "bob-btc",
+     "created_by_carrier_of": "T14b Bob ripubblica da s\u00e9 il record X dato al relayer 1"
+    }
+   ],
+   "commit_outputs": [
+    {
+     "n": 0,
+     "value": "0.99998272",
+     "type": "witness_v1_taproot",
+     "owner": "bob-btc"
+    },
+    {
+     "n": 1,
+     "value": "5.44e-06",
+     "type": "witness_v1_taproot",
+     "owner": "nobody-in-test"
+    }
+   ],
+   "reveal_outputs": [
+    {
+     "n": 0,
+     "value": "0.0",
+     "type": "nulldata",
+     "owner": "OP_RETURN"
+    }
+   ],
+   "reveal_n_inputs": 1
+  },
+  {
+   "step": "T14e Z pubblicato da Bob e dal relayer 1 nello stesso blocco",
+   "height": 157,
+   "results": [
+    "ACCEPTED"
+   ],
+   "reveal": "d8d81de3ce4c9fb84fa03f4915a0d8d5cdc73cd49d7d0e30535765673ba58b42",
+   "commit": "9ea9e79ee9acffa8c4b35eb8c88ac60f4a1b19940a9e4f88f0f8009797759195",
+   "commit_inputs": [
+    {
+     "outpoint": "898f283ba240555e5e76deb68056b38a4f63ab0c28aaf59af64242fd07dc5e1e:0",
+     "value": "0.99998272",
+     "owner": "bob-btc",
+     "created_by_carrier_of": "T14d Bob ripubblica da s\u00e9 Y (relayer 1 indisponibile, relayer 2 rifiuta)"
+    }
+   ],
+   "commit_outputs": [
+    {
+     "n": 0,
+     "value": "5.44e-06",
+     "type": "witness_v1_taproot",
+     "owner": "nobody-in-test"
+    },
+    {
+     "n": 1,
+     "value": "0.99997418",
+     "type": "witness_v1_taproot",
+     "owner": "bob-btc"
+    }
+   ],
+   "reveal_outputs": [
+    {
+     "n": 0,
+     "value": "0.0",
+     "type": "nulldata",
+     "owner": "OP_RETURN"
+    }
+   ],
+   "reveal_n_inputs": 1
+  },
+  {
+   "step": "T14e Z pubblicato da Bob e dal relayer 1 nello stesso blocco",
+   "height": 157,
+   "results": [
+    "V4_NF_SPENT"
+   ],
+   "reveal": "46ca34be78863332ee81747f857057f6ea029fe8581af177757a50f4e6b59c65",
+   "commit": "8f3ca3ebd9f79210f297a7723f7d949f27e86c74ce49d732bb9746a93027ba30",
+   "commit_inputs": [
+    {
+     "outpoint": "8158522df9eb33e396227de5a4157b2cb7faa2df390a4f777eaa943d66d0ec47:0",
+     "value": "1.0",
+     "owner": "relayer-btc",
+     "created_by_carrier_of": null
+    }
+   ],
+   "commit_outputs": [
+    {
+     "n": 0,
+     "value": "0.99999126",
+     "type": "witness_v1_taproot",
+     "owner": "relayer-btc"
+    },
+    {
+     "n": 1,
+     "value": "5.44e-06",
+     "type": "witness_v1_taproot",
+     "owner": "nobody-in-test"
+    }
+   ],
+   "reveal_outputs": [
+    {
+     "n": 0,
+     "value": "0.0",
+     "type": "nulldata",
+     "owner": "OP_RETURN"
+    }
+   ],
+   "reveal_n_inputs": 1
+  },
+  {
+   "step": "T14f Bob ripubblica Z dal wallet dopo 1 conferma",
+   "height": 158,
+   "results": [
+    "V4_NF_SPENT"
+   ],
+   "reveal": "3bfc7ad7f0dba34c4afd0eb7487a47fce7b8dca98504d89d258111c56d1934c5",
+   "commit": "44b9612aed9924dcab5fbcfb570a36fed34a80c0c3ecdee6ce570316d90e5cc5",
+   "commit_inputs": [
+    {
+     "outpoint": "9ea9e79ee9acffa8c4b35eb8c88ac60f4a1b19940a9e4f88f0f8009797759195:1",
+     "value": "0.99997418",
+     "owner": "bob-btc",
+     "created_by_carrier_of": "T14e Z pubblicato da Bob e dal relayer 1 nello stesso blocco"
+    }
+   ],
+   "commit_outputs": [
+    {
+     "n": 0,
+     "value": "5.44e-06",
+     "type": "witness_v1_taproot",
+     "owner": "nobody-in-test"
+    },
+    {
+     "n": 1,
+     "value": "0.99996564",
+     "type": "witness_v1_taproot",
+     "owner": "bob-btc"
+    }
+   ],
+   "reveal_outputs": [
+    {
+     "n": 0,
+     "value": "0.0",
+     "type": "nulldata",
+     "owner": "OP_RETURN"
+    }
+   ],
+   "reveal_n_inputs": 1
+  },
+  {
+   "step": "Bob -> Carla 1 pubblicato dal relayer 2",
+   "height": 165,
+   "results": [
+    "ACCEPTED"
+   ],
+   "reveal": "60ebfdae100869fb7e43f4752f2738d7dd669f5dab77728e16bb5fa603e38478",
+   "commit": "b746a349d5cace6e8a48b0826537d5faf61cbf23eaefe4b328ece28a354149f1",
+   "commit_inputs": [
+    {
+     "outpoint": "23f05c591d68eb9ccf6988dd8e9c83d8c2ffde85674e0f321750f4250bdad53e:0",
+     "value": "1.0",
+     "owner": "relayer2-btc",
+     "created_by_carrier_of": null
+    }
+   ],
+   "commit_outputs": [
+    {
+     "n": 0,
+     "value": "5.44e-06",
+     "type": "witness_v1_taproot",
+     "owner": "nobody-in-test"
+    },
+    {
+     "n": 1,
+     "value": "0.99999126",
+     "type": "witness_v1_taproot",
+     "owner": "relayer2-btc"
+    }
+   ],
+   "reveal_outputs": [
+    {
+     "n": 0,
+     "value": "0.0",
+     "type": "nulldata",
+     "owner": "OP_RETURN"
+    }
+   ],
+   "reveal_n_inputs": 1
+  }
+ ],
+ "observer_links": [
+  {
+   "from": "T14b Bob ripubblica da s\u00e9 il record X dato al relayer 1",
+   "to": "T14d Bob ripubblica da s\u00e9 Y (relayer 1 indisponibile, relayer 2 rifiuta)",
+   "via": "1859e7e1c2cfd17814e824171e5d4eff8ca5ac2ecfeb26fe46fb76b071bc546e:0",
+   "owner": "bob-btc"
+  },
+  {
+   "from": "T14d Bob ripubblica da s\u00e9 Y (relayer 1 indisponibile, relayer 2 rifiuta)",
+   "to": "T14e Z pubblicato da Bob e dal relayer 1 nello stesso blocco",
+   "via": "898f283ba240555e5e76deb68056b38a4f63ab0c28aaf59af64242fd07dc5e1e:0",
+   "owner": "bob-btc"
+  },
+  {
+   "from": "T14e Z pubblicato da Bob e dal relayer 1 nello stesso blocco",
+   "to": "T14f Bob ripubblica Z dal wallet dopo 1 conferma",
+   "via": "9ea9e79ee9acffa8c4b35eb8c88ac60f4a1b19940a9e4f88f0f8009797759195:1",
+   "owner": "bob-btc"
+  }
+ ],
+ "summary": [
+  {
+   "step": "MINT 100 -> Alice (emittente, autopubblicato)",
+   "results": [
+    "ACCEPTED"
+   ],
+   "funded_by": [
+    "issuer-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "issuer-btc"
+   ]
+  },
+  {
+   "step": "Alice -> Bob 37 (autopubblicato)",
+   "results": [
+    "ACCEPTED"
+   ],
+   "funded_by": [
+    "alice-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "alice-btc"
+   ]
+  },
+  {
+   "step": "T14b Bob ripubblica da s\u00e9 il record X dato al relayer 1",
+   "results": [
+    "ACCEPTED"
+   ],
+   "funded_by": [
+    "bob-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "bob-btc"
+   ]
+  },
+  {
+   "step": "T14d Bob ripubblica da s\u00e9 Y (relayer 1 indisponibile, relayer 2 rifiuta)",
+   "results": [
+    "ACCEPTED"
+   ],
+   "funded_by": [
+    "bob-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "bob-btc"
+   ]
+  },
+  {
+   "step": "T14e Z pubblicato da Bob e dal relayer 1 nello stesso blocco",
+   "results": [
+    "ACCEPTED"
+   ],
+   "funded_by": [
+    "bob-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "bob-btc"
+   ]
+  },
+  {
+   "step": "T14e Z pubblicato da Bob e dal relayer 1 nello stesso blocco",
+   "results": [
+    "V4_NF_SPENT"
+   ],
+   "funded_by": [
+    "relayer-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "relayer-btc"
+   ]
+  },
+  {
+   "step": "T14f Bob ripubblica Z dal wallet dopo 1 conferma",
+   "results": [
+    "V4_NF_SPENT"
+   ],
+   "funded_by": [
+    "bob-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "bob-btc"
+   ]
+  },
+  {
+   "step": "Bob -> Carla 1 pubblicato dal relayer 2",
+   "results": [
+    "ACCEPTED"
+   ],
+   "funded_by": [
+    "relayer2-btc"
+   ],
+   "outputs_back_to": [
+    "OP_RETURN",
+    "relayer2-btc"
+   ]
+  }
+ ]
+}

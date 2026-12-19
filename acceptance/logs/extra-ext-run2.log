@@ -1,0 +1,48 @@
+regtest node 'extra-ext-self' up: datadir=acceptance/results/extra/ext-self/regtest-node rpc=18536 p2p=18546
+[ok] T21 vk ricostruito dalla catena (872 B, application/octet-stream) 
+[ok] T21 params ricostruito dalla catena (137279 B, application/json) 
+[ok] T21 spec ricostruito dalla catena (28266 B, text/markdown;charset=utf-8) 
+[ok] T21 manifest ricostruito dalla catena (791 B, application/json) 
+[ok] T21 pin vk_sha256 del manifest = SHA256 della VK inscritta 
+[ok] T21 vk_inscription del manifest = id reale della VK 
+[ok] T21 pin poseidon_params_sha256 = SHA256 dei parametri inscritti 
+[ok] T21 pin spec_sha256 = SHA256 della spec inscritta 
+[ok] Alice riceve 100 (manifest inscritto, id reale) 
+[ok] lettori Python e Rust concordi: dopo MINT altezze 15, diverse []
+[ok] Alice 63 / Bob 37 (63, 37, 0)
+[ok] lettori Python e Rust concordi: dopo Alice -> Bob altezze 22, diverse []
+[ok] Bob ripubblica lo stesso record dal wallet dopo 1 conferma: saldi invariati rc=0 esiti=['V4_NF_SPENT'] saldi=(63, 25, 12)
+[ok] lettori Python e Rust concordi: dopo Bob ripubblica lo stesso record dal wallet dopo 1 conferma altezze 30, diverse []
+[ok] T15 analisi delle portanti (4 portanti, 1 collegamenti) 
+regtest node 'extra-ext-relayer' up: datadir=acceptance/results/extra/ext-relayer/regtest-node rpc=18536 p2p=18546
+[ok] T21 vk ricostruito dalla catena (872 B, application/octet-stream) 
+[ok] T21 params ricostruito dalla catena (137279 B, application/json) 
+[ok] T21 spec ricostruito dalla catena (28266 B, text/markdown;charset=utf-8) 
+Traceback (most recent call last):
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "acceptance/scenario/run_extra.py", line 568, in <module>
+    Extra(ap.parse_args()).main()
+  File "acceptance/scenario/run_extra.py", line 554, in main
+    self.ext(m)
+  File "acceptance/scenario/run_extra.py", line 265, in ext
+    self.deploy(use_ord=True)
+  File "acceptance/scenario/run_extra.py", line 177, in deploy
+    self.t21(ids, {"vk": self.vk_path, "params": params_copy, "spec": spec_path, "manifest": mpath})
+  File "acceptance/scenario/run_extra.py", line 205, in t21
+    via_ord = urllib.request.urlopen("http://127.0.0.1:%d/content/%s" % (self.a.ordport, iid), timeout=10).read()
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 214, in urlopen
+    return opener.open(url, data, timeout)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 523, in open
+    response = meth(req, response)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 632, in http_response
+    response = self.parent.error(
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 561, in error
+    return self._call_chain(*args)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 494, in _call_chain
+    result = func(*args)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/urllib/request.py", line 641, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 404: Not Found

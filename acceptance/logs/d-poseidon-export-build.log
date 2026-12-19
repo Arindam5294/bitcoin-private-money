@@ -1,0 +1,15 @@
+   Compiling chacha20poly1305 v0.10.1
+   Compiling bip39 v2.2.2
+   Compiling hmac v0.12.1
+   Compiling hex v0.4.3
+   Compiling ark-poly v0.6.0
+   Compiling ark-relations v0.6.0
+   Compiling ark-ec v0.6.0
+   Compiling ark-snark v0.6.0
+   Compiling secp256k1 v0.29.100
+   Compiling ark-r1cs-std v0.6.0
+   Compiling ark-bls12-381 v0.6.0
+   Compiling ark-crypto-primitives v0.6.1
+   Compiling pbit-core v0.0.1 (crates/pbit-core)
+   Compiling f-d-poseidon-export v0.0.0 (acceptance/tools/d-poseidon-export)
+    Finished `release` profile [optimized] target(s) in 29.83s

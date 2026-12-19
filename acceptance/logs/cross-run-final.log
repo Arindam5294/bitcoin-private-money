@@ -1,0 +1,52 @@
+{
+ "heights": 34,
+ "tip": 361,
+ "B_digest_matches_spec_version": "0.5",
+ "B_vs_F_0.5_differences": [],
+ "B_vs_F_0.4_differences": [
+  328,
+  329,
+  330,
+  331,
+  332,
+  333,
+  334,
+  335,
+  336,
+  337,
+  338,
+  339,
+  340,
+  341,
+  342,
+  343,
+  344,
+  345,
+  346,
+  347,
+  348,
+  349,
+  350,
+  351,
+  352,
+  353,
+  354,
+  355,
+  356,
+  357,
+  358,
+  359,
+  360,
+  361
+ ],
+ "F_follower_vs_F_fresh_differences": [],
+ "B_rolled_back_last_sync": [
+  "2"
+ ],
+ "orphaned_txids": [
+  "22f017efefa6e84c9ba33ec444bac6723efca14b694d65623e79f37990ad5663",
+  "b6eaf41597805d56c3b3fb92508610352748c44216286ab772c970ba10e2188a"
+ ],
+ "new_branch_txid": "e5633ffe0afc5efe97ab97d5edbd24bc6aa4f878478fb71f24d27bcd7fb665ef",
+ "pass": true
+}

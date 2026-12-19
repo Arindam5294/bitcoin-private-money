@@ -1,0 +1,1 @@
+./target/release/pbit-ledger sync --rpc-url http://127.0.0.1:18506 --cookie    0.08s user 0.04s system 164% cpu 0.072 total

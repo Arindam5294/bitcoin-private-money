@@ -1,0 +1,26 @@
+regtest node 'extra-ext-relayer' up: datadir=acceptance/results/extra/ext-relayer/regtest-node rpc=18536 p2p=18546
+[ok] T21 vk ricostruito dalla catena (872 B, application/octet-stream) 
+[ok] T21 params ricostruito dalla catena (137279 B, application/json) 
+[ok] T21 spec ricostruito dalla catena (28266 B, text/markdown;charset=utf-8) 
+[ok] T21 manifest ricostruito dalla catena (791 B, application/json) 
+[ok] T21 pin vk_sha256 del manifest = SHA256 della VK inscritta 
+[ok] T21 vk_inscription del manifest = id reale della VK 
+[ok] T21 pin poseidon_params_sha256 = SHA256 dei parametri inscritti 
+[ok] T21 pin spec_sha256 = SHA256 della spec inscritta 
+[ok] Alice riceve 100 (manifest inscritto, id reale) 
+[ok] lettori Python e Rust concordi: dopo MINT altezze 15, diverse []
+[ok] Alice 63 / Bob 37 (63, 37, 0)
+[ok] lettori Python e Rust concordi: dopo Alice -> Bob altezze 22, diverse []
+[ok] T14a relayer indisponibile: nessun effetto (63/25*/0) (63, 0, 0)
+[ok] T14b autopubblicazione dopo relayer indisponibile: 63/25/12 (63, 25, 12)
+[ok] lettori Python e Rust concordi: dopo T14b altezze 32, diverse []
+[ok] T14c il relayer 1 scarta il record già speso {"envelopes":[],"left_in_queue":0,"published":0}
+[ok] T14d il secondo relayer rifiuta un record con fee note di un altro relayer (A: FeeNoteUnreadable) Error: record refused: FeeNoteUnreadable
+[ok] T14d autopubblicazione di Y: 63/20/17 (63, 20, 17)
+[ok] lettori Python e Rust concordi: dopo T14d altezze 40, diverse []
+[ok] T14e doppia pubblicazione nello stesso blocco: un solo ACCEPTED esiti ['ACCEPTED', 'V4_NF_SPENT']
+[ok] T14f Bob ripubblica Z dal wallet dopo 1 conferma: saldi invariati rc=0 esiti=['V4_NF_SPENT'] saldi=(63, 17, 20)
+[ok] lettori Python e Rust concordi: dopo T14f Bob ripubblica Z dal wallet dopo 1 conferma altezze 48, diverse []
+[ok] pagamento tramite relayer 2: 63/16/21 (63, 16, 21)
+[ok] lettori Python e Rust concordi: dopo il pagamento tramite relayer 2 altezze 55, diverse []
+[ok] T15 analisi delle portanti (8 portanti, 3 collegamenti) 

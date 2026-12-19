@@ -1,0 +1,50 @@
+{
+ "inscriptions": {
+  "vk": "50090c6116d2f700d2981f1102bfcf631c8afc5bf206ecb4bff969d7ef185bcdi0",
+  "params": "52bff3af36deedb77282763bc073969345156eb2d21a813ca7110dcb57fc7618i0",
+  "spec": "d2cbdac434b1c1219ede701042d73deff5f48ee5f58bbdbf01d7df1dfa538debi0",
+  "manifest": "7ed40602fa0ade96f2de545b2bb9cb76430f9f935b816d225cee17c4ea278425i0"
+ },
+ "checks": [
+  {
+   "artifact": "vk",
+   "id": "50090c6116d2f700d2981f1102bfcf631c8afc5bf206ecb4bff969d7ef185bcdi0",
+   "content_type": "application/octet-stream",
+   "bytes": 872,
+   "sha256": "ab18e617c69f757331745da3f3f45c1f6e11e78ef5af1081576a5bf545bc23c8",
+   "equals_local_file": true,
+   "equals_ord_server_content": true
+  },
+  {
+   "artifact": "params",
+   "id": "52bff3af36deedb77282763bc073969345156eb2d21a813ca7110dcb57fc7618i0",
+   "content_type": "application/json",
+   "bytes": 137279,
+   "sha256": "91c01eee2d3f1df5e8707c90eba17a0a952a9a39df3d49889ad1413f8cd6e4bb",
+   "equals_local_file": true,
+   "equals_ord_server_content": true
+  },
+  {
+   "artifact": "spec",
+   "id": "d2cbdac434b1c1219ede701042d73deff5f48ee5f58bbdbf01d7df1dfa538debi0",
+   "content_type": "text/markdown;charset=utf-8",
+   "bytes": 28266,
+   "sha256": "381e5c2d653f429da6bf11eb2fc3f981af0d0af87ab6e9d4043fd950d7b9cccf",
+   "equals_local_file": true,
+   "equals_ord_server_content": true
+  },
+  {
+   "artifact": "manifest",
+   "id": "7ed40602fa0ade96f2de545b2bb9cb76430f9f935b816d225cee17c4ea278425i0",
+   "content_type": "application/json",
+   "bytes": 791,
+   "sha256": "b6a38bbc381202b0bc57a8120c57e7d88582674ade23a913e6dc947d50203391",
+   "equals_local_file": true,
+   "equals_ord_server_content": true
+  }
+ ],
+ "manifest_fields_locating_artifacts": [
+  "vks[0].vk_inscription"
+ ],
+ "gap": "the manifest (spec \u00a79) carries vk_inscription but no inscription id for the Poseidon params or the spec: from the manifest id alone a clean client finds the VK, not params and spec"
+}

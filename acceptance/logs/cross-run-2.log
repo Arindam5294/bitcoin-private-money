@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "acceptance/tests/run_cross.py", line 123, in <module>
+    main()
+  File "acceptance/tests/run_cross.py", line 100, in main
+    bd, braw = b_digests(state)
+  File "acceptance/tests/run_cross.py", line 55, in b_digests
+    r = subprocess.run([BIN, "digest", "--state", state, "--all"], capture_output=True, text=True, check=True)
+  File "/Applications/Xcode.app/Contents/Developer/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 528, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['target/release/pbit-ledger', 'digest', '--state', 'acceptance/results/live/b-cross.state', '--all']' returned non-zero exit status 1.
