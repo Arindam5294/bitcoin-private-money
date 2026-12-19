@@ -41,9 +41,13 @@ https://github.com/RAF-BTC/bitcoin-private-money
 
 ## Variante breve (≤ 280 caratteri)
 
-Day 4: private transfers that live entirely on Bitcoin work, on regtest. 664-byte records in Taproot, Groth16 on BLS12-381, wallet restorable from seed by reading only the chain. No audit, dev setup, no token. Still an experiment.
+Day 4: private transfers that live entirely on Bitcoin work, on regtest. 664-byte records in Taproot, Groth16 on BLS12-381, wallet restorable from seed by reading only the chain. No audit, dev setup, no token.
 
-https://github.com/RAF-BTC/bitcoin-private-money
+Private Ordinals? I want to try that too 👀
+
+Still an experiment.
+
+(276 caratteri: il link va in risposta al post.)
 
 ## Fonti di ogni affermazione
 
