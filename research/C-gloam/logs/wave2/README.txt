@@ -22,3 +22,13 @@ Later additions (2026-12-17/19):
   33_tests_scratch_ledgerpatch.log  cargo test pbit-wallet in a scratch copy where only pbit-ledger/src/lib.rs:317 is patched
                                   to the new pbit-btc extract_envelopes(tx, prevouts) signature (URGENT W2-3)
   ../review-A-code/               attacks for REVIEW-of-A-code.md (non-canonical envelopes, relayer fee note, batch void by reorg)
+  34_tests_anchor6.log            cargo test pbit-wallet, DRAFT 0.8 (anchor depth 6): 20/20 (scratch copy)
+  35_c123_regtest.{sh,log}        DRAFT 0.9 C1/C2/C3 (A REVIEW-of-C-code), 2026-12-19, node w2 (rpc 18503), stopped at 313:
+                                  forged manifest refused by the pin; self-published mint dropped by a 1-block reorg and
+                                  sent again by `pbit sync`; cancel of a revealed payment refused; commit dropped, then
+                                  `pbit cancel` (commit sent alone, key-path sweep, witness = one 64 B signature);
+                                  republish of the cancelled record refused; entry kept until expiry, then released.
+                                  Deployment note: deploy/manifest.json (inscribed 12-17) predates the Δ7 pk_sha256 field
+                                  and no longer parses; deploy/manifest-0.9.json = same fields + pk_sha256 of pk.bin, NOT
+                                  re-inscribed (manifest_id unchanged); deploy/*.json pin its SHA256 (cd3a1230…).
+  36_tests_c123.log               cargo test --locked -p pbit-wallet in the shared workspace after C1/C2/C3

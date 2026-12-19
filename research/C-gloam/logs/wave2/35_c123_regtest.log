@@ -1,0 +1,71 @@
+
+### chain check
+  "chain": "regtest",
+
+### C1: manifest pin
+$ pbit init --home <scratch> --deployment <issuer.json with supply_cap 42000000 in the manifest copy>
+Error: The manifest file <scratchpad>/e2e/forged-manifest.json does not match the deployment's manifest_sha256 (spec §9 pin). Nothing was done.
+(no wallet created)
+
+### sync of the existing issuer wallet (pinned manifest)
+Balance: 1 spendable
+         10 locked in payments not yet confirmed
+Privacy level: weak (11 private records in the last 144 blocks).
+
+### C3: self-published mint, then a one-block reorg before it is mined
+$ pbit mint 3 --home w2/home-issuer --issuer-key <test key, not logged>
+Synced to block 162.
+Balance: 1 spendable
+         10 locked in payments not yet confirmed
+Privacy level: weak (11 private records in the last 144 blocks).
+Minting 3 units (public amount).
+Published payment #3. Bitcoin transactions: commit 3847452a28a002b2aebf102e40090fc3ecd04e03d4cc3f5d22236f5e1df49ecd, reveal ca8be0ee44b96679d07ea0762d8ce2e6ed86da9e4dc3c4da90ce2373188daa29.
+It counts as confirmed after 6 blocks; run `pbit sync` to check (it also sends them again if a reorg drops them).
+mempool: ["3847452a28a002b2aebf102e40090fc3ecd04e03d4cc3f5d22236f5e1df49ecd","ca8be0ee44b96679d07ea0762d8ce2e6ed86da9e4dc3c4da90ce2373188daa29"]
+(invalidated block 162)
+mempool: []
+(mined 1 block(s), tip 162)
+mempool: []
+$ pbit sync --home w2/home-issuer
+Note: the chain reorganised; 1 block(s) were replaced.
+Payment #3: sent 2 Bitcoin transaction(s) again; the node no longer had them (reorg?).
+Synced to block 162.
+mempool: ["3847452a28a002b2aebf102e40090fc3ecd04e03d4cc3f5d22236f5e1df49ecd","ca8be0ee44b96679d07ea0762d8ce2e6ed86da9e4dc3c4da90ce2373188daa29"]
+
+### cancel of a revealed payment is refused
+Error: Payment #3 is already revealed (transaction ca8be0ee44b96679d07ea0762d8ce2e6ed86da9e4dc3c4da90ce2373188daa29): it cannot be cancelled.
+(mined 1 block(s), tip 163)
+waiting #3    mint                        3   to pbrt1qpjj4lp…8ufdf3  [published, waiting for a block; valid until block 306]
+(mined 5 block(s), tip 168)
+Payment #3 is final (6 confirmations).
+Synced to block 168.
+
+### C3: commit dropped by a reorg, then pbit cancel (commit sent alone, then swept by key path)
+$ pbit mint 2 --home w2/home-issuer --issuer-key <test key, not logged>
+Synced to block 168.
+Balance: 4 spendable
+         10 locked in payments not yet confirmed
+Privacy level: weak (12 private records in the last 144 blocks).
+Minting 2 units (public amount).
+Published payment #4. Bitcoin transactions: commit db7d01b076b3b00ac13af4958766ed2e026c002d7f7164d17ff0c0f409437443, reveal e0567285dc7e5d668344c9257d14e6b2b43d3083c300b482217c15e66758cd89.
+It counts as confirmed after 6 blocks; run `pbit sync` to check (it also sends them again if a reorg drops them).
+(invalidated block 168)
+(mined 1 block(s), tip 168)
+mempool: []
+$ pbit cancel 4 --home w2/home-issuer
+Note: the chain reorganised; 1 block(s) were replaced.
+Synced to block 168.
+Cancellation of payment #4 sent (transaction 634e72a90280ed71c63475dad049b6585f43bff8ae1000499ab3f2a403aec82c). Its envelope was not published.
+The payment's notes stay locked until it expires: anyone who saw its reveal could still publish it.
+mempool: ["db7d01b076b3b00ac13af4958766ed2e026c002d7f7164d17ff0c0f409437443","634e72a90280ed71c63475dad049b6585f43bff8ae1000499ab3f2a403aec82c"]
+wallet.json keeps: commit db7d01b076b3b00a 205 B; reveal e0567285dc7e5d66 960 B; cancel 634e72a90280ed71 162 B
+cancel witness items: [64]
+Error: Payment #4 was cancelled. Publishing the same record again would reuse its commit address and link the two publications. Its funds are free after block 312; then make a new payment (a new record).
+(mined 1 block(s), tip 169)
+Synced to block 169.
+mempool: []
+waiting #4    mint                        2   to pbrt1qpjj4lp…8ufdf3  [cancelled, 1 confirmation(s); valid until block 312]
+(mined 144 block(s), tip 313)
+Payment #4 was cancelled and has expired; its funds are free again.
+Synced to block 313.
+outbox ids: []
