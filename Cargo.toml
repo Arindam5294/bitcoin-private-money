@@ -1,0 +1,49 @@
+[workspace]
+resolver = "2"
+members = ["crates/pbit-core", "crates/pbit-circuit", "crates/pbit-btc", "crates/pbit-ledger", "crates/pbit-wallet", "crates/pbit-relayer"]
+
+[workspace.package]
+version = "0.0.1"
+edition = "2021"
+license = "MIT"
+publish = false
+
+# Pinned dependency set for the whole prototype. Modules MUST NOT add crates outside this list
+# without the coordinator updating it (keeps Cargo.lock single-owner).
+[workspace.dependencies]
+ark-bls12-381 = { version = "=0.6.0", features = ["curve"] }
+ark-groth16 = { version = "=0.6.0", features = ["parallel", "std"] }
+ark-crypto-primitives = { version = "=0.6.1", features = ["sponge", "constraints", "parallel", "std"] }
+ark-r1cs-std = { version = "=0.6.0", features = ["parallel", "std"] }
+ark-relations = { version = "=0.6.0", features = ["std"] }
+ark-ff = { version = "=0.6.0", features = ["parallel", "std", "asm"] }
+ark-ec = { version = "=0.6.0", features = ["parallel", "std"] }
+ark-serialize = { version = "=0.6.0", features = ["std"] }
+ark-std = { version = "=0.6.0", features = ["parallel", "std"] }
+ark-snark = { version = "=0.6.0" }
+bitcoin = { version = "0.32", features = ["rand-std", "serde"] }
+chacha20poly1305 = "0.10"
+sha2 = "0.10"
+hmac = "0.12"
+bip39 = "2"
+bech32 = "0.11"
+hex = "0.4"
+rand = "0.8"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "2", default-features = false, features = ["json"] }
+base64 = "0.22"
+anyhow = "1"
+thiserror = "1"
+clap = { version = "4", features = ["derive"] }
+
+pbit-core = { path = "crates/pbit-core" }
+pbit-circuit = { path = "crates/pbit-circuit" }
+pbit-btc = { path = "crates/pbit-btc" }
+pbit-ledger = { path = "crates/pbit-ledger" }
+
+[profile.release]
+opt-level = 3
+
+[profile.dev.package."*"]
+opt-level = 3
