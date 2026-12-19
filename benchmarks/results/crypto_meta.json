@@ -1,0 +1,16 @@
+{
+ "utc": "2026-12-17T11:24:17Z",
+ "runs": 10,
+ "binaries": [
+  "research/D-crypto/bench/ark-bls12-381/target/release/d-ark-bench",
+  "research/D-crypto/bench/ark-bls12-381/target/release/examples/batch",
+  "research/D-crypto/bench/scan/target/release/d-scan-bench"
+ ],
+ "note": "prebuilt by D; proxy relation v0",
+ "cores": 10,
+ "max_load_threshold": 10.0,
+ "waited_s": 705,
+ "load1_min": 9.712890625,
+ "load1_max": 27.005859375,
+ "contaminated": true
+}

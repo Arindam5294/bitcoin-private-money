@@ -1,0 +1,16 @@
+layout,bytes_per_record,n_payments,db_growth_bytes,kind
+nullifiers + leaves only,160,1,160,MODEL from spec sizes; replace with pbit-ledger save() measurement
+nullifiers + leaves only,160,2,320,MODEL from spec sizes; replace with pbit-ledger save() measurement
+nullifiers + leaves only,160,8,1280,MODEL from spec sizes; replace with pbit-ledger save() measurement
+nullifiers + leaves only,160,32,5120,MODEL from spec sizes; replace with pbit-ledger save() measurement
+nullifiers + leaves only,160,128,20480,MODEL from spec sizes; replace with pbit-ledger save() measurement
++ full Merkle tree for path serving (~1 internal node per leaf),256,1,256,MODEL from spec sizes; replace with pbit-ledger save() measurement
++ full Merkle tree for path serving (~1 internal node per leaf),256,2,512,MODEL from spec sizes; replace with pbit-ledger save() measurement
++ full Merkle tree for path serving (~1 internal node per leaf),256,8,2048,MODEL from spec sizes; replace with pbit-ledger save() measurement
++ full Merkle tree for path serving (~1 internal node per leaf),256,32,8192,MODEL from spec sizes; replace with pbit-ledger save() measurement
++ full Merkle tree for path serving (~1 internal node per leaf),256,128,32768,MODEL from spec sizes; replace with pbit-ledger save() measurement
++ record archive for wallet scanning (record + 44 B id),964,1,964,MODEL from spec sizes; replace with pbit-ledger save() measurement
++ record archive for wallet scanning (record + 44 B id),964,2,1928,MODEL from spec sizes; replace with pbit-ledger save() measurement
++ record archive for wallet scanning (record + 44 B id),964,8,7712,MODEL from spec sizes; replace with pbit-ledger save() measurement
++ record archive for wallet scanning (record + 44 B id),964,32,30848,MODEL from spec sizes; replace with pbit-ledger save() measurement
++ record archive for wallet scanning (record + 44 B id),964,128,123392,MODEL from spec sizes; replace with pbit-ledger save() measurement

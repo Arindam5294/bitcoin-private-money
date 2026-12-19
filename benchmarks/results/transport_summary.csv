@@ -1,0 +1,11 @@
+mode,n_payments,n_txs,commit_vsize_total,reveal_vsize_total,total_weight,total_vsize,vsize_per_payment,weight_per_payment,all_vsize_match,all_computed_weight_match,all_mined
+self_publish,1,2,154,300,1814,454,454.0,1814.0,True,True,True
+self_publish,2,4,308,600,3628,908,454.0,1814.0,True,True,True
+self_publish,8,16,1247,2400,14570,3647,455.88,1821.25,True,True,True
+self_publish,32,64,4928,9600,58048,14528,454.0,1814.0,True,True,True
+self_publish,128,256,20537,38400,235382,58937,460.45,1838.92,True,True,True
+relayer_batch,1,2,154,300,1814,454,454.0,1814.0,True,True,True
+relayer_batch,2,2,154,468,2485,622,311.0,1242.5,True,True,True
+relayer_batch,8,2,154,1474,6510,1628,203.5,813.75,True,True,True
+relayer_batch,32,2,154,5499,22610,5653,176.66,706.56,True,True,True
+relayer_batch,128,2,154,21600,87014,21754,169.95,679.8,True,True,True

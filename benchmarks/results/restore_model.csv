@@ -1,0 +1,7 @@
+share,mode,records_per_carrier,records_per_year,crypto_scan_s,block_fetch_s_full_blocks,restore_one_year_s,per_record_us,fetch_ms_per_full_block,kind
+0.001,self_publish,1,116158,5.1,22607.1,22612.2,43.6,430.12,MODEL: measured per-record crypto (E re-run of D scan bench) and Python strict reader on a full regtest block of PBIT records; 1 thread; mainnet blocks differ
+0.001,relayer_batch,32,297490,13.0,22607.1,22620.1,43.6,430.12,MODEL: measured per-record crypto (E re-run of D scan bench) and Python strict reader on a full regtest block of PBIT records; 1 thread; mainnet blocks differ
+0.01,self_publish,1,1158948,50.5,22607.1,22657.6,43.6,430.12,MODEL: measured per-record crypto (E re-run of D scan bench) and Python strict reader on a full regtest block of PBIT records; 1 thread; mainnet blocks differ
+0.01,relayer_batch,32,2975422,129.7,22607.1,22736.8,43.6,430.12,MODEL: measured per-record crypto (E re-run of D scan bench) and Python strict reader on a full regtest block of PBIT records; 1 thread; mainnet blocks differ
+0.05,self_publish,1,5794740,252.6,22607.1,22859.8,43.6,430.12,MODEL: measured per-record crypto (E re-run of D scan bench) and Python strict reader on a full regtest block of PBIT records; 1 thread; mainnet blocks differ
+0.05,relayer_batch,32,14877634,648.6,22607.1,23255.8,43.6,430.12,MODEL: measured per-record crypto (E re-run of D scan bench) and Python strict reader on a full regtest block of PBIT records; 1 thread; mainnet blocks differ

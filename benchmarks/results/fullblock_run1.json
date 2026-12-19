@@ -1,0 +1,5 @@
+{
+ "note": "run 1 at height 229 (2026-12-17 ~11:01Z), load not recorded; values copied verbatim from the harness stdout of that run",
+ "height": 229, "block_weight": 3829734, "n_tx": 89, "records": 5632, "expected_records": 5632,
+ "fetch_ms_median": 130.06, "fetch_ms_max": 142.97, "parse_ms_median": 8.53, "parse_us_per_record": 1.52, "samples": 10
+}

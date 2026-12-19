@@ -1,0 +1,16 @@
+metric,threads,unit,n,median,p95,min,max,relation,note
+prove_ms,10,ms,30,301.8738,373.9904,285.089125,418.184,"R_transfer v0 (D proxy, 2x2)","run 1, 2026-12-17 before 11:00Z (before the transport re-run at transport_meta.utc), load not recorded (harness had no load guard yet); values copied verbatim from the harness stdout of that run"
+prove_ms,1,ms,30,921.7982,933.8641,917.469875,934.39525,"R_transfer v0 (D proxy, 2x2)",run 1
+verify_ms_median_of_60,1,ms,10,1.2641,1.421,1.247208,1.5234580000000002,"R_transfer v0 (D proxy, 2x2)",run 1
+batch_batch_n668_per_proof_ms,1,ms,1,0.2357,,0.23568656437125748,0.23568656437125748,"R_transfer v0 (D proxy, 2x2)",run 1
+batch_batch_n668_per_proof_ms,10,ms,1,0.1344,,0.1343504865269461,0.1343504865269461,"R_transfer v0 (D proxy, 2x2)",run 1
+batch_batch_n64_per_proof_ms,1,ms,1,0.2622,,0.26219271875,0.26219271875,"R_transfer v0 (D proxy, 2x2)",run 1
+batch_batch_n8_per_proof_ms,1,ms,1,0.4266,,0.42655725,0.42655725,"R_transfer v0 (D proxy, 2x2)",run 1
+batch_single_verify_total_ms,1,ms,1,1.2871,,1.287125,1.287125,"R_transfer v0 (D proxy, 2x2)",run 1
+batch_deserialize_validate_ms,1,ms,1,0.1565,,0.156542,0.156542,"R_transfer v0 (D proxy, 2x2)",run 1
+pk_load_ms,10,ms,10,10.6364,11.0471,10.391792,11.110958,"R_transfer v0 (D proxy, 2x2)",run 1
+rss_prove_process,10,B,10,141869056.0,143387033.6,140738560,143556608,"R_transfer v0 (D proxy, 2x2)",run 1
+rss_verify_process,1,B,10,16744448.0,17655398.4,16629760,18333696,"R_transfer v0 (D proxy, 2x2)",run 1
+setup_single_party_ms,default,ms,1,275.2568,,275.25675,275.25675,"R_transfer v0 (D proxy, 2x2)",run 1
+scan_secp256k1_ecdh_us,1,us,1,14.69,,14.69,14.69,n/a (scan primitive),run 1
+scan_chacha20poly1305_decrypt_89B_us,1,us,1,0.29,,0.29,0.29,n/a (scan primitive),run 1

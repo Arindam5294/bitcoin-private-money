@@ -1,0 +1,8 @@
+step,median,p95,unit,kind
+"prove (proxy R_transfer v0, 10 threads)",1118.9453,1925.6191,ms,"MEASURED (D binary, re-run by E); load1 9.7-27.0 on 10 cores (CONTAMINATED by other agents)"
+"prove (proxy, 1 thread)",1911.7973,4802.7106,ms,MEASURED; load1 9.7-27.0 on 10 cores (CONTAMINATED by other agents)
+"verify single (proxy, prepared VK, 1 thread; median of 60 per run)",1.7598,2.0274,ms,MEASURED (p95 over 10 run medians); load1 9.7-27.0 on 10 cores (CONTAMINATED by other agents)
+"verify batch n=668, per proof, 1 thread",0.3316,,ms,MEASURED (1 run)
+proof deserialization with curve+subgroup checks,0.2207,,ms,MEASURED (1 run)
+first confirmation,600,1797,s,"MODEL: exponential block intervals, mean 600 s"
+"receiver can spend (anchor depth >= 3, spec §10)",1800,,s,MODEL: mean of 3 intervals; not measured

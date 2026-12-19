@@ -1,0 +1,21 @@
+{
+ "load1_start": 37.35,
+ "h229_verbosity0_ms_median": 123.3,
+ "h229_verbosity0_response_bytes": 3798480,
+ "h229_verbosity1_ms_median": 5.6,
+ "h229_verbosity1_response_bytes": 6992,
+ "h229_verbosity2_ms_median": 426.9,
+ "h229_verbosity2_response_bytes": 15266995,
+ "h229_verbosity3_ms_median": 295.9,
+ "h229_verbosity3_response_bytes": 15306242,
+ "h231_verbosity0_ms_median": 91.9,
+ "h231_verbosity0_response_bytes": 3798587,
+ "h231_verbosity1_ms_median": 5.8,
+ "h231_verbosity1_response_bytes": 6907,
+ "h231_verbosity2_ms_median": 325.7,
+ "h231_verbosity2_response_bytes": 15267397,
+ "h231_verbosity3_ms_median": 248.9,
+ "h231_verbosity3_response_bytes": 15307353,
+ "load1_end": 49.28,
+ "note": "full regtest blocks of PBIT carriers (5632 records each); JSON-RPC over localhost; Python client"
+}
