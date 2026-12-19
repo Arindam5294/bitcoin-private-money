@@ -1,0 +1,31 @@
+{
+ "node": "v24.15.0",
+ "openssl": "3.5.5",
+ "n": 3000,
+ "p256_ecdh_us_per_op": 32.18819466666667,
+ "x25519_us_per_op": 16.924083333333332,
+ "mlkem768_decaps_us_per_op": 15.567319333333334,
+ "mlkem768_ct_bytes": 1088,
+ "aesgcm200_us_per_op": 1.6367776666666665
+}
+{
+ "node": "v24.15.0",
+ "openssl": "3.5.5",
+ "n": 3000,
+ "p256_ecdh_us_per_op": 32.523389,
+ "x25519_us_per_op": 16.59530566666667,
+ "mlkem768_decaps_us_per_op": 15.324222333333333,
+ "mlkem768_ct_bytes": 1088,
+ "aesgcm200_us_per_op": 1.596875
+}
+{
+ "node": "v24.15.0",
+ "openssl": "3.5.5",
+ "n": 3000,
+ "p256_ecdh_us_per_op": 32.457541666666664,
+ "x25519_us_per_op": 16.643305666666667,
+ "mlkem768_decaps_us_per_op": 15.307361333333334,
+ "mlkem768_ct_bytes": 1088,
+ "aesgcm200_us_per_op": 1.8030696666666666
+}
+Apple M4

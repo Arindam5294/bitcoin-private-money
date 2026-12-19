@@ -1,0 +1,7 @@
+  invalid "bech32 checksum instead of bech32m" rejected by JS decoder: checksum
+  invalid "wrong prefix" rejected by JS decoder: hrp
+  invalid "65 data bytes" rejected by JS decoder: length
+  invalid "unknown version 0x01" rejected by JS decoder: version
+  invalid "a_pk = r (non-canonical)" rejected by JS decoder: non-canonical a_pk
+  invalid "pk_enc not on curve" rejected by JS decoder: pk_enc
+{"node":"v24.15.0","openssl":"3.5.5","passed":57,"failed":0}

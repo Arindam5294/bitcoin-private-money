@@ -1,0 +1,109 @@
+== tip 117
+== pbit init (issuer) exit=0
+New wallet created in research/C-gloam/w2/home-issuer.
+
+Your backup is these 12 words plus the birth height. Write them down and keep them offline:
+
+
+Birth height: 117
+
+Anyone with these words can spend your funds. This test wallet stores them unencrypted in wallet.json.
+Next: `pbit address` to get your address, `pbit sync` to read the chain.
+== pbit init (alice) exit=0
+New wallet created in research/C-gloam/w2/home-alice.
+
+Your backup is these 12 words plus the birth height. Write them down and keep them offline:
+
+
+Birth height: 117
+
+Anyone with these words can spend your funds. This test wallet stores them unencrypted in wallet.json.
+Next: `pbit address` to get your address, `pbit sync` to read the chain.
+== pbit init (bob) exit=0
+New wallet created in research/C-gloam/w2/home-bob.
+
+Your backup is these 12 words plus the birth height. Write them down and keep them offline:
+
+
+Birth height: 117
+
+Anyone with these words can spend your funds. This test wallet stores them unencrypted in wallet.json.
+Next: `pbit address` to get your address, `pbit sync` to read the chain.
+== pbit init (carla) exit=0
+New wallet created in research/C-gloam/w2/home-carla.
+
+Your backup is these 12 words plus the birth height. Write them down and keep them offline:
+
+
+Birth height: 117
+
+Anyone with these words can spend your funds. This test wallet stores them unencrypted in wallet.json.
+Next: `pbit address` to get your address, `pbit sync` to read the chain.
+alice pbrt1qrd4frg0zktagz8w4rfqahz4grsyhpcr9dn6zrhx8hcxfu6k3eczzqjeqa4zyhjfn5jxh2fglyra5jsu2sy5e2yyhh9ajgakxgjaqavwrcg6desl
+bob pbrt1qps5suhx4tatfd06l87fs4wzm04kyw2c46vys2qkn0wvtpdahgqzuqlny4geksxcu4mx0c5fujxqk8hf4rzee786z8gaz8wyfwpcdrypfckrua8u
+carla pbrt1qrtpw645u0s0q74nak0et504efj2e4m7wfu5e05lsky3hewfas3qxqagdszw3agsxpkw2tpkwz26tw237pruash2ery72n5afpaszxdzkulutr8u
+== issuer: pbit mint 100 --to <alice>
+Synced to block 117.
+Balance: 0 spendable
+Privacy level: very weak (0 private records in the last 144 blocks).
+Minting 100 units (public amount).
+Published payment #0. Bitcoin transactions: commit c8817b9c767247632e79b321f2d7113cc69caab48029a2f3f93f30d0d741e848, reveal 6eb5ee8a80391b241502f849b6daa76972437ffbca55d85e65ea16b516bdc8de.
+It counts as confirmed after 3 blocks; run `pbit sync` to check.
+$P --home $W/home-issuer mint 100 --to $A --issuer-key   2.22s user 0.21s system 63% cpu 3.840 total
+== alice: pbit sync (tip 120)
+Synced to block 120.
+Balance: 100 spendable
+Privacy level: very weak (1 private records in the last 144 blocks).
+== alice: pbit send 37 <bob> --self-publish --feerate 0.5  (expected refusal)
+Error: Fee rate 0.5 sat/vB is below this network's minimum of 1 sat/vB. Payments published below the minimum are mined but ignored, and the Bitcoin fee is lost. Use --feerate 1 or higher.
+exit=0
+== alice: pbit send 37 <bob> (no publish choice; expected refusal)
+Error: Choose how to publish: --relayer-fee N --relayer-address pbrt1... (recommended) or --self-publish.
+== alice: pbit send 37 <bob> --self-publish
+Synced to block 120.
+Balance: 100 spendable
+Privacy level: very weak (1 private records in the last 144 blocks).
+Building the payment and its proof...
+Privacy: publishing yourself pays the Bitcoin fee from your own Bitcoin wallet. Anyone can see that this payment came from that wallet. Use a relayer to avoid this.
+Published payment #0. Bitcoin transactions: commit d6ad5cac6e68de40004a05f2c486c4009548be2a2db2c5100f244467380bc47d, reveal 82f7313b272bc3101451afc55c6c85dde5d11bd0ca6f5cfe5cf4bcbfa87252fa.
+It counts as confirmed after 3 blocks; run `pbit sync` to check.
+$P --home $W/home-alice send 37 $BOB --self-publish  2.33s user 0.25s system 51% cpu 4.994 total
+== alice: pbit sync (tip 123)
+Payment #0 is confirmed.
+Synced to block 123.
+Balance: 63 spendable
+Privacy level: very weak (2 private records in the last 144 blocks).
+== bob: pbit sync (tip 123)
+Synced to block 123.
+Balance: 37 spendable
+Privacy level: very weak (2 private records in the last 144 blocks).
+== bob: pbit send 12 <carla> --self-publish
+Synced to block 123.
+Balance: 37 spendable
+Privacy level: very weak (2 private records in the last 144 blocks).
+Building the payment and its proof...
+Privacy: publishing yourself pays the Bitcoin fee from your own Bitcoin wallet. Anyone can see that this payment came from that wallet. Use a relayer to avoid this.
+Published payment #0. Bitcoin transactions: commit 7cc936c009ca14ebe4276d4ed54d010ea3adee154ef30e0130c79d0f6de9fef1, reveal 4b8ff984290ebfbb9672c4d1b8b4685c90fccfb8d2b1f290bb6aab47e1b0527c.
+It counts as confirmed after 3 blocks; run `pbit sync` to check.
+== alice: pbit sync (tip 126)
+Synced to block 126.
+Balance: 63 spendable
+Privacy level: very weak (3 private records in the last 144 blocks).
+== bob: pbit sync (tip 126)
+Payment #0 is confirmed.
+Synced to block 126.
+Balance: 25 spendable
+Privacy level: very weak (3 private records in the last 144 blocks).
+== carla: pbit sync (tip 126)
+Synced to block 126.
+Balance: 12 spendable
+Privacy level: very weak (3 private records in the last 144 blocks).
+== alice: pbit history
+block     118  received (mint)           100   tx 6eb5ee8a80391b241502f849b6daa76972437ffbca55d85e65ea16b516bdc8de
+block     121  sent                       37   tx 82f7313b272bc3101451afc55c6c85dde5d11bd0ca6f5cfe5cf4bcbfa87252fa
+== bob: pbit history
+block     121  received                   37   tx 82f7313b272bc3101451afc55c6c85dde5d11bd0ca6f5cfe5cf4bcbfa87252fa
+block     124  sent                       12   tx 4b8ff984290ebfbb9672c4d1b8b4685c90fccfb8d2b1f290bb6aab47e1b0527c
+== carla: pbit history
+block     124  received                   12   tx 4b8ff984290ebfbb9672c4d1b8b4685c90fccfb8d2b1f290bb6aab47e1b0527c
+real exit code of the below-floor refusal: 1

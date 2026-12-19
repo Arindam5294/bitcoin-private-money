@@ -1,0 +1,26 @@
+d2_batch_256 {"K": 1, "payload": 258, "ok": true, "commit_vsize": 154, "reveal_vsize": 196, "total": 350, "vB_per_record": 350.0, "reject": []}
+d2_batch_256 {"K": 2, "payload": 516, "ok": true, "commit_vsize": 154, "reveal_vsize": 261, "total": 415, "vB_per_record": 207.5, "reject": []}
+d2_batch_256 {"K": 8, "payload": 2064, "ok": true, "commit_vsize": 154, "reveal_vsize": 650, "total": 804, "vB_per_record": 100.5, "reject": []}
+d2_batch_256 {"K": 32, "payload": 8256, "ok": true, "commit_vsize": 154, "reveal_vsize": 2207, "total": 2361, "vB_per_record": 73.8, "reject": []}
+d2_batch_256 {"K": 32, "payload": 8192, "ok": true, "commit_vsize": 154, "reveal_vsize": 2191, "total": 2345, "vB_per_record": 73.3, "reject": []}
+e1_single {"payload": 592, "ok": true, "commit_vsize": 154, "reveal_vsize": 280, "total": 434, "reject": []}
+e1_single {"payload": 2480, "ok": true, "commit_vsize": 154, "reveal_vsize": 755, "total": 909, "reject": []}
+e1_single {"payload": 4496, "ok": true, "commit_vsize": 154, "reveal_vsize": 1262, "total": 1416, "reject": []}
+e1_single {"payload": 8592, "ok": true, "commit_vsize": 154, "reveal_vsize": 2292, "total": 2446, "reject": []}
+e1_single {"payload": 59400, "ok": true, "commit_vsize": 154, "reveal_vsize": 15067, "total": 15221, "reject": []}
+e1_single {"payload": 152400, "ok": true, "commit_vsize": 154, "reveal_vsize": 38452, "total": 38606, "reject": []}
+e2_truc_unconfirmed_commit {"payload": 592, "ok": true, "commit_vsize": 154, "reveal_vsize": 280, "total": 434, "reject": []}
+e2_truc_unconfirmed_commit {"payload": 2480, "ok": true, "commit_vsize": 154, "reveal_vsize": 755, "total": 909, "reject": []}
+e2_truc_unconfirmed_commit {"payload": 3456, "ok": true, "commit_vsize": 154, "reveal_vsize": 1000, "total": 1154, "reject": []}
+e2_truc_unconfirmed_commit {"payload": 3457, "ok": false, "commit_vsize": null, "reveal_vsize": null, "total": null, "reject": ["TRUC-violation, version=3 child tx 065731d3b2fc5b33b6145b67f781c86b9d35eef8b393fd377be9e3a54f6a52e9 (wtxid=32bcfbe1eacb3711e7cbdc83d878d0761edc8e789c79047681d10e05c22ca170) is too big: 1001 > 1000 virtual bytes", "TRUC-violation, version=3 child tx 065731d3b2fc5b33b6145b67f781c86b9d35eef8b393fd377be9e3a54f6a52e9 (wtxid=32bcfbe1eacb3711e7cbdc83d878d0761edc8e789c79047681d10e05c22ca170) is too big: 1001 > 1000 virtual bytes"]}
+e2_truc_unconfirmed_commit {"payload": 4496, "ok": false, "commit_vsize": null, "reveal_vsize": null, "total": null, "reject": ["TRUC-violation, version=3 child tx 64fa89862b76246b699c8e61f98e73128b95be906a767f14c0fa06b05b10dea7 (wtxid=9fd93b63f067607f55bdb08188dbe17aeca5f9c502e9b5704aab119faa679ac3) is too big: 1262 > 1000 virtual bytes", "TRUC-violation, version=3 child tx 64fa89862b76246b699c8e61f98e73128b95be906a767f14c0fa06b05b10dea7 (wtxid=9fd93b63f067607f55bdb08188dbe17aeca5f9c502e9b5704aab119faa679ac3) is too big: 1262 > 1000 virtual bytes"]}
+e4_batch_groth16_K32 {"K": 32, "payload": 19008, "ok": true, "commit_vsize": 154, "reveal_vsize": 4911, "total": 5065, "vB_per_record": 158.3, "reject": []}
+e5_max_records {"K": 668, "payload": 396792, "ok": true, "commit_vsize": 154, "reveal_vsize": 99902, "total": 100056, "vB_per_record": 149.8, "reject": []}
+e5_max_records {"K": 669, "payload": 397386, "ok": false, "commit_vsize": null, "reveal_vsize": null, "total": null, "reject": [null, "tx-size"]}
+e5_max_records {"K": 6, "payload": 356424, "ok": true, "commit_vsize": 154, "reveal_vsize": 89752, "total": 89906, "vB_per_record": 14984.3, "reject": []}
+e5_max_records {"K": 7, "payload": 415828, "ok": false, "commit_vsize": null, "reveal_vsize": null, "total": null, "reject": ["package-too-large", "package-too-large"]}
+e5_max_records {"K": 2, "payload": 304808, "ok": true, "commit_vsize": 154, "reveal_vsize": 76774, "total": 76928, "vB_per_record": 38464.0, "reject": []}
+e5_max_records {"K": 3, "payload": 457212, "ok": false, "commit_vsize": null, "reveal_vsize": null, "total": null, "reject": ["package-too-large", "package-too-large"]}
+e3_truc_confirmed_commit {"payload": 8592, "reveal_alone_v3_confirmed_parent": {"allowed": true, "vsize": 2292, "reject-reason": null, "reject-details": null}}
+e3_truc_confirmed_commit {"payload": 38000, "reveal_alone_v3_confirmed_parent": {"allowed": true, "vsize": 9686, "reject-reason": null, "reject-details": null}}
+e3_truc_confirmed_commit {"payload": 40000, "reveal_alone_v3_confirmed_parent": {"allowed": false, "vsize": null, "reject-reason": "TRUC-violation", "reject-details": "TRUC-violation, version=3 tx 049c079eca5f16775a25f39e75fbe2157d642292f76cf929fa887436d4aa121b (wtxid=5241e4ba879a1426f9e60c0017bf24f70360ffc537c69db941bf6db78cbca82a) is too big: 10189 > 10000 virtual bytes"}}

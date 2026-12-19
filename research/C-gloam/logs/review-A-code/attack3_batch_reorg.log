@@ -1,0 +1,36 @@
+Published payment #1. Bitcoin transactions: commit acdd3160d8cfd6bed418160d83bf189f9e3c887a25f14a9072cb8f25ae74a7f0, reveal dec8ed72824b8b826c0dcb3883ae88c314d71f5f5beeb3054319eeb8286a689a.
+Synced to block 151.
+Balance: 11 spendable
+T=152 hash=0d3615b14df7bd65648d3e9d350e9010ce45f841289150eaebd252d07e5f2853 (empty block, will be the anchor of the shallow record)
+== H: alice (anchor depth 3) pays carla 1, fee 1 to R
+Payment #4 is ready. Hand it to your relayer:
+Wrote payment #4 (664 bytes) to research/C-gloam/w2/atk3_H.pbit.
+== M: issuer with 1-confirmation anchor build pays bob 1, fee 1 to R
+Payment #2 is ready. Hand it to your relayer:
+Wrote payment #2 (664 bytes) to research/C-gloam/w2/atk3_M.pbit.
+atk3_H.pbit anchor_height 150 expiry 296
+atk3_M.pbit anchor_height 152 expiry 296
+{"checked_at_height":153,"fee":1,"nf0":"1effe80a39fcf00231646b651afb43433008e3d3e0cfe2d38968f803010b4247","queued":1}
+{"checked_at_height":153,"fee":1,"nf0":"7aeac875b54356618048aaa6ba2de16e0938bc240a0a8a30cfe1f436eb6e0d72","queued":2}
+== relayer publish (batch)
+{"commit":"00bfdf5827a7a772a3d7eae1512d945d77e9dde93ef73a40491490eb82e8bcc6","fee_sat":936,"left_in_queue":0,"published":2,"reveal":"2b7a4faa1ce433cef9312080c9d3f6497053b56748ef3289ac6305ea3b95fdcd","reveal_vsize":468}
+== reorg: invalidate T=152 (0d3615b14df7bd65648d3e9d350e9010ce45f841289150eaebd252d07e5f2853), mine a different empty 152, then 153
+{"hash":"5769f66e3f68b63f9829cf2590e74e557ea977e03e55070b2a641dd1b839824f"}
+new 152 hash 5769f66e3f68b63f9829cf2590e74e557ea977e03e55070b2a641dd1b839824f (old 0d3615b14df7bd65648d3e9d350e9010ce45f841289150eaebd252d07e5f2853)
+batch reveal in mempool: true
+batch reveal confirmations: 1 (block height 153)
+  reject 2b7a4faa1ce433cef9312080c9d3f6497053b56748ef3289ac6305ea3b95fdcd:0:0 BatchProof
+  reject 2b7a4faa1ce433cef9312080c9d3f6497053b56748ef3289ac6305ea3b95fdcd:0:1 BatchProof
+{"applied":40,"digest":"89a5d575dfbd33ce6e33e748873b9268cd49a971710bf6dc395f0c33af631145","hash":"5aebd8175df3631c88815eeea8262ae31d1ce06c5dc1ed43d85dc14bbedde7b5","rolled_back":0,"tip":153}
+== victim state after the void batch
+Balance: 10 spendable
+waiting #4    sent                        1   to pbrt1qrtpw64…lutr8u  [exported; valid until block 296]
+== relayer re-check of M after the reorg (anchor hash changed)
+Error: record refused: BadProof
+== re-publish H alone
+{"checked_at_height":154,"fee":1,"nf0":"1effe80a39fcf00231646b651afb43433008e3d3e0cfe2d38968f803010b4247","queued":3}
+{"commit":"325bbb7db1e40434675546e1cb16fe2d8afd53cf759fd65af2fc871a760061c5","fee_sat":600,"left_in_queue":0,"published":1,"reveal":"2f528d1301f5b21e8d290a87fee426d711613e7c4c490012896a7dcaf9cd197e","reveal_vsize":300}
+Balance: 11 spendable
+Note: the chain reorganised; 1 block(s) were replaced.
+Synced to block 156.
+Balance: 56 spendable

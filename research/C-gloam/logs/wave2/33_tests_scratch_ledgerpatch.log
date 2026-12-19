@@ -1,0 +1,30 @@
+   Compiling pbit-wallet v0.0.1 (<scratchpad>/ws-c-tests-1797696811/crates/pbit-wallet)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.03s
+     Running unittests src/main.rs (target/debug/build/pbit-wallet/1e45aaea82f9bbcd/out/pbit-1e45aaea82f9bbcd)
+
+running 19 tests
+test plan::tests::anchor_has_three_confirmations ... ok
+test plan::tests::pair_when_no_single_note_covers ... ok
+test plan::tests::anchor_floor_is_activation_minus_one ... ok
+test plan::tests::single_note_preferred_smallest_that_covers ... ok
+test plan::tests::errors_are_distinguished ... ok
+test privacy::tests::matching_amounts_and_hints ... ok
+test plan::tests::feerate_floor ... ok
+test config::tests::load_resolves_relative_paths_and_checks_network ... ok
+test keys::tests::bad_words_are_rejected ... ok
+test privacy::tests::delay_range_and_variance ... ok
+test keys::tests::generate_and_parse ... ok
+test store::tests::create_load_and_refuse_overwrite ... ok
+test store::tests::deleting_the_cache_keeps_the_wallet_and_outbox ... ok
+test scenario_tests::zero_public_amounts_are_refused_before_proving ... ok
+test backend::tests::proving_key_pin_is_checked_before_proving ... ok
+test scenario_tests::every_record_gets_a_fresh_ephemeral_key ... ok
+test scenario_tests::alice_bob_carla_63_25_12_and_restore has been running for over 60 seconds
+test scenario_tests::first_mint_anchors_on_the_block_before_activation has been running for over 60 seconds
+test scenario_tests::relayer_fee_two_inputs_and_rejections has been running for over 60 seconds
+test scenario_tests::first_mint_anchors_on_the_block_before_activation ... ok
+test scenario_tests::alice_bob_carla_63_25_12_and_restore ... ok
+test scenario_tests::relayer_fee_two_inputs_and_rejections ... ok
+
+test result: ok. 19 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 154.89s
+

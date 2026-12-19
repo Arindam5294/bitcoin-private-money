@@ -1,0 +1,16 @@
+== base vault 0x39E28Cde55CAB798874746ac52cb4B5Cc99a0194
+owner 0x8da5cb5b 
+verifier 0x2b7ac3f3 
+shieldVerifier 0xc044d789 
+withdrawFeeBps 0x7aca2b59 
+feeRecipient 0x46904840 
+setupMode 0x13bf8126 
+nextIndex 0xfc7e9c6f 
+== base vault 0xecba273cbece6b3b26d8f5c95c52a9685fab45c6
+owner 0x8da5cb5b 
+verifier 0x2b7ac3f3 
+shieldVerifier 0xc044d789 
+withdrawFeeBps 0x7aca2b59 
+feeRecipient 0x46904840 
+setupMode 0x13bf8126 
+nextIndex 0xfc7e9c6f 

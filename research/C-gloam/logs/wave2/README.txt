@@ -1,0 +1,24 @@
+Wave 2 (C) — regtest end-to-end, 2026-12-17 ~11:10–11:25 UTC
+Node: bitcoind v32.1.0 -regtest, datadir research/C-gloam/w2/regtest, rpc 18503, p2p 18513, -listen=0 -connect=0,
+      chain=regtest checked before use; stopped at height 142 (99_final_chain.json).
+ord 0.29.2 server 127.0.0.1:18523 (data research/C-gloam/w2/ord), stopped.
+Binaries: target/release/pbit (C), pbit-ledger (B), pbit-relayer (A), examples/regtest_deployment (C).
+Deployment: INSECURE single-party Groth16 keys (seed = SHA256 of a label, not logged); VK inscribed
+  d34c3cc0…i0; manifest inscribed 6319681417e8…26cai0, activation 115; ord serves manifest bytes with the same
+  SHA256 (f6e3beb3…). Issuer test key kept in w2/deploy/issuer.key (0600), never printed.
+Files:
+  10_inscribe_vk.json, 11_inscribe_manifest.json   ord outputs (mnemonic field removed)
+  20_scenario.log      init x4 (backup words filtered out), mint 100, Alice->Bob 37, Bob->Carla 12, feerate floor
+  21_restore.log       cache+ledger deleted; restore from words+birth; late birth; bad words
+  22_digests.log       state digests of 6 wallet ledgers agree (2f387320… at 126)
+  23_relayer_burn.log  fee note to relayer address, export-record (664 B), self-publish fallback; burn 5 with warnings
+  24_reorg.log         invalidate/reconsider block 130; outbox finality under reorg
+  25_relayer_e2e.log   payment through A's pbit-relayer; Bob's Core wallet not involved; digests agree (31044a19…)
+  30_tests.log         cargo test pbit-core (encryption, address) + pbit-wallet; Node vector cross-check
+
+Later additions (2026-12-17/19):
+  31_tests_draft07.log            cargo test pbit-wallet after DRAFT 0.6/0.7 changes: 18/18 (shared workspace, before the ledger break)
+  32_carrier_sighash_fee.log      4 self-published carriers: 1 input, 64-byte (SIGHASH_DEFAULT) signature, fee inside the carrier, 2 sat/vB
+  33_tests_scratch_ledgerpatch.log  cargo test pbit-wallet in a scratch copy where only pbit-ledger/src/lib.rs:317 is patched
+                                  to the new pbit-btc extract_envelopes(tx, prevouts) signature (URGENT W2-3)
+  ../review-A-code/               attacks for REVIEW-of-A-code.md (non-canonical envelopes, relayer fee note, batch void by reorg)

@@ -1,0 +1,24 @@
+== bob: delete cache.json and ledger.json only, then sync
+cache.json
+ledger.json
+wallet.json
+Not synced yet. Run `pbit sync`.
+Synced to block 126.
+Balance: 25 spendable
+Privacy level: very weak (3 private records in the last 144 blocks).
+block     121  received                   37   tx 82f7313b272bc3101451afc55c6c85dde5d11bd0ca6f5cfe5cf4bcbfa87252fa
+block     124  sent                       12   tx 4b8ff984290ebfbb9672c4d1b8b4685c90fccfb8d2b1f290bb6aab47e1b0527c
+== bob2: restore from words + birth height 117 into an empty directory
+Wallet restored in research/C-gloam/w2/home-bob2. Run `pbit sync` to find your funds (scanning from block 117).
+Synced to block 126.
+Balance: 25 spendable
+Privacy level: very weak (3 private records in the last 144 blocks).
+block     121  received                   37   tx 82f7313b272bc3101451afc55c6c85dde5d11bd0ca6f5cfe5cf4bcbfa87252fa
+block     124  sent                       12   tx 4b8ff984290ebfbb9672c4d1b8b4685c90fccfb8d2b1f290bb6aab47e1b0527c
+same address: yes
+== bob3: same words, birth height 125 (after the payment): funds not found
+Synced to block 126.
+Balance: 0 spendable
+Privacy level: very weak (0 private records in the last 144 blocks).
+== bad words
+Error: These words are not a valid backup (the mnemonic has an invalid checksum).

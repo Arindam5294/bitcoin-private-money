@@ -1,0 +1,44 @@
+Agente C — registro di esecuzione
+=================================
+Data UTC: 2026-12-16, inizio 12:55:33 UTC (date -u), fine ~13:25 UTC; addendum 13:35 UTC (eprint 2026/2831, U1-bis, U6).
+Host: Apple M4, macOS Darwin 25.6.0. Strumenti: curl, git, jq, python3 3.9.6 (-I), node v24.15.0 (OpenSSL 3.5.5).
+Rete: accesso web disponibile. Nessun nodo bitcoind avviato (C non ha eseguito esperimenti regtest in questa ondata).
+Nessuna transazione, nessun account, nessuno script di terzi eseguito.
+
+1) Pagine web
+   curl -sL https://www.gloam.trade/<path> -o web/gloam_<path>.html   (34 pagine)
+   python3 -I <scratch>/h2t.py file.html links > file.txt              (estrazione testo e link)
+   curl EF blog, Cointelegraph, L2BEAT privacy + 8 progetti -> web/*.html, web/*.txt
+
+2) Repository (in ../src, clone --depth 1, GIT_TERMINAL_PROMPT=0)
+   gloamtrade/gloam@fe67a83, Railgun-Privacy/contract@36bcf5e, 0xbow-io/privacy-pools-core@6f82c0b,
+   tornadocash/tornado-core@1ef6a26, ScopeLift/umbra-protocol@8def54a, starkware-libs/starknet-privacy@11664fb
+   Solo lettura (grep/sed/cat). Nessuna installazione, build o test.
+
+3) Explorer (sola lettura, eth.blockscout.com API v2) -> chain/
+   addresses/<addr>, addresses/<addr>/logs, transactions/<hash>, smart-contracts/<addr>
+   Tentativi falliti: /api?module=proxy (Unknown module), /api/eth-rpc (rate limit),
+   base.blockscout.com (sfida Cloudflare, abbandonata).
+   Selettori calcolati con keccak puro Python (<scratch>/keccak.py), verificati su owner()=0x8da5cb5b
+   e transfer(address,uint256)=0xa9059cbb.
+
+4) Misura locale [REPL]
+   node repl_scan_bench.mjs 3000   (3 esecuzioni) -> repl_scan_bench.txt
+   Esiti (µs/op, mediana delle 3): P-256 ECDH 32,46; X25519 16,64; ML-KEM-768 decaps 15,32;
+   AES-256-GCM 200 B 1,64. Ciphertext ML-KEM 1088 B.
+   Limiti: OpenSSL nativo, singolo thread, nessun warm-up separato; non è il percorso browser di Gloam
+   (WebCrypto + @noble/post-quantum).
+
+5) Consegne
+   URGENT.md, projects.csv, sources.md, queries.md scritti nella directory.
+   REPORT.md: la scrittura è stata bloccata dall'ambiente ("Subagents should return findings as text").
+   Il testo completo è nel messaggio finale al coordinatore, che può salvarlo in research/C-gloam/REPORT.md.
+
+6) Revisione incrociata di A (richiesta del coordinatore)
+   Nodo C: bitcoind v32.1.0 -regtest -datadir=research/C-gloam/regtest -listen=0 -connect=0 -dnsseed=0
+           -rpcport=18503 -port=18513 -txindex=1; chain=regtest verificato; fermato a fine lavoro (altezza 128).
+   ord 0.29.2: --regtest, data-dir research/C-gloam/ord-data, server 127.0.0.1:18523; fermato.
+   Script (codice di C; primitive BIP340 da third_party/bips): review-A-scripts/clib.py, reader.py,
+     t0_selftest.py, t1_single_acp.py, t2_p2a_1p1c.py, t3_discriminant.py, t3b_opreturn.py,
+     t4_sizes.py, t5_batch_54.py, t6_stack_malleability.py   (eseguiti con python3 -I)
+   Log: logs/review-A/*. Esito: REVIEW-of-A.md.

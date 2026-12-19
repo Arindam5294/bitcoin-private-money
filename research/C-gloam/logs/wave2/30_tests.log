@@ -1,0 +1,31 @@
+test encryption::tests::invalid_epk_is_rejected ... ok
+test encryption::tests::layout_matches_spec ... ok
+test address::tests::roundtrip_and_length ... ok
+test address::tests::non_zero_padding_is_rejected ... ok
+test encryption::tests::sender_shared_secret_equals_recipient_shared_secret ... ok
+test encryption::tests::roundtrip_each_recipient_opens_only_its_outputs ... ok
+test address::tests::malformed_addresses_are_rejected ... ok
+test address::tests::canonical_vectors ... ok
+test encryption::tests::unknown_version_and_non_canonical_asset_are_rejected ... ok
+test encryption::tests::any_altered_byte_is_rejected ... ok
+test encryption::tests::canonical_vectors ... ok
+test result: ok. 11 passed; 0 failed; 0 ignored; 0 measured; 19 filtered out; finished in 0.01s
+test plan::tests::anchor_has_three_confirmations ... ok
+test plan::tests::single_note_preferred_smallest_that_covers ... ok
+test plan::tests::feerate_floor ... ok
+test privacy::tests::matching_amounts_and_hints ... ok
+test plan::tests::pair_when_no_single_note_covers ... ok
+test plan::tests::errors_are_distinguished ... ok
+test keys::tests::bad_words_are_rejected ... ok
+test privacy::tests::delay_range_and_variance ... ok
+test keys::tests::generate_and_parse ... ok
+test store::tests::create_load_and_refuse_overwrite ... ok
+test config::tests::load_resolves_relative_paths_and_checks_network ... ok
+test store::tests::deleting_the_cache_keeps_the_wallet_and_outbox ... ok
+test scenario_tests::alice_bob_carla_63_25_12_and_restore has been running for over 60 seconds
+test scenario_tests::relayer_fee_two_inputs_and_rejections has been running for over 60 seconds
+test scenario_tests::alice_bob_carla_63_25_12_and_restore ... ok
+test scenario_tests::relayer_fee_two_inputs_and_rejections ... ok
+test result: ok. 14 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 228.54s
+{"node":"v24.15.0","openssl":"3.5.5","passed":57,"failed":0}
+77559933361b638fceccfc35f8ea37e40ec5ebfbfe080660006d120fdaf7f760  Cargo.lock

@@ -1,0 +1,28 @@
+== relayer init
+{"address":"pbrt1qz2l832hg6lua2naqkudef2vt05lr0v426wln6gkgdghh2g226jxgqc8hp3zgxcdqre5r7c0e3ldk0eywednarftkw2m00v0ps03uzx42vmtlqul","min_fee":1,"tip":139}
+relayer address pbrt1qz2l832hg6lua2n...
+== bob: pbit send 4 <carla> --relayer-fee 1 --relayer-address <relayer>
+Building the payment and its proof...
+Payment #1 is ready. Hand it to your relayer:
+  pbit export-record --id 1 --out payment-1.pbit
+If the relayer does not publish it before block 283, run `pbit publish --id 1` or use another relayer.
+Wrote payment #1 (664 bytes) to research/C-gloam/w2/bob-payment.pbit.
+The file reveals nothing about you; send it to any relayer over any channel. It is valid until block 283.
+== relayer submit + publish
+{"checked_at_height":140,"fee":1,"nf0":"4da25fac61e8be3b6e923ebdf8dbfaacc61cf31757779f7bda2b8538d47f6e73","queued":0}
+{"commit":"13bc6cf97241155c014cc46c5663417cb3298662f7d97524e982b089f69de520","fee_sat":600,"left_in_queue":0,"published":1,"reveal":"aa2532fa5c7880d3b562002d93c36f3a4b55f24f9a1812da6d07287e2b01bbc9","reveal_vsize":300}
+== bob sync
+Synced to block 142.
+Balance: 20 spendable
+Privacy level: very weak (7 private records in the last 144 blocks).
+== carla sync
+Synced to block 142.
+Balance: 10 spendable
+Privacy level: very weak (7 private records in the last 144 blocks).
+{"address":"pbrt1qz2l832hg6lua2naqkudef2vt05lr0v426wln6gkgdghh2g226jxgqc8hp3zgxcdqre5r7c0e3ldk0eywednarftkw2m00v0ps03uzx42vmtlqul","digest":"31044a19d93704bdd0a580255ec88f43ea93338b392e04e5dbab50f692b7e812","published_batches":1,"queue":0,"tip":142}
+wallet relayer knows 13bc6cf97241: yes13bc6cf97241155c014cc46c5663417cb3298662f7d97524e982b089f69de520
+wallet relayer knows aa2532fa5c78: yesaa2532fa5c7880d3b562002d93c36f3a4b55f24f9a1812da6d07287e2b01bbc9
+wallet bob knows 13bc6cf97241: no
+wallet bob knows aa2532fa5c78: no
+bob digest 31044a19d93704bdd0a580255ec88f43ea93338b392e04e5dbab50f692b7e812
+carla digest 31044a19d93704bdd0a580255ec88f43ea93338b392e04e5dbab50f692b7e812

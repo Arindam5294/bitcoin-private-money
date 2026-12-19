@@ -1,0 +1,32 @@
+== 2a: Bob's record pays its fee note (1) to Carla's address, submitted to relayer R
+Payment #2 is ready. Hand it to your relayer:
+Wrote payment #2 (664 bytes) to research/C-gloam/w2/atk2a.pbit.
+Error: missing field `nf_acc` at line 1 column 3027
+== 2b: Carla's record pays R a fee of 0 (< min_fee 1)
+Payment #1 is ready. Hand it to your relayer:
+Wrote payment #1 (664 bytes) to research/C-gloam/w2/atk2b.pbit.
+Error: missing field `nf_acc` at line 1 column 3027
+== 2c: already-spent record (attack-1 record, now on chain)
+Error: missing field `nf_acc` at line 1 column 3027
+== finding: relayer cannot open a ledger.json written before the Δ5 format change; rebuilding only ledger.json with pbit-ledger sync
+{"applied":35,"digest":"97759bc3e7472250fec686a4c8ab794a10e2e95ac23f550de01faf667bbf3ef3","hash":"484531715cc647f350c414db4659341c00724ddbacbd31f49c54d4eec3a92d5a","rolled_back":0,"tip":148}
+== submit atk2a
+Error: record refused: FeeNoteUnreadable
+== submit atk2b
+Error: record refused: FeeTooLow { got: 0, min: 1 }
+== submit atk1
+Error: record refused: Ledger(NullifierSpent)
+{"tip":148,"queue":0,"digest":"97759bc3e7472250fec686a4c8ab794a10e2e95ac23f550de01faf667bbf3ef3"}
+== 2d: same record resubmitted while its first publication is still unconfirmed
+Payment #2 is ready. Hand it to your relayer:
+Wrote payment #2 (664 bytes) to research/C-gloam/w2/atk2d.pbit.
+{"checked_at_height":157,"fee":1,"nf0":"58fcc9e85b2244748f897461a87ddb8d9d4fea64969583ac1572cb2869905a61","queued":4}
+{"commit":"c38ead95c1510728ed7aac44148a58a99cc72226d3e1ce3eea5b42acc611ae3b","fee_sat":600,"left_in_queue":0,"published":1,"reveal":"38d1d783526ae8f03f25f9c5d30421591bec695b0ffba485d4e4ff8a478789ab","reveal_vsize":300}
+-- resubmit before any block
+{"checked_at_height":157,"fee":1,"nf0":"58fcc9e85b2244748f897461a87ddb8d9d4fea64969583ac1572cb2869905a61","queued":5}
+{"commit":"82e4364c91da56ed15002733078aa84ee31c7881a3e31dba624bb73c037dc825","fee_sat":600,"left_in_queue":0,"published":1,"reveal":"e397b2d19ea840e7549f55a9c2cf3194e50eb8ca8728282ed6cb01666c66a653","reveal_vsize":300}
+mempool txs: 4
+155 7fb7afc4e857554edee0fdc8620cedea589c837660b9a65a6d237119a8da3e8b c159c340198a30d46f62c612a2653ae19d30439fe9d80a4c8bcae3776c1b4547 accepted=0 rejected=0
+156 17a6e505a0dad58e608fed56044fd5ff04c467c2f1f491d03dddf9bf761fb4c4 c0f34d54b8797feeedd68846410263099b51a5b628aa64f0db43b0a815113ace accepted=0 rejected=0
+157 255d4a8e419be656c3bf567c03abd4320ce202a1d48b092760632d48b25b2b6d 6ca0217f956d32b085b01b3325d2bddbbac7dc5a17e9b977866612beac9a91f2 accepted=1 rejected=1
+  reject 38d1d783526ae8f03f25f9c5d30421591bec695b0ffba485d4e4ff8a478789ab:0:0 NullifierSpent

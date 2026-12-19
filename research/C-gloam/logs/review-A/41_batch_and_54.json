@@ -1,0 +1,411 @@
+{
+ "d2_batch_256": [
+  {
+   "payload": 258,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 196,
+   "total": 350,
+   "my_reveal_vsize": 196,
+   "my_reveal_weight": 784,
+   "reject": [],
+   "raw_if_rejected": null,
+   "K": 1,
+   "rec_len": 256,
+   "prefix": 2,
+   "vB_per_record": 350.0
+  },
+  {
+   "payload": 516,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 261,
+   "total": 415,
+   "my_reveal_vsize": 261,
+   "my_reveal_weight": 1042,
+   "reject": [],
+   "raw_if_rejected": null,
+   "K": 2,
+   "rec_len": 256,
+   "prefix": 2,
+   "vB_per_record": 207.5
+  },
+  {
+   "payload": 2064,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 650,
+   "total": 804,
+   "my_reveal_vsize": 650,
+   "my_reveal_weight": 2599,
+   "reject": [],
+   "raw_if_rejected": null,
+   "K": 8,
+   "rec_len": 256,
+   "prefix": 2,
+   "vB_per_record": 100.5
+  },
+  {
+   "payload": 8256,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 2207,
+   "total": 2361,
+   "my_reveal_vsize": 2207,
+   "my_reveal_weight": 8827,
+   "reject": [],
+   "raw_if_rejected": null,
+   "K": 32,
+   "rec_len": 256,
+   "prefix": 2,
+   "vB_per_record": 73.8
+  },
+  {
+   "payload": 8192,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 2191,
+   "total": 2345,
+   "my_reveal_vsize": 2191,
+   "my_reveal_weight": 8763,
+   "reject": [],
+   "raw_if_rejected": null,
+   "K": 32,
+   "rec_len": 256,
+   "prefix": 0,
+   "vB_per_record": 73.3
+  }
+ ],
+ "e1_single": [
+  {
+   "payload": 592,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 280,
+   "total": 434,
+   "my_reveal_vsize": 280,
+   "my_reveal_weight": 1119,
+   "reject": [],
+   "raw_if_rejected": null
+  },
+  {
+   "payload": 2480,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 755,
+   "total": 909,
+   "my_reveal_vsize": 755,
+   "my_reveal_weight": 3018,
+   "reject": [],
+   "raw_if_rejected": null
+  },
+  {
+   "payload": 4496,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 1262,
+   "total": 1416,
+   "my_reveal_vsize": 1262,
+   "my_reveal_weight": 5046,
+   "reject": [],
+   "raw_if_rejected": null
+  },
+  {
+   "payload": 8592,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 2292,
+   "total": 2446,
+   "my_reveal_vsize": 2292,
+   "my_reveal_weight": 9166,
+   "reject": [],
+   "raw_if_rejected": null
+  },
+  {
+   "payload": 59400,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 15067,
+   "total": 15221,
+   "my_reveal_vsize": 15067,
+   "my_reveal_weight": 60267,
+   "reject": [],
+   "raw_if_rejected": null
+  },
+  {
+   "payload": 152400,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 38452,
+   "total": 38606,
+   "my_reveal_vsize": 38452,
+   "my_reveal_weight": 153805,
+   "reject": [],
+   "raw_if_rejected": null
+  }
+ ],
+ "e2_truc_unconfirmed_commit": [
+  {
+   "payload": 592,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 280,
+   "total": 434,
+   "my_reveal_vsize": 280,
+   "my_reveal_weight": 1119,
+   "reject": [],
+   "raw_if_rejected": null
+  },
+  {
+   "payload": 2480,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 755,
+   "total": 909,
+   "my_reveal_vsize": 755,
+   "my_reveal_weight": 3018,
+   "reject": [],
+   "raw_if_rejected": null
+  },
+  {
+   "payload": 3456,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 1000,
+   "total": 1154,
+   "my_reveal_vsize": 1000,
+   "my_reveal_weight": 4000,
+   "reject": [],
+   "raw_if_rejected": null
+  },
+  {
+   "payload": 3457,
+   "ok": false,
+   "commit_vsize": null,
+   "reveal_vsize": null,
+   "total": null,
+   "my_reveal_vsize": 1001,
+   "my_reveal_weight": 4001,
+   "reject": [
+    "TRUC-violation, version=3 child tx 065731d3b2fc5b33b6145b67f781c86b9d35eef8b393fd377be9e3a54f6a52e9 (wtxid=32bcfbe1eacb3711e7cbdc83d878d0761edc8e789c79047681d10e05c22ca170) is too big: 1001 > 1000 virtual bytes",
+    "TRUC-violation, version=3 child tx 065731d3b2fc5b33b6145b67f781c86b9d35eef8b393fd377be9e3a54f6a52e9 (wtxid=32bcfbe1eacb3711e7cbdc83d878d0761edc8e789c79047681d10e05c22ca170) is too big: 1001 > 1000 virtual bytes"
+   ],
+   "raw_if_rejected": [
+    {
+     "txid": "dcdfb94bcfeae52c71ab70589ea18d90b9f25da9b673c8c307a8bd2ba7485e92",
+     "wtxid": "12345895d1b155e3d4c0338f2214a443036ec6fc76134b02e6c04cdc1b49db82",
+     "package-error": "TRUC-violation, version=3 child tx 065731d3b2fc5b33b6145b67f781c86b9d35eef8b393fd377be9e3a54f6a52e9 (wtxid=32bcfbe1eacb3711e7cbdc83d878d0761edc8e789c79047681d10e05c22ca170) is too big: 1001 > 1000 virtual bytes"
+    },
+    {
+     "txid": "065731d3b2fc5b33b6145b67f781c86b9d35eef8b393fd377be9e3a54f6a52e9",
+     "wtxid": "32bcfbe1eacb3711e7cbdc83d878d0761edc8e789c79047681d10e05c22ca170",
+     "package-error": "TRUC-violation, version=3 child tx 065731d3b2fc5b33b6145b67f781c86b9d35eef8b393fd377be9e3a54f6a52e9 (wtxid=32bcfbe1eacb3711e7cbdc83d878d0761edc8e789c79047681d10e05c22ca170) is too big: 1001 > 1000 virtual bytes"
+    }
+   ]
+  },
+  {
+   "payload": 4496,
+   "ok": false,
+   "commit_vsize": null,
+   "reveal_vsize": null,
+   "total": null,
+   "my_reveal_vsize": 1262,
+   "my_reveal_weight": 5046,
+   "reject": [
+    "TRUC-violation, version=3 child tx 64fa89862b76246b699c8e61f98e73128b95be906a767f14c0fa06b05b10dea7 (wtxid=9fd93b63f067607f55bdb08188dbe17aeca5f9c502e9b5704aab119faa679ac3) is too big: 1262 > 1000 virtual bytes",
+    "TRUC-violation, version=3 child tx 64fa89862b76246b699c8e61f98e73128b95be906a767f14c0fa06b05b10dea7 (wtxid=9fd93b63f067607f55bdb08188dbe17aeca5f9c502e9b5704aab119faa679ac3) is too big: 1262 > 1000 virtual bytes"
+   ],
+   "raw_if_rejected": [
+    {
+     "txid": "06fd5fdfe5e994a68980a48a30d024662a145fef95bab9965094ede45fdfb0f9",
+     "wtxid": "11370b8b441c4cec712ce3474232781ec07682334c424fe545b7beb957d2eca1",
+     "package-error": "TRUC-violation, version=3 child tx 64fa89862b76246b699c8e61f98e73128b95be906a767f14c0fa06b05b10dea7 (wtxid=9fd93b63f067607f55bdb08188dbe17aeca5f9c502e9b5704aab119faa679ac3) is too big: 1262 > 1000 virtual bytes"
+    },
+    {
+     "txid": "64fa89862b76246b699c8e61f98e73128b95be906a767f14c0fa06b05b10dea7",
+     "wtxid": "9fd93b63f067607f55bdb08188dbe17aeca5f9c502e9b5704aab119faa679ac3",
+     "package-error": "TRUC-violation, version=3 child tx 64fa89862b76246b699c8e61f98e73128b95be906a767f14c0fa06b05b10dea7 (wtxid=9fd93b63f067607f55bdb08188dbe17aeca5f9c502e9b5704aab119faa679ac3) is too big: 1262 > 1000 virtual bytes"
+    }
+   ]
+  }
+ ],
+ "e4_batch_groth16_K32": {
+  "payload": 19008,
+  "ok": true,
+  "commit_vsize": 154,
+  "reveal_vsize": 4911,
+  "total": 5065,
+  "my_reveal_vsize": 4911,
+  "my_reveal_weight": 19642,
+  "reject": [],
+  "raw_if_rejected": null,
+  "K": 32,
+  "rec_len": 592,
+  "prefix": 2,
+  "vB_per_record": 158.3
+ },
+ "e5_max_records": [
+  {
+   "payload": 396792,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 99902,
+   "total": 100056,
+   "my_reveal_vsize": 99902,
+   "my_reveal_weight": 399607,
+   "reject": [],
+   "raw_if_rejected": null,
+   "K": 668,
+   "rec_len": 592,
+   "prefix": 2,
+   "vB_per_record": 149.8
+  },
+  {
+   "payload": 397386,
+   "ok": false,
+   "commit_vsize": null,
+   "reveal_vsize": null,
+   "total": null,
+   "my_reveal_vsize": 100052,
+   "my_reveal_weight": 400205,
+   "reject": [
+    null,
+    "tx-size"
+   ],
+   "raw_if_rejected": [
+    {
+     "txid": "1dbaa0fa05347690200ccb2f803de85a58cd05da01ab84a0cce5f4c05ef1a56f",
+     "wtxid": "c9c902c2131911580265442e5118b7be9deadadffa29b7f45b1280ce7549baa6"
+    },
+    {
+     "txid": "962313f2d36e950567267170eea87093739a97fee396e0948ae0ee66c7dc54ba",
+     "wtxid": "b1ba59e77a76d966994d90c4bb74387e7320a147364b21ba58592c51d0b0fb4d",
+     "allowed": false,
+     "reject-reason": "tx-size",
+     "reject-details": "tx-size"
+    }
+   ],
+   "K": 669,
+   "rec_len": 592,
+   "prefix": 2
+  },
+  {
+   "payload": 356424,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 89752,
+   "total": 89906,
+   "my_reveal_vsize": 89752,
+   "my_reveal_weight": 359006,
+   "reject": [],
+   "raw_if_rejected": null,
+   "K": 6,
+   "rec_len": 59400,
+   "prefix": 4,
+   "vB_per_record": 14984.3
+  },
+  {
+   "payload": 415828,
+   "ok": false,
+   "commit_vsize": null,
+   "reveal_vsize": null,
+   "total": null,
+   "my_reveal_vsize": 104689,
+   "my_reveal_weight": 418753,
+   "reject": [
+    "package-too-large",
+    "package-too-large"
+   ],
+   "raw_if_rejected": [
+    {
+     "txid": "89c51bea4f4d175e35a6f2532f9f93e3f5ea03691fc0273a4576156249fe89b2",
+     "wtxid": "2fa145e125fe937dc6c6f9f6e14802d9a6da113ea3d31e2aa004ef6d14b7cca6",
+     "package-error": "package-too-large"
+    },
+    {
+     "txid": "7a13faa9c68d4644ac302d3f9ba44a03217a6105cd1eb56f29ca8870b6933cc3",
+     "wtxid": "06281cfedf8578d1feee89cb2b710fa800d9fac497478bd106cc210ac37fdde9",
+     "package-error": "package-too-large"
+    }
+   ],
+   "K": 7,
+   "rec_len": 59400,
+   "prefix": 4
+  },
+  {
+   "payload": 304808,
+   "ok": true,
+   "commit_vsize": 154,
+   "reveal_vsize": 76774,
+   "total": 76928,
+   "my_reveal_vsize": 76774,
+   "my_reveal_weight": 307093,
+   "reject": [],
+   "raw_if_rejected": null,
+   "K": 2,
+   "rec_len": 152400,
+   "prefix": 4,
+   "vB_per_record": 38464.0
+  },
+  {
+   "payload": 457212,
+   "ok": false,
+   "commit_vsize": null,
+   "reveal_vsize": null,
+   "total": null,
+   "my_reveal_vsize": 115094,
+   "my_reveal_weight": 460376,
+   "reject": [
+    "package-too-large",
+    "package-too-large"
+   ],
+   "raw_if_rejected": [
+    {
+     "txid": "a5c57199989f979b8e10bceef43d436dc9bcb05ad727d85087f4715ea11c8ab0",
+     "wtxid": "57a3681e29ddc9e8d18fdaa8ccc8d7fd1fb6b0c4bd1110092f9e9b2914f9cae5",
+     "package-error": "package-too-large"
+    },
+    {
+     "txid": "8401a62b9508ebacc9e5bfca67a963e4607d43285a3c6a688b9ce35317a109ba",
+     "wtxid": "ee36cbbaf13d2aa7c5dafdba38baa0751dd6bf9ef4025c9d308d27caf2f86a8c",
+     "package-error": "package-too-large"
+    }
+   ],
+   "K": 3,
+   "rec_len": 152400,
+   "prefix": 4
+  }
+ ],
+ "e3_truc_confirmed_commit": [
+  {
+   "payload": 8592,
+   "reveal_alone_v3_confirmed_parent": {
+    "allowed": true,
+    "vsize": 2292,
+    "reject-reason": null,
+    "reject-details": null
+   },
+   "my_vsize": 2292
+  },
+  {
+   "payload": 38000,
+   "reveal_alone_v3_confirmed_parent": {
+    "allowed": true,
+    "vsize": 9686,
+    "reject-reason": null,
+    "reject-details": null
+   },
+   "my_vsize": 9686
+  },
+  {
+   "payload": 40000,
+   "reveal_alone_v3_confirmed_parent": {
+    "allowed": false,
+    "vsize": null,
+    "reject-reason": "TRUC-violation",
+    "reject-details": "TRUC-violation, version=3 tx 049c079eca5f16775a25f39e75fbe2157d642292f76cf929fa887436d4aa121b (wtxid=5241e4ba879a1426f9e60c0017bf24f70360ffc537c69db941bf6db78cbca82a) is too big: 10189 > 10000 virtual bytes"
+   },
+   "my_vsize": 10189
+  }
+ ]
+}

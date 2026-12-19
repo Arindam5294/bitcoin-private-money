@@ -1,0 +1,26 @@
+Payment #3 is ready. Hand it to your relayer:
+Wrote payment #3 (664 bytes) to research/C-gloam/w2/atk1.pbit.
+nullifiers before: 14
+{"commit":"424b2041b50969bcd3e6fbbedf233e279e2dc8255d5dec9142cfa943a1443a47","fee":600,"mode":"op0-version","reader_accepts_leaf":false,"reveal":"701a0d05dbd4f3d0e3315337e33745035edad04ed195ea25603b8727485f4df5","reveal_vsize":300,"submitted_as":"package"}
+{"commit":"a08f0131ba5565d27e64802dbd998e68348656e4ad193774c79154b3ce6bc736","fee":600,"mode":"pushdata1-short","reader_accepts_leaf":false,"reveal":"2132ce1ac2895a055e301f78e2913cb2be6c27577607fd89db59847e0d7517c6","reveal_vsize":300,"submitted_as":"package"}
+{"commit":"a341cdc2aa1c334eae3af4e1f2fc5fac22aa37b26be78b091db166df3127fe70","fee":600,"mode":"pushdata2-short","reader_accepts_leaf":false,"reveal":"d659f9017a9322435627de4015afbc67ccc7d2f34d89e1324f504e12a9a7fe65","reveal_vsize":300,"submitted_as":"package"}
+{"commit":"149c15383529533fc1fd373e45c15a26984c002c1be5917de4eed78c6b142c11","fee":600,"mode":"trailing-nop","reader_accepts_leaf":false,"reveal":"3adbabd239521be0d0ba302fa174195817189e4b95ae84330b899911c5f73460","reveal_vsize":300,"submitted_as":"package"}
+reveal 701a0d05dbd4f3d0e3315337e33745035edad04ed195ea25603b8727485f4df5 in block: 3 conf
+reveal 2132ce1ac2895a055e301f78e2913cb2be6c27577607fd89db59847e0d7517c6 in block: 3 conf
+reveal d659f9017a9322435627de4015afbc67ccc7d2f34d89e1324f504e12a9a7fe65 in block: 3 conf
+reveal 3adbabd239521be0d0ba302fa174195817189e4b95ae84330b899911c5f73460 in block: 3 conf
+Synced to block 145.
+Balance: 0 spendable
+         60 locked in payments not yet confirmed
+Privacy level: very weak (7 private records in the last 144 blocks).
+waiting #3    sent                        2   to pbrt1qrtpw64…lutr8u  [exported; valid until block 286]
+nullifiers after non-canonical: 14
+== control: same record, canonical leaf
+{"commit":"d5bf461fc1208ce23839fb61c86ac7e0778d8b8ba5232fe7fe6be9b87cc0d3f4","fee":600,"mode":"canonical","reader_accepts_leaf":true,"reveal":"a7196fc8f3815e5f5e8d8c0112110d393e6d9e58f758a4b94ecd657cd846d89d","reveal_vsize":300,"submitted_as":"package"}
+Synced to block 148.
+Balance: 58 spendable
+Privacy level: very weak (8 private records in the last 144 blocks).
+Synced to block 148.
+Balance: 12 spendable
+Privacy level: very weak (8 private records in the last 144 blocks).
+nullifiers after canonical: 16

@@ -1,0 +1,1 @@
+{"case": "E5b OP_RETURN (PUSHDATA1) random proof", "txid": "6b04532e657e8990d5b4f34a4f88a73803dbb00a0a0096833dbf54e3a408efd3", "mempool": {"allowed": true, "vsize": 223}, "height": 120, "block_index": 1, "note": "E5 in block 118 used a direct push opcode 0x64 for 100 B (my construction error): mempool 'scriptpubkey', mined by generateblock"}

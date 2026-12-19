@@ -1,0 +1,57 @@
+== carla: pbit send 5 <alice> --relayer-fee 1 --relayer-address <issuer as relayer>
+Synced to block 126.
+Balance: 12 spendable
+Privacy level: very weak (3 private records in the last 144 blocks).
+Building the payment and its proof...
+Payment #0 is ready. Hand it to your relayer:
+  pbit export-record --id 0 --out payment-0.pbit
+If the relayer does not publish it before block 270, run `pbit publish --id 0` or use another relayer.
+Wrote payment #0 (664 bytes) to research/C-gloam/w2/payment-0.pbit.
+The file reveals nothing about you; send it to any relayer over any channel. It is valid until block 270.
+file bytes:      664 sha256 e689d5f168c454ef
+block     124  received                   12   tx 4b8ff984290ebfbb9672c4d1b8b4685c90fccfb8d2b1f290bb6aab47e1b0527c
+waiting #0    sent                        5   to pbrt1qrd4frg…g6desl  [exported; valid until block 270]
+Balance: 0 spendable
+         12 locked in payments not yet confirmed
+Privacy level: very weak (3 private records in the last 144 blocks).
+== relayer did not publish: carla publishes herself (fallback)
+Synced to block 126.
+Balance: 0 spendable
+         12 locked in payments not yet confirmed
+Privacy level: very weak (3 private records in the last 144 blocks).
+Privacy: publishing yourself pays the Bitcoin fee from your own Bitcoin wallet. Anyone can see that this payment came from that wallet. Use a relayer to avoid this.
+Published payment #0. Bitcoin transactions: commit 4704cf3a1339f7aec30a5b4e6dff6cae11b9a65dc02bda39e54c8a6613659fba, reveal 531f255fce1a215e5de4595975d7cd02b3e5f9db0461f36d68aa0e5d7456e107.
+It counts as confirmed after 3 blocks; run `pbit sync` to check.
+== alice sync
+Synced to block 129.
+Balance: 68 spendable
+Privacy level: very weak (4 private records in the last 144 blocks).
+== carla sync
+Payment #0 is confirmed.
+Synced to block 129.
+Balance: 6 spendable
+Privacy level: very weak (4 private records in the last 144 blocks).
+== issuer sync
+Synced to block 129.
+Balance: 1 spendable
+Privacy level: very weak (4 private records in the last 144 blocks).
+== alice: pbit burn 5 --to <bcrt1 address> --self-publish
+Synced to block 129.
+Balance: 68 spendable
+Privacy level: very weak (4 private records in the last 144 blocks).
+Privacy: leaving the private pool is public. The amount and the destination will be visible to everyone.
+Privacy: this amount equals an amount you received. Observers can link the two. Consider a different amount or splitting it.
+Tip: waiting a random time before leaving makes the exit harder to link. Suggested: about 3 hours.
+Building the payment and its proof...
+Privacy: publishing yourself pays the Bitcoin fee from your own Bitcoin wallet. Anyone can see that this payment came from that wallet. Use a relayer to avoid this.
+Published payment #1. Bitcoin transactions: commit 766f33bfc480def563218c77b99e092ec9051b533dd0d94544d1b274b1146406, reveal 32d94cc848a4c906f8ba288eb4d723b189badfeb2392d7212af5ba1fbe087ce2.
+It counts as confirmed after 3 blocks; run `pbit sync` to check.
+Payment #1 is confirmed.
+Synced to block 132.
+Balance: 63 spendable
+Privacy level: very weak (5 private records in the last 144 blocks).
+block     118  received (mint)           100   tx 6eb5ee8a80391b241502f849b6daa76972437ffbca55d85e65ea16b516bdc8de
+block     121  sent                       37   tx 82f7313b272bc3101451afc55c6c85dde5d11bd0ca6f5cfe5cf4bcbfa87252fa
+block     127  received                    5   tx 531f255fce1a215e5de4595975d7cd02b3e5f9db0461f36d68aa0e5d7456e107
+block     130  burned                      5   tx 32d94cc848a4c906f8ba288eb4d723b189badfeb2392d7212af5ba1fbe087ce2
+{"tip":132,"minted":100,"burned":5,"supply":95}

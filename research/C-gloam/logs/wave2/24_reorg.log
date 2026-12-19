@@ -1,0 +1,37 @@
+== invalidateblock 130 (375b1e9506775eca420fcd42f2de636d68cc994d8681227052fed2958e71b3d7)
+tip now 129; burn tx in mempool: 2
+Note: the chain reorganised; 3 block(s) were replaced.
+Synced to block 129.
+Balance: 68 spendable
+Privacy level: very weak (4 private records in the last 144 blocks).
+{"tip":129,"minted":100,"burned":0,"supply":100}
+== reconsiderblock 130
+tip now 132
+Synced to block 132.
+Balance: 63 spendable
+Privacy level: very weak (5 private records in the last 144 blocks).
+{"tip":132,"minted":100,"burned":5,"supply":95}
+issuer digest 7c5c2b4b9b5345d40bef7c6d7f160641dfd428c46108fd65b7f88d53a323689e balance: Balance: 1 spendable
+alice digest 7c5c2b4b9b5345d40bef7c6d7f160641dfd428c46108fd65b7f88d53a323689e balance: Balance: 63 spendable
+bob digest 7c5c2b4b9b5345d40bef7c6d7f160641dfd428c46108fd65b7f88d53a323689e balance: Balance: 25 spendable
+carla digest 7c5c2b4b9b5345d40bef7c6d7f160641dfd428c46108fd65b7f88d53a323689e balance: Balance: 6 spendable
+== outbox finality: alice burns 3, one block
+Published payment #2. Bitcoin transactions: commit 962e451342f39c05b71b276500ade16191f61c79dd938feb83f504acc97cfae8, reveal 7a67c840d2c6f4c8f5ccaf0ce3aede9d574b102cf66ca8c65b94b21441a5cd18.
+Synced to block 133.
+Balance: 0 spendable
+         60 arriving (needs 3 confirmations)
+Privacy level: very weak (6 private records in the last 144 blocks).
+waiting #2    burn                        3   to bcrt1qhgl6m6…ehrgqr  [in block 133, 1 confirmation(s); valid until block 276]
+== invalidate that block
+Note: the chain reorganised; 1 block(s) were replaced.
+Synced to block 132.
+Balance: 0 spendable
+         63 locked in payments not yet confirmed
+Privacy level: very weak (5 private records in the last 144 blocks).
+waiting #2    burn                        3   to bcrt1qhgl6m6…ehrgqr  [in block 133, 1 confirmation(s); valid until block 276]
+== reconsider and mine 5 more
+Payment #2 is final (6 confirmations).
+Synced to block 138.
+Balance: 60 spendable
+Privacy level: very weak (6 private records in the last 144 blocks).
+waiting entries: 0

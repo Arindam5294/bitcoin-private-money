@@ -1,0 +1,5 @@
+{"carrier":"82f7313b272b","inputs":1,"sig_bytes":64,"witness_items":3,"fee_sat":600,"vsize":300,"feerate":2,"outputs":1}
+{"carrier":"4b8ff984290e","inputs":1,"sig_bytes":64,"witness_items":3,"fee_sat":600,"vsize":300,"feerate":2,"outputs":1}
+{"carrier":"32d94cc848a4","inputs":1,"sig_bytes":64,"witness_items":3,"fee_sat":626,"vsize":313,"feerate":2,"outputs":1}
+{"carrier":"531f255fce1a","inputs":1,"sig_bytes":64,"witness_items":3,"fee_sat":600,"vsize":300,"feerate":2,"outputs":1}
+node stopped

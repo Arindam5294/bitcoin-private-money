@@ -1,0 +1,10 @@
+issuer 34d07ecd192a4f92ffbb04645f3495442394ff966a78aa740f196756939992ed
+alice 2f3873205a64fec30b3c19fc4c94777c3601f146d10353faba1b1f459ecc1e5e
+bob 2f3873205a64fec30b3c19fc4c94777c3601f146d10353faba1b1f459ecc1e5e
+bob2 2f3873205a64fec30b3c19fc4c94777c3601f146d10353faba1b1f459ecc1e5e
+bob3 2f3873205a64fec30b3c19fc4c94777c3601f146d10353faba1b1f459ecc1e5e
+carla 2f3873205a64fec30b3c19fc4c94777c3601f146d10353faba1b1f459ecc1e5e
+Privacy level: very weak (3 private records in the last 144 blocks).
+Payment #0 is confirmed.
+issuer after sync 2f3873205a64fec30b3c19fc4c94777c3601f146d10353faba1b1f459ecc1e5e
+{"tip":126,"minted":100,"burned":0,"supply":100,"leaves":9,"nullifiers":6}
