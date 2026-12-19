@@ -1,0 +1,5 @@
+# Public keys, not secrets: a regtest taproot internal/output key, and two public keys published on mainnet by a project under study.
+research/A-core/logs/12_ord_reveal_bytemap.txt:generic-api-key:20
+research/A-core/logs/12_ord_reveal_bytemap.txt:generic-api-key:23
+research/E-custody/logs/review-B/shord-parent.E.json:generic-api-key:1
+research/E-custody/logs/review-B/shord-parent.E.json:generic-api-key:1

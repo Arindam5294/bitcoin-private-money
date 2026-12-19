@@ -1,0 +1,21 @@
+title = "pbit"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "absolute-home-path"
+description = "Absolute path to a user home directory"
+regex = '''(/Users/[A-Za-z0-9._-]+|/home/[A-Za-z0-9._-]+|C:\\Users\\[A-Za-z0-9._-]+)'''
+
+[[rules]]
+id = "bip39-mnemonic-hint"
+description = "Possible backup words printed in a log"
+regex = '''(?i)(mnemonic|backup words|seed words)\s*[:=]\s*"?([a-z]{3,8}\s+){11}[a-z]{3,8}'''
+
+[allowlist]
+description = "Public test vectors: keys derived from fixed public test seeds"
+paths = [
+  '''^vectors/''',
+  '''^transport/vectors/''',
+]

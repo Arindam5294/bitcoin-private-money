@@ -1,0 +1,68 @@
+# Build output
+target/
+target-*/
+**/target/
+**/target-*/
+**/node_modules/
+**/__pycache__/
+*.pyc
+
+# Local Bitcoin/ord node data, wallets and runtime state
+.regtest/
+**/.regtest*/
+**/regtest/
+**/regtest2/
+**/regtest3/
+**/regtest-node/
+**/regtest-bench/
+**/ord-data/
+**/home-*/
+**/relayer-state/
+**/pending/
+research/C-gloam/w2/
+acceptance/tools/ws0*/
+*.dat
+*.cookie
+.cookie
+wallet.json
+mnemonic.txt
+cache.json
+ledger.json
+
+# Third-party sources (referenced by commit in sources.md, not redistributed)
+third_party/
+research/*/src/*
+!research/B-ordinals/src/tacit-shield-check/
+research/*/logs/web/
+
+# Large or binary artefacts
+*.bin
+*.pk
+*.zkey
+*.ptau
+*.wasm
+*.r1cs
+*.sym
+research/D2-halo2/out/
+research/D-crypto/bench/circom/build/
+research/D-crypto/bench/ark-bls12-381/out/*.bin
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.netrc
+
+# Editor, OS and agent-tool configuration
+.DS_Store
+.idea/
+.vscode/
+*.swp
+.claude/
+.cursor/
+CLAUDE.md
+AGENTS.md
+FILES-TO-PUBLISH.txt
