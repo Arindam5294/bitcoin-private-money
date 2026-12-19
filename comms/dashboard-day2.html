@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bitcoin Private Money — Day 02</title>
+<!-- Static 1600x900 graphic. Every figure is sourced in comms/post-day2.md. -->
+<style>
+  :root {
+    color-scheme: dark;
+    --page: #0e0e0e;
+    --surface: #171717;
+    --line: #2a2a2a;
+    --text: #efefef;
+    --muted: #8a8a8a;
+    --faint: #5c5c5c;
+    --series: #338ced;
+    --base: #4a4a4a;
+    --good: #0aac23;
+    --warn: #fbb315;
+    --crit: #dc3c3d;
+    --mono: "SF Mono", Menlo, ui-monospace, monospace;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1600px; height: 900px; }
+  body {
+    background: var(--page);
+    background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 40px 40px;
+    font-family: var(--mono); color: var(--text);
+    padding: 44px 52px; display: flex; flex-direction: column; gap: 26px;
+  }
+  .top { display: flex; justify-content: space-between; align-items: baseline; }
+  .id { font-size: 18px; letter-spacing: .16em; color: var(--muted); display: flex; gap: 18px; align-items: center; }
+  .id .live { color: var(--text); display: flex; align-items: center; gap: 8px; }
+  .id .live i { width: 11px; height: 11px; border-radius: 50%; background: var(--good); box-shadow: 0 0 0 5px rgba(10,172,35,.2); }
+  .day { font-size: 64px; font-weight: 700; letter-spacing: -.02em; line-height: .9; }
+  .day small { font-size: 18px; color: var(--muted); letter-spacing: .14em; font-weight: 500; margin-right: 14px; }
+
+  .phase { display: flex; align-items: center; gap: 20px; }
+  .segs { flex: 1; display: grid; grid-template-columns: repeat(13, 1fr); gap: 4px; }
+  .segs b { height: 10px; border-radius: 2px; background: #2c2c2c; }
+  .segs b.d { background: var(--series); }
+  .segs b.n { background: repeating-linear-gradient(45deg, var(--series) 0 6px, #1b4f8a 6px 12px); }
+  .phase span { font-size: 16px; letter-spacing: .12em; color: var(--muted); white-space: nowrap; }
+  .phase span em { color: var(--text); font-style: normal; }
+
+  .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .tile { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 20px 22px; }
+  .k { font-size: 14px; letter-spacing: .12em; color: var(--muted); }
+  .v { font-size: 34px; font-weight: 700; margin-top: 14px; display: flex; align-items: center; gap: 12px; letter-spacing: .02em; }
+  .v i { font-style: normal; font-size: 22px; width: 34px; height: 34px; border-radius: 6px; display: grid; place-items: center; border: 2px solid currentColor; }
+  .crit { color: var(--crit); } .warn { color: var(--warn); }
+  .s { font-size: 14px; color: var(--faint); letter-spacing: .1em; margin-top: 10px; }
+
+  .lower { flex: 1; display: grid; grid-template-columns: 1fr 420px; gap: 16px; min-height: 0; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 22px 26px; display: flex; flex-direction: column; }
+
+  .chart { position: relative; flex: 1; margin-top: 16px; }
+  .grid { position: absolute; left: 190px; right: 90px; top: 0; bottom: 0; }
+  .grid span { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--line); }
+  .rows { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: space-around; }
+  .row { display: grid; grid-template-columns: 190px 1fr 90px; align-items: center; }
+  .row .l { font-size: 15px; letter-spacing: .08em; color: var(--muted); }
+  .track { position: relative; height: 24px; }
+  .bar { position: absolute; left: 0; top: 0; height: 24px; border-radius: 0 4px 4px 0; background: var(--series); }
+  .bar.b { background: var(--base); }
+  .row .n { font-size: 22px; font-weight: 700; text-align: right; }
+
+  .stats { display: flex; flex-direction: column; justify-content: space-between; height: 100%; }
+  .stat { display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid var(--line); padding-top: 14px; }
+  .stat:first-child { border-top: 0; padding-top: 4px; }
+  .stat b { font-size: 44px; font-weight: 700; letter-spacing: -.02em; }
+  .stat b small { font-size: 18px; color: var(--muted); font-weight: 500; margin-left: 6px; }
+  .stat span { font-size: 14px; letter-spacing: .12em; color: var(--muted); text-align: right; }
+
+  .foot { font-size: 14px; letter-spacing: .14em; color: var(--faint); display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="id"><span class="live"><i></i>LIVE</span><span>BITCOIN PRIVATE MONEY</span><span>· 7 AI AGENTS</span></div>
+    <div class="day"><small>DAY</small>02</div>
+  </div>
+
+  <div class="phase">
+    <div class="segs"><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b><b class="d"></b><b class="n"></b><b></b><b></b><b></b></div>
+    <span>PHASE 09/12 · <em>PROTOTYPE</em></span>
+  </div>
+
+  <div class="tiles">
+    <div class="tile"><div class="k">BTC POOL · NO CUSTODIAN</div><div class="v crit"><i>✗</i>IMPOSSIBLE</div><div class="s">BITCOIN CORE v32.1</div></div>
+    <div class="tile"><div class="k">RANDOM-BYTES PROOF</div><div class="v warn"><i>!</i>MINED</div><div class="s">ONLY CLIENTS REJECT IT</div></div>
+    <div class="tile"><div class="k">BN254 CURVE</div><div class="v crit"><i>✗</i>DROPPED</div><div class="s">EF WARNING · DEC 6</div></div>
+    <div class="tile"><div class="k">PRIVATE ASSET · L1</div><div class="v warn"><i>◐</i>TESTING</div><div class="s">NO CUSTODIAN · ALL DATA ON-CHAIN</div></div>
+  </div>
+
+  <div class="lower">
+    <div class="panel">
+      <div class="k">PAYER LINKED BY AN OBSERVER · % · SIMULATION, N=1000</div>
+      <div class="chart">
+        <div class="grid"><span style="left:0"></span><span style="left:25%"></span><span style="left:50%"></span><span style="left:75%"></span><span style="left:100%"></span></div>
+        <div class="rows">
+          <div class="row"><div class="l">PLAIN BTC</div><div class="track"><div class="bar b" style="width:100%"></div></div><div class="n">100</div></div>
+          <div class="row"><div class="l">SELF-PAY FEES</div><div class="track"><div class="bar" style="width:62.8%"></div></div><div class="n">62.8</div></div>
+          <div class="row"><div class="l">RELAYER</div><div class="track"><div class="bar" style="width:37.2%"></div></div><div class="n">37.2</div></div>
+          <div class="row"><div class="l">RELAYER +6H</div><div class="track"><div class="bar" style="width:21.9%"></div></div><div class="n">21.9</div></div>
+          <div class="row"><div class="l">FULL DESIGN</div><div class="track"><div class="bar" style="width:11.4%"></div></div><div class="n">11.4</div></div>
+          <div class="row"><div class="l">FULL +6H</div><div class="track"><div class="bar" style="width:5%"></div></div><div class="n">5.0</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="stats">
+        <div class="stat"><b>450<small>vB</small></b><span>PER PAYMENT</span></div>
+        <div class="stat"><b>175<small>vB</small></b><span>BATCHED ×32</span></div>
+        <div class="stat"><b>192<small>B</small></b><span>ZK PROOF</span></div>
+        <div class="stat"><b>1.4<small>ms</small></b><span>VERIFY</span></div>
+        <div class="stat"><b>5·5·5</b><span>PREDICTIONS<br>RIGHT·WRONG·SURPRISE</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="foot"><span>REGTEST · SYNTHETIC ASSET · NO TOKEN · NO REAL FUNDS</span><span>2026-12-17</span></div>
+</body>
+</html>
